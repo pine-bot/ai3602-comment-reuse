@@ -1,0 +1,39 @@
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secrets*.json
+*.pem
+*.key
+.local/
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# New API responses and regenerated experiment outputs
+data/raw/
+results/*
+!results/README.md
+tmp/
+*.log
+*.zip
+*.tar
+*.gz
+
+# Local poster builds
+*.aux
+*.out
+*.toc
+*.synctex.gz

@@ -1,0 +1,47 @@
+{
+  "prepared_date": "2026-11-25",
+  "source": "Self-collected public YouTube Data API comments",
+  "api_documentation": "https://developers.google.com/youtube/v3/docs",
+  "has_bot_ground_truth_labels": false,
+  "snapshots": [
+    {
+      "file": "midterms.jsonl",
+      "source_batch": "midterms_pilot_20261118_120254_248215",
+      "records": 11694,
+      "authors": 7323,
+      "videos": 10,
+      "sha256": "c6537942494bd1882b064b1b40a83bb8fb191c8178901c9031109a622f23d8c9",
+      "min_comment_time_utc": "2026-11-04T04:15:10Z",
+      "max_comment_time_utc": "2026-11-05T22:59:59Z",
+      "purpose": "Method development; known promotion seed existed before model development.",
+      "collected_at_utc": "2026-11-18T12:11:34.012672+00:00",
+      "original_api_responses_in_repository": false
+    },
+    {
+      "file": "focus_control.jsonl",
+      "source_batch": "focus_20261118_082931_067905",
+      "records": 5544,
+      "authors": 3950,
+      "videos": 10,
+      "sha256": "77741be80b9a3868ed48b08faae62065508d66f26895536a3c634498ad25aaf1",
+      "min_comment_time_utc": "2026-11-11T10:05:07Z",
+      "max_comment_time_utc": "2026-11-18T07:08:39Z",
+      "purpose": "Normal-discussion control sample; no gold negative labels.",
+      "collected_at_utc": "2026-11-18T08:31:59.305067+00:00",
+      "original_api_responses_in_repository": false
+    },
+    {
+      "file": "creator_pilot.jsonl",
+      "source_batch": "20261124_183459_518791",
+      "records": 3401,
+      "authors": 2915,
+      "videos": 7,
+      "sha256": "7f04a3da555343348af4b33076c2df5963ef5d108be4c0b73b6183c3e0eb76b4",
+      "min_comment_time_utc": "2026-11-16T17:30:59Z",
+      "max_comment_time_utc": "2026-11-24T18:35:02Z",
+      "purpose": "New creator sample; parameters frozen for local-reuse testing; later dialogue adaptation is exploratory.",
+      "collected_at_utc": "2026-11-24T18:35:31.736702+00:00",
+      "original_api_responses_in_repository": false
+    }
+  ]
+}

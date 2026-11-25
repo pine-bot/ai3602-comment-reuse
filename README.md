@@ -1,0 +1,69 @@
+# 社交评论中的局部正文复用与推广片段发现
+
+AI3602 数据挖掘课程大作业。当前以**局部正文复用与拼接推广分析**为主线，后续按进度扩展到多账号推荐和联系导流的对话结构。
+
+关注的问题是：一条评论借用了正常讨论的正文，再添加推广内容时，全文相似度可能不足以将它与其他推广评论关联。项目尝试输出“较早的相似正文—后发评论—新增片段”的可检查关系，再结合共同片段、不同账号和短时集中程度筛选候选，帮助复核者定位具体内容。
+
+输出是文本关系及疑似推广活动线索，不是已经证实的机器人、付费水军或共同操作者名单。
+
+## 当前试跑结果
+
+- **历史探索批次：** 11,694 条评论。局部规则关联到了 43 条独立后发评论，全文 Jaccard 基线关联到 24 条，相同输入和比较范围下多关联 19 条。已知案例参与了方法开发，不能据此报告泛化准确率。
+- **新采批次：** 3,401 条评论、2,915 个账号、4 个频道、7 个视频。沿用历史参数，经过原文复核的拼接推广候选为 **0**。唯一局部复用配对是普通汽车赞叹。
+- **片段检索的补充结果：** 新批次中 `GROK99K` 涉及 92 条评论、90 个账号，集中在 303 秒内。它支持共同目标片段的检索思路，目前没有找到满足规则的较早正文来源，不能计为拼接推广检出。
+- **后续对话扩展：** 找到一条完整的 14 条评论、10 个账号、696 秒的收益陈述—询问—多人推荐—联系导流线程。另一活动涉及 3 个账号、3 个线程，但跨线程复用主要来自单个账号，多账号配合集中在一个线程。
+
+完整口径、对照与限制见 [试跑记录](docs/feasibility.md)。现阶段复核是 AI 辅助原文检查，仍需小组独立人工复核。
+
+## 使用入口
+
+需要 Python 3.10 或更新版本。已在 Python 3.12.7 和 requests 2.32.4 环境验证。
+
+```powershell
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+采集脚本使用 YouTube Data API v3，密钥只在本机输入，不放进代码或提交文件。Windows 交互入口为：
+
+```powershell
+.\scripts\start_collection.ps1
+```
+
+对应 Python 采集脚本为 `scripts/collect_youtube.py`。采集范围、原始响应及输入清单保存在本机数据目录。分析入口为：
+
+```powershell
+python scripts/analyze_reuse.py --input data/snapshots/midterms.jsonl --output results/midterms
+```
+
+仓库附带三份关键的规范化输入，可直接运行以上示例。将输入改为 `data/snapshots/focus_control.jsonl` 或 `data/snapshots/creator_pilot.jsonl`，并指定不同输出目录，即可分析对照和新批次。自行采集的数据仍可使用 `--input data/raw/<batch>/posts.jsonl --output results/run`。输入至少应有评论 ID、正文、账号 ID、发布时间和来源信息。按评论 ID 去重，保留原文，分析结果写入指定目录。
+
+## 仓库与数据范围
+
+仓库保存分析与采集代码、项目文档、经过选择的结果说明及以下三份规范化数据快照，**不是全部自采数据的集合**：
+
+| 文件 | 评论数 | 用途 |
+|---|---:|---|
+| `data/snapshots/midterms.jsonl` | 11,694 | 历史方法开发样本 |
+| `data/snapshots/focus_control.jsonl` | 5,544 | 普通讨论对照 |
+| `data/snapshots/creator_pilot.jsonl` | 3,401 | 新采样本 |
+
+`data/snapshots/manifest.json` 记录来源、文件哈希和采集范围。完整 API 响应与历次大规模历史数据继续保存在本机旧工作目录，不随 Git 上传。后续采集输出的 `data/raw/` 由 Git 忽略。
+
+当前输入来自自行采集的公开评论，没有将外部标注水军数据集作为本轮输入。发布或提交结果前，检查原始数据范围、密钥、个人路径及未必要公开的账号信息。私有仓库也不用于保存 API 密钥。
+
+- [项目计划与三人分工](docs/project_plan.md)
+- [试跑结果与证据边界](docs/feasibility.md)
+- [YouTube Data API 文档](https://developers.google.com/youtube/v3)
+- [评论线程接口](https://developers.google.com/youtube/v3/docs/commentThreads/list)
+- [回复接口](https://developers.google.com/youtube/v3/docs/comments/list)
+
+## 三人分工
+
+**成员一负责算法与工程。** 完成相似度基线、局部复用检测、片段聚合与统一分析入口，整理可复现代码和运行说明。
+
+**成员二负责数据与评估。** 固定采样范围，补全上下文，建立人工复核规范，完成独立批次评价和误报分析。
+
+**成员三负责后期海报与复现。** 在主要结果稳定后接收代码和实验材料，独立复现，制作结果图表与 poster，并整理展示材料。
+
+任务定义、候选边界和最终结论由三人共同确认。第三位成员在主要结果稳定后开展海报与复现工作。
