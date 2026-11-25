@@ -38,6 +38,16 @@ python scripts/analyze_reuse.py --input data/snapshots/midterms.jsonl --output r
 
 仓库附带三份关键的规范化输入，可直接运行以上示例。将输入改为 `data/snapshots/focus_control.jsonl` 或 `data/snapshots/creator_pilot.jsonl`，并指定不同输出目录，即可分析对照和新批次。自行采集的数据仍可使用 `--input data/raw/<batch>/posts.jsonl --output results/run`。输入至少应有评论 ID、正文、账号 ID、发布时间和来源信息。按评论 ID 去重，保留原文，分析结果写入指定目录。
 
+可用 `--config config.json` 覆盖默认参数，配置键和值见 `summary.json` 的 `parameters`。`--window` 优先于配置中的 `window_records`。时间字段须带时区并与 `created_unix` 一致，冲突的重复 ID 会报告行号并中止。对同一 ID 的兼容记录，优先保留来源字段更完整的一条。
+
+分析结果包括全部配对、原文区间、去重候选组和盲审材料。生成离线证据页面时，重复指定 `--run` 可在一页展示多个输入批次。
+
+```powershell
+python scripts/render_review.py --run results/midterms --output results/evidence.html
+```
+
+结果字段、人工复核交接和本轮实现记录见 [结果说明](results/README.md) 与 [算法与工程过程记录](docs/development_log.md)。
+
 ## 仓库与数据范围
 
 仓库保存分析与采集代码、项目文档、经过选择的结果说明及以下三份规范化数据快照，**不是全部自采数据的集合**：
