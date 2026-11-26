@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "purpose": "second_human_review",
+  "fraction": 0.2,
+  "seed": 20261126,
+  "sampling": "Ceiling(fraction * N) within each study/batch/kind stratum; explicit supplements recorded separately.",
+  "supplemental_tasks_do_not_change_random_core": true,
+  "required_supplement_task_ids": [
+    "task-015d027188cc9b9cc1b30d86",
+    "task-4ca9bf191ba67f6ee6f77537",
+    "task-90d599d39538c0beae401848",
+    "task-c560e38250ad5970bd0a8ed2",
+    "task-dcb3eb72b940c591c5b6fda4"
+  ],
+  "first_reviewer_labels_loaded": false,
+  "method_references_embedded": false,
+  "scoring": "Score exports against the original parent study, not this subset. Keep first- and second-reviewer files separate.",
+  "total_tasks": 26,
+  "random_tasks": 21,
+  "supplemental_tasks": 5,
+  "studies": [
+    {
+      "study": "development_v1",
+      "parent_manifest_sha256": "570ff30d6c0364d3d0b87cd050fdbcc0a9a9e9ff22374d4f4e4a547ecda6e540",
+      "parent_tasks_sha256": "429731f8826223030c2acd05d21ddb2f2dfd58330b9ff0a7aca14cd725c5507d",
+      "available": 83,
+      "selected": 21,
+      "random_count": 18,
+      "supplement_count": 3,
+      "task_ids": [
+        "task-b41e3e0c6fe3d12f2cdcc256",
+        "task-c560e38250ad5970bd0a8ed2",
+        "task-ae8e1034338cd35f72c0fe84",
+        "task-7e0cefb049b9f998311d12db",
+        "task-d17497118efedd7f42aa931b",
+        "task-9cca5cfa084180b7ba153cee",
+        "task-40cd933f55256999b96ccf70",
+        "task-28d5325b115d0d4fa980a050",
+        "task-fc601095053d56954d130578",
+        "task-6de84525cbc06d215b886624",
+        "task-08d347e98066f4e0ee74522a",
+        "task-43c4eded159ef3f87b3ae684",
+        "task-902ae01f4ba3be054d91afcd",
+        "task-d79e20314b16a20e762966f0",
+        "task-dcb3eb72b940c591c5b6fda4",
+        "task-3e5f7e8afd666d7788639754",
+        "task-c8845793b2a0d52aa69d12d9",
+        "task-359e4d94127223f5534dd65c",
+        "task-f5aa292279ae51964d7bd74d",
+        "task-90d599d39538c0beae401848",
+        "task-ed63748ccf3c972e741e77da"
+      ],
+      "random_task_ids": [
+        "task-08d347e98066f4e0ee74522a",
+        "task-28d5325b115d0d4fa980a050",
+        "task-359e4d94127223f5534dd65c",
+        "task-3e5f7e8afd666d7788639754",
+        "task-40cd933f55256999b96ccf70",
+        "task-43c4eded159ef3f87b3ae684",
+        "task-6de84525cbc06d215b886624",
+        "task-7e0cefb049b9f998311d12db",
+        "task-902ae01f4ba3be054d91afcd",
+        "task-9cca5cfa084180b7ba153cee",
+        "task-ae8e1034338cd35f72c0fe84",
+        "task-b41e3e0c6fe3d12f2cdcc256",
+        "task-c8845793b2a0d52aa69d12d9",
+        "task-d17497118efedd7f42aa931b",
+        "task-d79e20314b16a20e762966f0",
+        "task-ed63748ccf3c972e741e77da",
+        "task-f5aa292279ae51964d7bd74d",
+        "task-fc601095053d56954d130578"
+      ],
+      "supplemental_task_ids": [
+        "task-90d599d39538c0beae401848",
+        "task-c560e38250ad5970bd0a8ed2",
+        "task-dcb3eb72b940c591c5b6fda4"
+      ],
+      "strata": [
+        {
+          "batch": "creator_pilot",
+          "kind": "candidate_group",
+          "available": 10,
+          "random_count": 2,
+          "random_task_ids": [
+            "task-d17497118efedd7f42aa931b",
+            "task-f5aa292279ae51964d7bd74d"
+          ]
+        },
+        {
+          "batch": "creator_pilot",
+          "kind": "source_pair",
+          "available": 4,
+          "random_count": 1,
+          "random_task_ids": [
+            "task-08d347e98066f4e0ee74522a"
+          ]
+        },
+        {
+          "batch": "focus_control",
+          "kind": "candidate_group",
+          "available": 10,
+          "random_count": 2,
+          "random_task_ids": [
+            "task-28d5325b115d0d4fa980a050",
+            "task-c8845793b2a0d52aa69d12d9"
+          ]
+        },
+        {
+          "batch": "focus_control",
+          "kind": "source_pair",
+          "available": 1,
+          "random_count": 1,
+          "random_task_ids": [
+            "task-b41e3e0c6fe3d12f2cdcc256"
+          ]
+        },
+        {
+          "batch": "midterms",
+          "kind": "candidate_group",
+          "available": 14,
+          "random_count": 3,
+          "random_task_ids": [
+            "task-359e4d94127223f5534dd65c",
+            "task-43c4eded159ef3f87b3ae684",
+            "task-ae8e1034338cd35f72c0fe84"
+          ]
+        },
+        {
+          "batch": "midterms",
+          "kind": "source_pair",
+          "available": 44,
+          "random_count": 9,
+          "random_task_ids": [
+            "task-3e5f7e8afd666d7788639754",
+            "task-40cd933f55256999b96ccf70",
+            "task-6de84525cbc06d215b886624",
+            "task-7e0cefb049b9f998311d12db",
+            "task-902ae01f4ba3be054d91afcd",
+            "task-9cca5cfa084180b7ba153cee",
+            "task-d79e20314b16a20e762966f0",
+            "task-ed63748ccf3c972e741e77da",
+            "task-fc601095053d56954d130578"
+          ]
+        }
+      ],
+      "files": {
+        "tasks.jsonl": "a74cd5cc398c765b105aab58f6957e2b5f9656b3b9c595ff1bef6443e12b0465",
+        "labels_template.jsonl": "cf59ab703a810344fc8074a70472f4e4d60638246485ad77a3f65ec3cb05d05f",
+        "review.html": "6120486a6a6409ab5912c0a2f16032b6386732f9bbc8f3092ff98750658ee2ce"
+      }
+    },
+    {
+      "study": "independent_v1",
+      "parent_manifest_sha256": "6b43223152befa9468b485079651290916cb4fc2c506c17231627223a5677a0a",
+      "parent_tasks_sha256": "cbac1318f04e2d91a646bc0581c93612932c3ffbdffe352e533d801e766bdc9f",
+      "available": 13,
+      "selected": 5,
+      "random_count": 3,
+      "supplement_count": 2,
+      "task_ids": [
+        "task-3c1ccba4ae4aaa6ee7c391e6",
+        "task-4ca9bf191ba67f6ee6f77537",
+        "task-2800f74bdb9290fc8bc32fc8",
+        "task-015d027188cc9b9cc1b30d86",
+        "task-7d6f1ecc67a3a7fab821d73c"
+      ],
+      "random_task_ids": [
+        "task-2800f74bdb9290fc8bc32fc8",
+        "task-3c1ccba4ae4aaa6ee7c391e6",
+        "task-7d6f1ecc67a3a7fab821d73c"
+      ],
+      "supplemental_task_ids": [
+        "task-015d027188cc9b9cc1b30d86",
+        "task-4ca9bf191ba67f6ee6f77537"
+      ],
+      "strata": [
+        {
+          "batch": "independent_v1",
+          "kind": "candidate_group",
+          "available": 10,
+          "random_count": 2,
+          "random_task_ids": [
+            "task-3c1ccba4ae4aaa6ee7c391e6",
+            "task-7d6f1ecc67a3a7fab821d73c"
+          ]
+        },
+        {
+          "batch": "independent_v1",
+          "kind": "source_pair",
+          "available": 3,
+          "random_count": 1,
+          "random_task_ids": [
+            "task-2800f74bdb9290fc8bc32fc8"
+          ]
+        }
+      ],
+      "files": {
+        "tasks.jsonl": "92cb26880cc9e98213a1a59aac6a20171a8ac3cd4ccfc7f2aa3f46a370a6de21",
+        "labels_template.jsonl": "39cdf9dd042c1b87b8225ebc0c3104c43caa3de98595da2a84eb5ba78a151abf",
+        "review.html": "9d35fe07f7588b71858d1942aa55ee58a80878c967b058d934edae5d427a3ef4"
+      }
+    }
+  ],
+  "source_script_sha256": "2dae11d6fbb7cde0b56b22d87591c11e24f844833fa959adc9aa4161d1fef4b9",
+  "page_template_sha256": "d5330bc995e7d3e4f3cb2ecd68f5e0969d31dceb8fb06bea84f74cfa97fca85c",
+  "index_sha256": "46e981caec60a725caf98b1be7ea365712566934987a2fa61eebc99540028597"
+}

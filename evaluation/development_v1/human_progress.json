@@ -5,13 +5,13 @@
   "study_manifest_sha256": "570ff30d6c0364d3d0b87cd050fdbcc0a9a9e9ff22374d4f4e4a547ecda6e540",
   "label_files": [
     {
-      "file": "labels_template.jsonl",
-      "sha256": "60ddec32216e472b09d1a8f251d854b2fdace07108e16de8e0d5a01d5b9c8a2a"
+      "file": "human_review_member2.jsonl",
+      "sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b"
     }
   ],
   "selected_tasks": 83,
-  "reviewed_tasks": 0,
-  "pending_tasks": 83,
+  "reviewed_tasks": 83,
+  "pending_tasks": 0,
   "excluded_other_reviewer_type": 0,
   "batches": [
     {
@@ -21,108 +21,108 @@
         "B1": {
           "source_relation": {
             "selected": 24,
-            "reviewed": 0,
-            "pending": 24,
-            "yes": 0,
+            "reviewed": 24,
+            "pending": 0,
+            "yes": 24,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 24,
-            "reviewed": 0,
-            "pending": 24,
-            "yes": 0,
+            "reviewed": 24,
+            "pending": 0,
+            "yes": 24,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 24
         },
         "M": {
           "source_relation": {
             "selected": 44,
-            "reviewed": 0,
-            "pending": 44,
-            "yes": 0,
+            "reviewed": 44,
+            "pending": 0,
+            "yes": 44,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 44,
-            "reviewed": 0,
-            "pending": 44,
-            "yes": 0,
+            "reviewed": 44,
+            "pending": 0,
+            "yes": 44,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 43,
           "preferred_source_relation": {
             "selected": 43,
-            "reviewed": 0,
-            "pending": 43,
-            "yes": 0,
+            "reviewed": 43,
+            "pending": 0,
+            "yes": 43,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "preferred_promotional_reuse": {
             "selected": 43,
-            "reviewed": 0,
-            "pending": 43,
-            "yes": 0,
+            "reviewed": 43,
+            "pending": 0,
+            "yes": 43,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           }
         }
       },
       "candidate_precision_at_k": {
         "B2": {
           "selected": 10,
-          "reviewed": 0,
-          "pending": 10,
-          "yes": 0,
-          "no": 0,
+          "reviewed": 10,
+          "pending": 0,
+          "yes": 2,
+          "no": 8,
           "uncertain": 0,
           "disputed": 0,
-          "complete": false,
-          "conservative_rate": null,
-          "rate_status": "pending_review",
+          "complete": true,
+          "conservative_rate": 0.2,
+          "rate_status": "complete",
           "available_groups": 1045,
           "k": 10
         },
         "M": {
           "selected": 4,
-          "reviewed": 0,
-          "pending": 4,
-          "yes": 0,
+          "reviewed": 4,
+          "pending": 0,
+          "yes": 4,
           "no": 0,
           "uncertain": 0,
           "disputed": 0,
-          "complete": false,
-          "conservative_rate": null,
-          "rate_status": "pending_review",
+          "complete": true,
+          "conservative_rate": 1.0,
+          "rate_status": "complete",
           "available_groups": 4,
           "k": 10
         }
@@ -162,67 +162,67 @@
         "M": {
           "source_relation": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
+            "reviewed": 1,
+            "pending": 0,
             "yes": 0,
-            "no": 0,
+            "no": 1,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 1,
           "preferred_source_relation": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "preferred_promotional_reuse": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
+            "reviewed": 1,
+            "pending": 0,
             "yes": 0,
-            "no": 0,
+            "no": 1,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
           }
         }
       },
       "candidate_precision_at_k": {
         "B2": {
           "selected": 10,
-          "reviewed": 0,
-          "pending": 10,
+          "reviewed": 10,
+          "pending": 0,
           "yes": 0,
-          "no": 0,
+          "no": 10,
           "uncertain": 0,
           "disputed": 0,
-          "complete": false,
-          "conservative_rate": null,
-          "rate_status": "pending_review",
+          "complete": true,
+          "conservative_rate": 0.0,
+          "rate_status": "complete",
           "available_groups": 182,
           "k": 10
         },
@@ -249,94 +249,94 @@
         "B1": {
           "source_relation": {
             "selected": 3,
-            "reviewed": 0,
-            "pending": 3,
-            "yes": 0,
+            "reviewed": 3,
+            "pending": 0,
+            "yes": 3,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 3,
-            "reviewed": 0,
-            "pending": 3,
+            "reviewed": 3,
+            "pending": 0,
             "yes": 0,
-            "no": 0,
+            "no": 3,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 2
         },
         "M": {
           "source_relation": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
+            "reviewed": 1,
+            "pending": 0,
             "yes": 0,
-            "no": 0,
+            "no": 1,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 1,
           "preferred_source_relation": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "preferred_promotional_reuse": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
+            "reviewed": 1,
+            "pending": 0,
             "yes": 0,
-            "no": 0,
+            "no": 1,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
           }
         }
       },
       "candidate_precision_at_k": {
         "B2": {
           "selected": 10,
-          "reviewed": 0,
-          "pending": 10,
+          "reviewed": 10,
+          "pending": 0,
           "yes": 0,
-          "no": 0,
+          "no": 10,
           "uncertain": 0,
           "disputed": 0,
-          "complete": false,
-          "conservative_rate": null,
-          "rate_status": "pending_review",
+          "complete": true,
+          "conservative_rate": 0.0,
+          "rate_status": "complete",
           "available_groups": 92,
           "k": 10
         },
@@ -358,8 +358,455 @@
     }
   ],
   "span_definition": "Raw-text Unicode word tokens intersecting half-open code-point spans; separate result per reviewer.",
-  "fragment_scores": [],
-  "duplicate_evidence_links": [],
+  "fragment_scores": [
+    {
+      "task_id": "task-dba1fe8effc46648e7193b77",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 6,
+      "gold_tokens": 6,
+      "common_tokens": 6,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-b92740852fb16ec5558de19c",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 5,
+      "gold_tokens": 5,
+      "common_tokens": 5,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-170cdd123e71707a14bb8204",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 9,
+      "gold_tokens": 9,
+      "common_tokens": 9,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-403475151a23e893fe30774a",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 13,
+      "gold_tokens": 13,
+      "common_tokens": 13,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-1eac4e43334907771b0a52d6",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 10,
+      "gold_tokens": 10,
+      "common_tokens": 10,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-e6d24f75316e45c94ef4679a",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 13,
+      "gold_tokens": 13,
+      "common_tokens": 13,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-3498c568f997d386823a2ec9",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 12,
+      "gold_tokens": 12,
+      "common_tokens": 12,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-efa1e1c8e7402842497d9898",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 14,
+      "gold_tokens": 14,
+      "common_tokens": 14,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-c48fd48d8a2600b7794e85ca",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-fc601095053d56954d130578",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 5,
+      "gold_tokens": 5,
+      "common_tokens": 5,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-b379175d5dc7132a8fb55e2e",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 7,
+      "gold_tokens": 7,
+      "common_tokens": 7,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-dcb3eb72b940c591c5b6fda4",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 17,
+      "gold_tokens": 26,
+      "common_tokens": 17,
+      "token_f1": 0.7906976744186046,
+      "exact_token_set": false
+    },
+    {
+      "task_id": "task-3bfbb090e2840cd57816d21b",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-c560e38250ad5970bd0a8ed2",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 12,
+      "gold_tokens": 4,
+      "common_tokens": 4,
+      "token_f1": 0.5,
+      "exact_token_set": false
+    },
+    {
+      "task_id": "task-4a76e9402cc1229228ef1fa7",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 5,
+      "gold_tokens": 5,
+      "common_tokens": 5,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-40d84e090ec506bb55377b3a",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 10,
+      "gold_tokens": 10,
+      "common_tokens": 10,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-9cca5cfa084180b7ba153cee",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-822e4a146ebea785901cb8a8",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 13,
+      "gold_tokens": 13,
+      "common_tokens": 13,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-de776e153ffc7954ebf1d554",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 22,
+      "gold_tokens": 22,
+      "common_tokens": 22,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-e42b95d24cb82c1ee5c8ad12",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 5,
+      "gold_tokens": 5,
+      "common_tokens": 5,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-2042adbfd57ff23204fd8f88",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 6,
+      "gold_tokens": 6,
+      "common_tokens": 6,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-ed63748ccf3c972e741e77da",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 4,
+      "gold_tokens": 4,
+      "common_tokens": 4,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-63b622596da19f18bd07e222",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 6,
+      "gold_tokens": 6,
+      "common_tokens": 6,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-2c89117557580d50bd4d9b8e",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 7,
+      "gold_tokens": 7,
+      "common_tokens": 7,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-6de84525cbc06d215b886624",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 10,
+      "gold_tokens": 10,
+      "common_tokens": 10,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-d5550032104d65d5a3079804",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-7e0cefb049b9f998311d12db",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 10,
+      "gold_tokens": 10,
+      "common_tokens": 10,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-cf6ee284b60c4898a3205591",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 9,
+      "gold_tokens": 9,
+      "common_tokens": 9,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-902ae01f4ba3be054d91afcd",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-3e5f7e8afd666d7788639754",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 10,
+      "gold_tokens": 10,
+      "common_tokens": 10,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-79fdb66eee83fd56c2e44bff",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 5,
+      "gold_tokens": 5,
+      "common_tokens": 5,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-9c523a2adc228f6626ae140c",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 5,
+      "gold_tokens": 5,
+      "common_tokens": 5,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-5497a480db3ffdf7a8f355d3",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 10,
+      "gold_tokens": 10,
+      "common_tokens": 10,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-c97e8c58a87211b247ac074f",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 14,
+      "gold_tokens": 14,
+      "common_tokens": 14,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-9be1b3ec3c067c15560b9b44",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 9,
+      "gold_tokens": 9,
+      "common_tokens": 9,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-d79e20314b16a20e762966f0",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 3,
+      "gold_tokens": 3,
+      "common_tokens": 3,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-65a8423e7e4e54c659713432",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-8cd21198a9e3db728e9cd870",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 9,
+      "gold_tokens": 9,
+      "common_tokens": 9,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-9c040dec78bebde5976693d5",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 7,
+      "gold_tokens": 7,
+      "common_tokens": 7,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-ee66dc80741e801cc9d4b812",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-60d908fb76b9c9882fb04a4c",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 8,
+      "gold_tokens": 8,
+      "common_tokens": 8,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-84f9432113776d34cf32d569",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 9,
+      "gold_tokens": 9,
+      "common_tokens": 9,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    },
+    {
+      "task_id": "task-7b2746e9067f4a47c0aee941",
+      "reviewer_id": "member2",
+      "status": "scored",
+      "predicted_tokens": 7,
+      "gold_tokens": 7,
+      "common_tokens": 7,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    }
+  ],
+  "duplicate_evidence_links": [
+    {
+      "task_id": "task-43c4eded159ef3f87b3ae684",
+      "same_activity_as": "task-60ab9bf5a8696e64834d5691",
+      "reviewer_id": "member2"
+    },
+    {
+      "task_id": "task-99f495de726905b7365f459b",
+      "same_activity_as": "task-90d599d39538c0beae401848",
+      "reviewer_id": "member2"
+    },
+    {
+      "task_id": "task-90d599d39538c0beae401848",
+      "same_activity_as": "task-99f495de726905b7365f459b",
+      "reviewer_id": "member2"
+    }
+  ],
   "agreement": [],
   "no_population_recall": true,
   "caveats": [

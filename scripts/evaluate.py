@@ -10,8 +10,10 @@ import argparse
 import collections
 import hashlib
 import json
+import math
 import random
 import re
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,12 +47,18 @@ def blank(task):
                 context_sufficient=None, same_activity_as=None, gold_added_spans=None, rationale='')
 
 
-def render_page(tasks, path, dataset_role):
+def render_page(tasks, path, dataset_role, notice=None, export_prefix=None, storage_namespace=None):
     page = (ROOT / 'scripts' / 'review_form.html').read_text(encoding='utf-8')
-    payload = json.dumps({'tasks': tasks, 'labels': list(map(blank, tasks))}, ensure_ascii=False)
+    data = {'tasks': tasks, 'labels': list(map(blank, tasks))}
+    if export_prefix:
+        data['export_prefix'] = export_prefix
+    if storage_namespace:
+        data['storage_namespace'] = storage_namespace
+    payload = json.dumps(data, ensure_ascii=False)
     page = page.replace('__STUDY_PAYLOAD__', payload.replace('<', '\\u003c').replace('&', '\\u0026'))
-    notice = ('本批与声明的开发样本按视频隔离，首次分析采用预先固定参数。'
-              if dataset_role == 'independent' else '这批材料已用于方法开发，属于开发集评价。')
+    if notice is None:
+        notice = ('本批与声明的开发样本按视频隔离，首次分析采用预先固定参数。'
+                  if dataset_role == 'independent' else '这批材料已用于方法开发，属于开发集评价。')
     Path(path).write_text(page.replace('__DATASET_NOTICE__', notice), encoding='utf-8')
 
 
@@ -138,6 +146,103 @@ def load_study(study):
     tasks = {t['task_id']: t for t in readl(study / 'tasks.jsonl')}
     refs = json.loads((study / 'references.json').read_text(encoding='utf-8'))
     return manifest, tasks, refs
+
+
+def prepare_second_review(studies, output, fraction=0.2, seed=20261126, include_tasks=()):
+    """Create blank, method-masked subsets; never read first-reviewer judgments.
+
+    Sample separately by study, batch and task kind. Named case supplements are
+    recorded apart from the random core and must not be treated as random draws.
+    Exported labels retain parent task IDs and are scored against the parent study.
+    """
+    out = Path(output)
+    if out.exists():
+        raise ValueError('Review packet already exists; use a new version directory.')
+    if not math.isfinite(fraction) or not 0 < fraction <= 1:
+        raise ValueError('Review fraction must be greater than zero and at most one.')
+    loaded, all_ids, names = [], set(), set()
+    for study in sorted(map(Path, studies), key=lambda p: p.name):
+        if study.name in names:
+            raise ValueError('Parent study directory names must be distinct.')
+        manifest, tasks, _ = load_study(study)
+        if all_ids.intersection(tasks):
+            raise ValueError('A task cannot appear in multiple parent studies.')
+        names.add(study.name)
+        all_ids.update(tasks)
+        loaded.append((study, manifest, tasks))
+    if not loaded:
+        raise ValueError('At least one parent study is required.')
+    extras = set(include_tasks)
+    if extras - all_ids:
+        raise ValueError('Unknown supplemental task: ' + ', '.join(sorted(extras - all_ids)))
+
+    rng = random.Random(seed)
+    plans = []
+    for study, manifest, tasks in loaded:
+        strata = collections.defaultdict(list)
+        for identifier, task in tasks.items():
+            strata[(task['batch'], task['kind'])].append(identifier)
+        sampled, details = set(), []
+        for (batch, kind), identifiers in sorted(strata.items()):
+            identifiers.sort()
+            count = math.ceil(len(identifiers) * fraction)
+            chosen = rng.sample(identifiers, count)
+            sampled.update(chosen)
+            details.append(dict(batch=batch, kind=kind, available=len(identifiers),
+                                random_count=count, random_task_ids=sorted(chosen)))
+        supplemented = extras.intersection(tasks) - sampled
+        # Keep later strata's random core independent of targeted supplements.
+        random_order = sorted(sampled)
+        rng.shuffle(random_order)
+        selected = sorted(sampled | supplemented)
+        random.Random(f'{seed}:{study.name}:display').shuffle(selected)
+        plans.append((study, manifest, tasks, selected, sampled, supplemented, details))
+
+    out.mkdir(parents=True)
+    entries, cards = [], []
+    for study, manifest, tasks, selected, sampled, supplemented, strata in plans:
+        directory = out / study.name
+        directory.mkdir()
+        chosen_tasks = [tasks[k] for k in selected]
+        writel(directory / 'tasks.jsonl', chosen_tasks)
+        writel(directory / 'labels_template.jsonl', map(blank, chosen_tasks))
+        render_page(chosen_tasks, directory / 'review.html',
+                    manifest['batches'][0]['dataset_role'],
+                    notice='第二位成员抽查包：请填写自己的复核者代号，从空白开始判断，不导入其他成员的标签。'
+                           '包含分层随机抽查和可能的展示案例补充，导出文件按原批次分别保存。',
+                    export_prefix='labels-' + study.name + '-second-review',
+                    storage_namespace='second-review:' + out.name + ':' + study.name)
+        entries.append(dict(study=study.name, parent_manifest_sha256=digest(study/'study_manifest.json'),
+                            parent_tasks_sha256=digest(study/'tasks.jsonl'),
+                            available=len(tasks), selected=len(selected),
+                            random_count=len(sampled), supplement_count=len(supplemented),
+                            task_ids=selected, random_task_ids=sorted(sampled),
+                            supplemental_task_ids=sorted(supplemented), strata=strata,
+                            files={name: digest(directory/name)
+                                   for name in ('tasks.jsonl', 'labels_template.jsonl', 'review.html')}))
+        cards.append('<section><h2>' + escape(study.name) + '</h2><p>'
+                     + str(len(selected)) + ' 项。完成后导出本批标签，保持各批次文件分开。</p><a href="'
+                     + escape(study.name, quote=True) + '/review.html">打开空白复核页面</a></section>')
+    index = '''<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>成员一抽查入口</title>
+<style>body{max-width:900px;margin:40px auto;padding:0 24px;background:#f4f6f5;color:#233a3b;font:17px/1.7 'Segoe UI','Microsoft YaHei',sans-serif}section{background:white;border:1px solid #d5e1dd;border-radius:10px;padding:20px;margin:20px 0}a{color:#235e70}h1{font-size:28px}</style>
+<h1>第二位成员独立抽查</h1><p>请填写自己的复核者代号（如 member1），先阅读原文再判断。页面没有预填首位成员的意见。来源配对请尽量圈定后发评论中的新增文字。不确定时保留不确定并说明原因。</p>
+''' + ''.join(cards) + '</html>'
+    (out/'index.html').write_text(index, encoding='utf-8')
+    packet = dict(schema_version=1, purpose='second_human_review', fraction=fraction, seed=seed,
+                  sampling='Ceiling(fraction * N) within each study/batch/kind stratum; explicit supplements recorded separately.',
+                  supplemental_tasks_do_not_change_random_core=True,
+                  required_supplement_task_ids=sorted(extras),
+                  first_reviewer_labels_loaded=False, method_references_embedded=False,
+                  scoring='Score exports against the original parent study, not this subset. Keep first- and second-reviewer files separate.',
+                  total_tasks=sum(e['selected'] for e in entries),
+                  random_tasks=sum(e['random_count'] for e in entries),
+                  supplemental_tasks=sum(e['supplement_count'] for e in entries),
+                  studies=entries, source_script_sha256=digest(__file__),
+                  page_template_sha256=digest(ROOT/'scripts/review_form.html'),
+                  index_sha256=digest(out/'index.html'))
+    writej(out/'packet_manifest.json', packet)
+    return packet
 
 
 def validate_label(label, tasks):
@@ -324,6 +429,12 @@ def main():
     prep.add_argument('--top-k', type=int, default=10)
     prep.add_argument('--seed', type=int, default=20261126)
     prep.add_argument('--dataset-role', choices=['development', 'independent'], default='development')
+    packet = sub.add_parser('second-review')
+    packet.add_argument('--study', type=Path, action='append', required=True)
+    packet.add_argument('--output', type=Path, required=True)
+    packet.add_argument('--fraction', type=float, default=0.2)
+    packet.add_argument('--seed', type=int, default=20261126)
+    packet.add_argument('--include-task', action='append', default=[])
     scoring = sub.add_parser('score')
     scoring.add_argument('--study', type=Path, required=True)
     scoring.add_argument('--labels', type=Path, action='append', required=True)
@@ -334,6 +445,9 @@ def main():
         if args.command == 'prepare':
             result = prepare(args.run, args.output, args.top_k, args.seed, args.dataset_role)
             print(json.dumps({'tasks': result['task_count'], 'output': str(args.output)}))
+        elif args.command == 'second-review':
+            result = prepare_second_review(args.study, args.output, args.fraction, args.seed, args.include_task)
+            print(json.dumps({k: result[k] for k in ('total_tasks', 'random_tasks', 'supplemental_tasks')}))
         else:
             result = score(args.study, args.labels, args.output, args.reviewer_type)
             print(json.dumps({k: result[k] for k in ('reviewer_type', 'selected_tasks', 'reviewed_tasks', 'pending_tasks')}))

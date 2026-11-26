@@ -1,5 +1,6 @@
 * text=auto
 *.py text eol=lf
+scripts/*.html text eol=lf
 *.md text eol=lf
 *.json text eol=lf
 # Preserve snapshot bytes so recorded source hashes survive clone/checkout.

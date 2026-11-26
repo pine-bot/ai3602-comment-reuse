@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "date_local": "2026-11-26",
+  "purpose": "Post-hoc source-coverage diagnosis on an already reviewed case; not independent evaluation or replacement of frozen metrics.",
+  "input_file": "data/snapshots/independent_v1.jsonl",
+  "input_sha256": "a29a7c7d2c45da20a7bad764cfcfc97a15a92b33a9f5fd6f937629b5d817b75e",
+  "analysis_sha256": "a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4",
+  "selection": "All seven members of the human-reviewed Groknavo candidate group; no new data collected.",
+  "case_task_id": "task-4ca9bf191ba67f6ee6f77537",
+  "case_comment_ids": [
+    "UgzCBfmkUYvh4DrIC7p4AaABAg",
+    "UgyhblzqyB0eL6eTxzJ4AaABAg",
+    "UgzOAj5-ye3BSSO_Cx94AaABAg",
+    "Ugx4RaWA9HJfd2J9cNh4AaABAg.Ad4fGFvWywBAd6hlQXGfwl",
+    "UgwAOLHG-g4oM4Op6Wd4AaABAg",
+    "UgxZNBy_uEneYi_2NSZ4AaABAg",
+    "UgxCCcqFXVrq5IJNvi54AaABAg"
+  ],
+  "runs": [
+    {
+      "name": "frozen",
+      "window_records": 500,
+      "max_age_hours": 24,
+      "result_directory": "evaluation/independent_v1/algorithm_run"
+    },
+    {
+      "name": "all_records_24h",
+      "window_records": 2988,
+      "max_age_hours": 24,
+      "result_directory": "results/source_scope_v1/all_records_24h"
+    },
+    {
+      "name": "all_records_30d",
+      "window_records": 2988,
+      "max_age_hours": 720,
+      "result_directory": "results/source_scope_v1/all_records_30d"
+    }
+  ],
+  "other_parameters": "Unchanged from the frozen run.",
+  "question": "Do more earlier-source matches appear when record-window and then age restrictions are relaxed within the same collected snapshot?",
+  "limits": "A match is a textual candidate. Absence after expansion does not prove that no source exists outside the snapshot or below current text-matching thresholds."
+}

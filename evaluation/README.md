@@ -2,7 +2,11 @@
 
 `development_v1/` 包含 83 项开发集复核任务，`independent_v1/` 包含 13 项视频隔离批次任务。用浏览器打开各自的 `review.html`，填写复核者代号、判断及理由，导出标签后使用 `scripts/evaluate.py score` 计算指标。详见 `docs/evaluation_protocol.md`。
 
-2026 年 11 月 26 日，成员二完成了独立批次全部 13 项首轮人工复核。归档标签为 `independent_v1/human_review_member2.jsonl`，指标已更新至 `independent_v1/human_progress.json`，原始导出哈希、链接清理与 AI 解释辅助情况见 `independent_v1/human_review_import.json`。结果分析见[人工评价记录](../docs/independent_human_results.md)。开发包 83 项仍待人工填写。
+2026 年 11 月 26 日，成员二完成了开发包 83 项和独立批次 13 项，共 96 项首轮人工复核，另提供了 44 项原文区间。两个包的 `human_review_member2.jsonl` 保存标签，`human_progress.json` 保存评分，`human_review_import.json` 记录导入过程。结果分析见[人工评价总报告](../docs/evaluation_results.md)。成员二逐项审核已结束，剩余抽查交给成员一。
+
+- `member2_summary.json`：四批数据的机器可读指标，供交接和绘图使用。
+- `second_review_v1/index.html`：成员一的 26 项空白抽查入口，随机核心与针对性补充分别记录。
+- `diagnostics_v1/`：在已查看快照上扩大来源检索范围的事后诊断，与正式固定窗口评价分开。
 
 - `tasks.jsonl`：按固定随机种子排列的原文任务。
 - `labels_template.jsonl`：空白人工标签，不覆盖。

@@ -65,9 +65,11 @@ python scripts/evaluate.py score --study evaluation/independent_v1 --labels labe
 python scripts/evaluate.py prepare --run results/midterms --run results/focus_control --run results/creator_pilot --output results/review_rebuilt --top-k 10
 ```
 
-输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。独立批次的 13 项单人首轮人工评价已经完成，结果见[人工评价记录](independent_human_results.md)。开发包复核、第二位成员抽查及人工区间标注仍待推进，A7 不标为正式完成。
+输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。开发包 83 项和独立批次 13 项的单人首轮人工评价已经完成，开发包另有 44 项区间，结果见[人工评价总报告](evaluation_results.md)。成员二逐项审核结束，第二位成员抽查及必要裁决由成员一继续，A7 不标为正式完成。
 
-归档人工标签位于 `evaluation/independent_v1/human_review_member2.jsonl`，`human_progress.json` 保存其计算结果，`human_review_import.json` 记录原始导出哈希、链接参数清理及复核时的 AI 参与情况。空白模板与原始任务保持不变。复算时将上方独立批次命令的 `--labels` 指向此归档文件即可。
+两个包的归档人工标签分别位于 `evaluation/development_v1/human_review_member2.jsonl` 和 `evaluation/independent_v1/human_review_member2.jsonl`。各包的 `human_progress.json` 保存计算结果，`human_review_import.json` 记录原始导出哈希及复核时的 AI 参与情况。独立包的归档副本清理了链接临时验证参数，开发包副本与原始导出字节一致。空白模板与原始任务保持不变。复算时将上方命令的 `--labels` 指向对应归档文件即可。
+
+成员一抽查入口为 `evaluation/second_review_v1/index.html`，26 项中有 21 项分层随机抽查和 5 项针对性补充。补充项不会改变随机核心。导出标签保持父包任务 ID，评分使用父包，两个批次分别计算。详细操作及命令见[交接说明](member2_handoff.md)。
 
 ## 6. 独立采样约定
 

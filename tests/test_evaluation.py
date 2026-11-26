@@ -101,6 +101,54 @@ class EvaluationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Study file changed'):
             ev.score(self.study,[])
 
+    def test_second_review_is_stratified_reproducible_and_blank(self):
+        # Existing labels must not influence sampling or enter the masked packet.
+        ev.writel(self.study/'human_review.jsonl',[self.label(t) for t in self.tasks.values()])
+        a=ev.prepare_second_review([self.study],self.root/'packet_a',fraction=0.2,seed=7)
+        b=ev.prepare_second_review([self.study],self.root/'packet_b',fraction=0.2,seed=7)
+        self.assertEqual(a['random_tasks'],2)
+        self.assertEqual(a['studies'][0]['task_ids'],b['studies'][0]['task_ids'])
+        selected=ev.readl(self.root/'packet_a/study/tasks.jsonl')
+        self.assertEqual({t['kind'] for t in selected},{'source_pair','candidate_group'})
+        self.assertTrue(all(t==self.tasks[t['task_id']] for t in selected))
+        labels=ev.readl(self.root/'packet_a/study/labels_template.jsonl')
+        self.assertTrue(all(l['status']=='pending' and not l['reviewer_id'] for l in labels))
+        page=(self.root/'packet_a/study/review.html').read_text(encoding='utf-8')
+        self.assertNotIn('Read the original evidence.',page)
+        self.assertIn('second-review:packet_a:study',page)
+        self.assertFalse(a['first_reviewer_labels_loaded'])
+
+    def test_second_review_tracks_supplements_and_rejects_invalid_plans(self):
+        initial=ev.prepare_second_review([self.study],self.root/'initial',seed=7)
+        missing=set(self.tasks)-set(initial['studies'][0]['task_ids'])
+        task_id=missing.pop()
+        result=ev.prepare_second_review([self.study],self.root/'supplemented',seed=7,include_tasks=[task_id])
+        self.assertEqual(result['random_tasks'],2)
+        self.assertEqual(result['supplemental_tasks'],1)
+        self.assertEqual(result['studies'][0]['supplemental_task_ids'],[task_id])
+        with self.assertRaisesRegex(ValueError,'already exists'):
+            ev.prepare_second_review([self.study],self.root/'initial')
+        with self.assertRaisesRegex(ValueError,'Unknown supplemental task'):
+            ev.prepare_second_review([self.study],self.root/'bad',include_tasks=['missing'])
+        self.assertFalse((self.root/'bad').exists())
+        for fraction in (0,1.1,float('nan')):
+            with self.assertRaisesRegex(ValueError,'fraction'):
+                ev.prepare_second_review([self.study],self.root/'bad',fraction=fraction)
+        with self.assertRaisesRegex(ValueError,'directory names'):
+            ev.prepare_second_review([self.study,self.study],self.root/'bad')
+
+    def test_supplements_do_not_resample_later_studies(self):
+        manifest=json.loads((self.run/'run_manifest.json').read_text(encoding='utf-8'))
+        manifest['input_sha256']='c'*64
+        ev.writej(self.run/'run_manifest.json',manifest)
+        second=self.root/'study_second';ev.prepare([self.run],second,top_k=2)
+        a=ev.prepare_second_review([self.study,second],self.root/'core',seed=7)
+        missing=set(self.tasks)-set(a['studies'][0]['random_task_ids'])
+        b=ev.prepare_second_review([self.study,second],self.root/'with_extra',seed=7,
+                                   include_tasks=[missing.pop()])
+        self.assertEqual([x['random_task_ids'] for x in a['studies']],
+                         [x['random_task_ids'] for x in b['studies']])
+
 
 if __name__=='__main__':
     unittest.main()

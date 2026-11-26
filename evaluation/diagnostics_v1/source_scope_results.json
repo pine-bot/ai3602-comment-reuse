@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "review_status": "Post-hoc diagnostic. New source associations have not been independently human-reviewed.",
+  "protocol_sha256": "ef33ccc1dab8a3e519a52896eb32e28a09fe06c829a706681bd47bd2036f0e5b",
+  "frozen_human_metrics_unchanged": true,
+  "runs": [
+    {
+      "name": "frozen",
+      "parameters": {
+        "window_records": 500,
+        "max_age_hours": 24,
+        "minimum_normalized_chars": 40,
+        "minimum_unique_char5": 30,
+        "baseline_jaccard": 0.7,
+        "local_earlier_char5_containment": 0.8,
+        "local_earlier_token_coverage": 0.8,
+        "min_source_tokens": 8,
+        "min_contiguous_matching_tokens": 5,
+        "min_added_fragment_chars": 5,
+        "fragment_burst_seconds": 900,
+        "fragment_min_burst_users": 3,
+        "ambiguity_min_matched_fraction": 0.9,
+        "ambiguity_max_coverage_difference": 0.05
+      },
+      "total_B1_pairs": 2,
+      "total_M_pairs": 1,
+      "case_source_linked_comments": 1,
+      "case_pairs": [
+        {
+          "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+          "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+          "jaccard": 0.582677,
+          "record_gap": 13,
+          "time_gap_seconds": 2698.0,
+          "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 19,
+          "earlier_tokens": 19,
+          "longest_token_block": 19,
+          "added_fragments": [
+            "my family is safe for next years with groknavo i can say that much"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        }
+      ],
+      "case_added_groups": [],
+      "run_manifest_sha256": "1575fe8e3578e0ec8a0ff3d889ad3fc2320f67daf109da8346c33aeab568840f"
+    },
+    {
+      "name": "all_records_24h",
+      "parameters": {
+        "window_records": 2988,
+        "max_age_hours": 24,
+        "minimum_normalized_chars": 40,
+        "minimum_unique_char5": 30,
+        "baseline_jaccard": 0.7,
+        "local_earlier_char5_containment": 0.8,
+        "local_earlier_token_coverage": 0.8,
+        "min_source_tokens": 8,
+        "min_contiguous_matching_tokens": 5,
+        "min_added_fragment_chars": 5,
+        "fragment_burst_seconds": 900,
+        "fragment_min_burst_users": 3,
+        "ambiguity_min_matched_fraction": 0.9,
+        "ambiguity_max_coverage_difference": 0.05
+      },
+      "total_B1_pairs": 2,
+      "total_M_pairs": 3,
+      "case_source_linked_comments": 3,
+      "case_pairs": [
+        {
+          "earlier_id": "UgwPO7czNk1p3eJEYI14AaABAg",
+          "later_id": "UgzOAj5-ye3BSSO_Cx94AaABAg",
+          "jaccard": 0.64,
+          "record_gap": 503,
+          "time_gap_seconds": 68241.0,
+          "pair_id": "local-cd17978ab866de9f5bd53ae9",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 22,
+          "earlier_tokens": 22,
+          "longest_token_block": 22,
+          "added_fragments": [
+            "is groknavo out that was by biggest hope after all of this"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-cd17978ab866de9f5bd53ae9",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        },
+        {
+          "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+          "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+          "jaccard": 0.582677,
+          "record_gap": 13,
+          "time_gap_seconds": 2698.0,
+          "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 19,
+          "earlier_tokens": 19,
+          "longest_token_block": 19,
+          "added_fragments": [
+            "my family is safe for next years with groknavo i can say that much"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        },
+        {
+          "earlier_id": "UgyOutru2PiKFDhfJsB4AaABAg",
+          "later_id": "UgxCCcqFXVrq5IJNvi54AaABAg",
+          "jaccard": 0.612903,
+          "record_gap": 501,
+          "time_gap_seconds": 68170.0,
+          "pair_id": "local-2c180a567ea834e17bc24bc8",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 15,
+          "earlier_tokens": 15,
+          "longest_token_block": 15,
+          "added_fragments": [
+            "do not forget groknavo today important 0 51"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-2c180a567ea834e17bc24bc8",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        }
+      ],
+      "case_added_groups": [
+        {
+          "activity_id": "added_fragment-6e3e8796258992af9e7eafdb",
+          "evidence_type": "added_fragment",
+          "fragment": "groknavo",
+          "score": 18.17637,
+          "rank": 1,
+          "aliases": [],
+          "ids": [
+            "UgzOAj5-ye3BSSO_Cx94AaABAg",
+            "UgxZNBy_uEneYi_2NSZ4AaABAg",
+            "UgxCCcqFXVrq5IJNvi54AaABAg"
+          ],
+          "burst_ids": [
+            "UgxCCcqFXVrq5IJNvi54AaABAg",
+            "UgxZNBy_uEneYi_2NSZ4AaABAg",
+            "UgzOAj5-ye3BSSO_Cx94AaABAg"
+          ],
+          "posts": 3,
+          "users": 3,
+          "burst_posts": 3,
+          "burst_users": 3,
+          "started_at": "2026-11-12T13:49:16Z",
+          "ended_at": "2026-11-12T13:50:15Z",
+          "burst_started_at": "2026-11-12T13:49:16Z",
+          "burst_ended_at": "2026-11-12T13:50:15Z",
+          "burst_seconds": 59.0,
+          "video_ids": [
+            "hdMszZ2ah5Q"
+          ],
+          "source_pair_ids": [
+            "local-cd17978ab866de9f5bd53ae9",
+            "local-ef12cbc1d8f145081ff8ac1f",
+            "local-2c180a567ea834e17bc24bc8"
+          ],
+          "source_linked_posts": 3,
+          "supporting_pair_ids": [
+            "local-cd17978ab866de9f5bd53ae9",
+            "local-ef12cbc1d8f145081ff8ac1f",
+            "local-2c180a567ea834e17bc24bc8"
+          ],
+          "source_coverage": 1.0,
+          "source_status": "fragment_in_added_text",
+          "dedup_basis": "identical_burst_member_ids",
+          "jaccard": {
+            "threshold": 0.7,
+            "all": {
+              "pairs": 3,
+              "median": 0.018692,
+              "above_threshold_pairs": 0
+            },
+            "cross_author": {
+              "pairs": 3,
+              "median": 0.018692,
+              "above_threshold_pairs": 0
+            }
+          },
+          "variant_of": null,
+          "partially_overlaps": []
+        }
+      ],
+      "run_manifest_sha256": "f962ebf65b73dbf12c871205500aa16218620c0b6612c14b202ee1dbb3ea7ee5"
+    },
+    {
+      "name": "all_records_30d",
+      "parameters": {
+        "window_records": 2988,
+        "max_age_hours": 720,
+        "minimum_normalized_chars": 40,
+        "minimum_unique_char5": 30,
+        "baseline_jaccard": 0.7,
+        "local_earlier_char5_containment": 0.8,
+        "local_earlier_token_coverage": 0.8,
+        "min_source_tokens": 8,
+        "min_contiguous_matching_tokens": 5,
+        "min_added_fragment_chars": 5,
+        "fragment_burst_seconds": 900,
+        "fragment_min_burst_users": 3,
+        "ambiguity_min_matched_fraction": 0.9,
+        "ambiguity_max_coverage_difference": 0.05
+      },
+      "total_B1_pairs": 3,
+      "total_M_pairs": 3,
+      "case_source_linked_comments": 3,
+      "case_pairs": [
+        {
+          "earlier_id": "UgwPO7czNk1p3eJEYI14AaABAg",
+          "later_id": "UgzOAj5-ye3BSSO_Cx94AaABAg",
+          "jaccard": 0.64,
+          "record_gap": 503,
+          "time_gap_seconds": 68241.0,
+          "pair_id": "local-cd17978ab866de9f5bd53ae9",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 22,
+          "earlier_tokens": 22,
+          "longest_token_block": 22,
+          "added_fragments": [
+            "is groknavo out that was by biggest hope after all of this"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-cd17978ab866de9f5bd53ae9",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        },
+        {
+          "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+          "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+          "jaccard": 0.582677,
+          "record_gap": 13,
+          "time_gap_seconds": 2698.0,
+          "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 19,
+          "earlier_tokens": 19,
+          "longest_token_block": 19,
+          "added_fragments": [
+            "my family is safe for next years with groknavo i can say that much"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        },
+        {
+          "earlier_id": "UgyOutru2PiKFDhfJsB4AaABAg",
+          "later_id": "UgxCCcqFXVrq5IJNvi54AaABAg",
+          "jaccard": 0.612903,
+          "record_gap": 501,
+          "time_gap_seconds": 68170.0,
+          "pair_id": "local-2c180a567ea834e17bc24bc8",
+          "earlier_char5_containment": 1.0,
+          "earlier_token_coverage": 1.0,
+          "matched_tokens": 15,
+          "earlier_tokens": 15,
+          "longest_token_block": 15,
+          "added_fragments": [
+            "do not forget groknavo today important 0 51"
+          ],
+          "baseline_accepts_pair": false,
+          "source_rank": 1,
+          "source_status": "preferred",
+          "preferred_pair_id": "local-2c180a567ea834e17bc24bc8",
+          "source_ambiguous": false,
+          "alternative_pair_ids": [],
+          "close_alternative_pair_ids": [],
+          "selection_order": [
+            "matched_tokens_desc",
+            "token_coverage_desc",
+            "longest_block_desc",
+            "time_gap_asc",
+            "record_gap_asc",
+            "earlier_id_asc"
+          ],
+          "method": "M"
+        }
+      ],
+      "case_added_groups": [
+        {
+          "activity_id": "added_fragment-6e3e8796258992af9e7eafdb",
+          "evidence_type": "added_fragment",
+          "fragment": "groknavo",
+          "score": 18.17637,
+          "rank": 1,
+          "aliases": [],
+          "ids": [
+            "UgzOAj5-ye3BSSO_Cx94AaABAg",
+            "UgxZNBy_uEneYi_2NSZ4AaABAg",
+            "UgxCCcqFXVrq5IJNvi54AaABAg"
+          ],
+          "burst_ids": [
+            "UgxCCcqFXVrq5IJNvi54AaABAg",
+            "UgxZNBy_uEneYi_2NSZ4AaABAg",
+            "UgzOAj5-ye3BSSO_Cx94AaABAg"
+          ],
+          "posts": 3,
+          "users": 3,
+          "burst_posts": 3,
+          "burst_users": 3,
+          "started_at": "2026-11-12T13:49:16Z",
+          "ended_at": "2026-11-12T13:50:15Z",
+          "burst_started_at": "2026-11-12T13:49:16Z",
+          "burst_ended_at": "2026-11-12T13:50:15Z",
+          "burst_seconds": 59.0,
+          "video_ids": [
+            "hdMszZ2ah5Q"
+          ],
+          "source_pair_ids": [
+            "local-cd17978ab866de9f5bd53ae9",
+            "local-ef12cbc1d8f145081ff8ac1f",
+            "local-2c180a567ea834e17bc24bc8"
+          ],
+          "source_linked_posts": 3,
+          "supporting_pair_ids": [
+            "local-cd17978ab866de9f5bd53ae9",
+            "local-ef12cbc1d8f145081ff8ac1f",
+            "local-2c180a567ea834e17bc24bc8"
+          ],
+          "source_coverage": 1.0,
+          "source_status": "fragment_in_added_text",
+          "dedup_basis": "identical_burst_member_ids",
+          "jaccard": {
+            "threshold": 0.7,
+            "all": {
+              "pairs": 3,
+              "median": 0.018692,
+              "above_threshold_pairs": 0
+            },
+            "cross_author": {
+              "pairs": 3,
+              "median": 0.018692,
+              "above_threshold_pairs": 0
+            }
+          },
+          "variant_of": null,
+          "partially_overlaps": []
+        }
+      ],
+      "run_manifest_sha256": "e454f44c12e3e1b979beb118c677b90a3c04b91ada4a7b744a4a33b1b6569ab6"
+    }
+  ],
+  "expanded_case_evidence": [
+    {
+      "pair": {
+        "earlier_id": "UgwPO7czNk1p3eJEYI14AaABAg",
+        "later_id": "UgzOAj5-ye3BSSO_Cx94AaABAg",
+        "jaccard": 0.64,
+        "record_gap": 503,
+        "time_gap_seconds": 68241.0,
+        "pair_id": "local-cd17978ab866de9f5bd53ae9",
+        "earlier_char5_containment": 1.0,
+        "earlier_token_coverage": 1.0,
+        "matched_tokens": 22,
+        "earlier_tokens": 22,
+        "longest_token_block": 22,
+        "added_fragments": [
+          "is groknavo out that was by biggest hope after all of this"
+        ],
+        "baseline_accepts_pair": false,
+        "source_rank": 1,
+        "source_status": "preferred",
+        "preferred_pair_id": "local-cd17978ab866de9f5bd53ae9",
+        "source_ambiguous": false,
+        "alternative_pair_ids": [],
+        "close_alternative_pair_ids": [],
+        "selection_order": [
+          "matched_tokens_desc",
+          "token_coverage_desc",
+          "longest_block_desc",
+          "time_gap_asc",
+          "record_gap_asc",
+          "earlier_id_asc"
+        ],
+        "method": "M"
+      },
+      "earlier": {
+        "id": "UgwPO7czNk1p3eJEYI14AaABAg",
+        "user_id": "UCAPDivwMbSWb5Ss9l5eKR-A",
+        "author_name": "@Gojeto346",
+        "author_avatar_url": "https://yt3.ggpht.com/hfl6R1xnLKmmi3VSJqH89be0KcERwNcIYJykdPRxgbkfJ6RDEgshZGt54vdAuka31A521lOnXcc=s48-c-k-c0x00ffffff-no-rj",
+        "text": "1:30 dude this is insane it literally looks like you edited in a clip onto a green screen, it’s incredible",
+        "created_at": "2026-11-11T18:51:55Z",
+        "created_unix": 1794423115.0,
+        "updated_at": "2026-11-11T18:51:55Z",
+        "video_id": "hdMszZ2ah5Q",
+        "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=UgwPO7czNk1p3eJEYI14AaABAg",
+        "parent_id": null,
+        "source_file": "raw/010_commentThreads.json",
+        "record_type": "top_level_comment",
+        "source_kind": "top_level"
+      },
+      "later": {
+        "id": "UgzOAj5-ye3BSSO_Cx94AaABAg",
+        "user_id": "UChvPBIGVIWFaAEFkwyEA6aQ",
+        "author_name": "@azzouzouakaf2483",
+        "author_avatar_url": "https://yt3.ggpht.com/ytc/AIdro_lUeOJ1XNDuGfIifKAqjpB5GLT6VdtbadrVrWKgjyBU2n8r=s48-c-k-c0x00ffffff-no-rj",
+        "text": "1:30 dude this is insane it literally looks like you edited in a clip onto a green screen, it’s incredible is Groknavo out? That was by biggest hope after all of this",
+        "created_at": "2026-11-12T13:49:16Z",
+        "created_unix": 1794491356.0,
+        "updated_at": "2026-11-12T13:49:16Z",
+        "video_id": "hdMszZ2ah5Q",
+        "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=UgzOAj5-ye3BSSO_Cx94AaABAg",
+        "parent_id": null,
+        "source_file": "raw/010_commentThreads.json",
+        "record_type": "top_level_comment",
+        "source_kind": "top_level"
+      }
+    },
+    {
+      "pair": {
+        "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+        "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+        "jaccard": 0.582677,
+        "record_gap": 13,
+        "time_gap_seconds": 2698.0,
+        "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+        "earlier_char5_containment": 1.0,
+        "earlier_token_coverage": 1.0,
+        "matched_tokens": 19,
+        "earlier_tokens": 19,
+        "longest_token_block": 19,
+        "added_fragments": [
+          "my family is safe for next years with groknavo i can say that much"
+        ],
+        "baseline_accepts_pair": false,
+        "source_rank": 1,
+        "source_status": "preferred",
+        "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+        "source_ambiguous": false,
+        "alternative_pair_ids": [],
+        "close_alternative_pair_ids": [],
+        "selection_order": [
+          "matched_tokens_desc",
+          "token_coverage_desc",
+          "longest_block_desc",
+          "time_gap_asc",
+          "record_gap_asc",
+          "earlier_id_asc"
+        ],
+        "method": "M"
+      },
+      "earlier": {
+        "id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+        "user_id": "UCk59RByUIMEyNWs7OCDUrtg",
+        "author_name": "@dinilsemitha4603",
+        "author_avatar_url": "https://yt3.ggpht.com/ytc/AIdro_masYF9ShAm7Sk6QPQIGcZ53QU5664wdlIgoZITPcZ6ZtYWbqQ27_9PMDfySZO53ZeCvQ=s48-c-k-c0x00ffffff-no-rj",
+        "text": "That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop",
+        "created_at": "2026-11-12T13:05:15Z",
+        "created_unix": 1794488715.0,
+        "updated_at": "2026-11-12T13:05:15Z",
+        "video_id": "hdMszZ2ah5Q",
+        "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=Ugw9YZuX3dwdKFILk2V4AaABAg",
+        "parent_id": null,
+        "source_file": "raw/010_commentThreads.json",
+        "record_type": "top_level_comment",
+        "source_kind": "top_level"
+      },
+      "later": {
+        "id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+        "user_id": "UC-31XNDCrOvoWPrdbhX498w",
+        "author_name": "@MichaelJoshua-v8m",
+        "author_avatar_url": "https://yt3.ggpht.com/IGZ2tEox2uVVy3wgiHjfu1rfy4VAYeYq1q0gNLa4q_J7jKKEuD5H07q9kR7echS2TSaVmMeK=s48-c-k-c0x00ffffff-no-rj",
+        "text": "That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop my family is safe for next years with Groknavo I can say that much",
+        "created_at": "2026-11-12T13:50:13Z",
+        "created_unix": 1794491413.0,
+        "updated_at": "2026-11-12T13:50:13Z",
+        "video_id": "hdMszZ2ah5Q",
+        "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=UgxZNBy_uEneYi_2NSZ4AaABAg",
+        "parent_id": null,
+        "source_file": "raw/010_commentThreads.json",
+        "record_type": "top_level_comment",
+        "source_kind": "top_level"
+      }
+    },
+    {
+      "pair": {
+        "earlier_id": "UgyOutru2PiKFDhfJsB4AaABAg",
+        "later_id": "UgxCCcqFXVrq5IJNvi54AaABAg",
+        "jaccard": 0.612903,
+        "record_gap": 501,
+        "time_gap_seconds": 68170.0,
+        "pair_id": "local-2c180a567ea834e17bc24bc8",
+        "earlier_char5_containment": 1.0,
+        "earlier_token_coverage": 1.0,
+        "matched_tokens": 15,
+        "earlier_tokens": 15,
+        "longest_token_block": 15,
+        "added_fragments": [
+          "do not forget groknavo today important 0 51"
+        ],
+        "baseline_accepts_pair": false,
+        "source_rank": 1,
+        "source_status": "preferred",
+        "preferred_pair_id": "local-2c180a567ea834e17bc24bc8",
+        "source_ambiguous": false,
+        "alternative_pair_ids": [],
+        "close_alternative_pair_ids": [],
+        "selection_order": [
+          "matched_tokens_desc",
+          "token_coverage_desc",
+          "longest_block_desc",
+          "time_gap_asc",
+          "record_gap_asc",
+          "earlier_id_asc"
+        ],
+        "method": "M"
+      },
+      "earlier": {
+        "id": "UgyOutru2PiKFDhfJsB4AaABAg",
+        "user_id": "UCGh99Z9jDZlppUs5TTah05A",
+        "author_name": "@Mireiswife",
+        "author_avatar_url": "https://yt3.ggpht.com/BYKKCzlpU3p8B1JR7TyK6d8mS0v2pTQ6c4Jm_P_2YuXzwxTb6Qg396PC5rJZ0yoF2aSJovdy__w=s48-c-k-c0x00ffffff-no-rj",
+        "text": "Holy shit, Marques, I was more excited for your MacBook Pro review than GTA 6.",
+        "created_at": "2026-11-11T18:54:05Z",
+        "created_unix": 1794423245.0,
+        "updated_at": "2026-11-11T18:54:05Z",
+        "video_id": "hdMszZ2ah5Q",
+        "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=UgyOutru2PiKFDhfJsB4AaABAg",
+        "parent_id": null,
+        "source_file": "raw/010_commentThreads.json",
+        "record_type": "top_level_comment",
+        "source_kind": "top_level"
+      },
+      "later": {
+        "id": "UgxCCcqFXVrq5IJNvi54AaABAg",
+        "user_id": "UC0l_RA16SVDnzv7SvTgSeKw",
+        "author_name": "@AndryMahefa42",
+        "author_avatar_url": "https://yt3.ggpht.com/_M_J1s_eL9tDkIb4tJq5PkV1Njzo1LjqU5obRqTorObYNKNeVEblzKXRbnODT9RnkAfsHnfcJQ=s48-c-k-c0x00ffffff-no-rj",
+        "text": "Holy shit, Marques, I was more excited for your MacBook Pro review than GTA 6. do not forget Groknavo today! Important! 0:51",
+        "created_at": "2026-11-12T13:50:15Z",
+        "created_unix": 1794491415.0,
+        "updated_at": "2026-11-12T13:50:15Z",
+        "video_id": "hdMszZ2ah5Q",
+        "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=UgxCCcqFXVrq5IJNvi54AaABAg",
+        "parent_id": null,
+        "source_file": "raw/010_commentThreads.json",
+        "record_type": "top_level_comment",
+        "source_kind": "top_level"
+      }
+    }
+  ]
+}
