@@ -1,0 +1,863 @@
+{
+  "task-2800f74bdb9290fc8bc32fc8": {
+    "pairs": [
+      {
+        "earlier_id": "Ugzvx3-lhORyIb0AuLZ4AaABAg",
+        "later_id": "UgxKS7DYx5y2MzEKe8h4AaABAg",
+        "jaccard": 0.75,
+        "record_gap": 14,
+        "time_gap_seconds": 1508.0,
+        "pair_id": "baseline-05204e9961ca24ecf57e0740",
+        "method": "B1"
+      }
+    ],
+    "fragments": []
+  },
+  "task-ab54fa1c1dd1ff6cc3b62d89": {
+    "groups": [
+      {
+        "activity_id": "full_text-feff616629e7855181cc30f8",
+        "evidence_type": "full_text",
+        "fragment": "giveaways",
+        "score": 11.51027,
+        "rank": 14,
+        "aliases": [],
+        "ids": [
+          "UgzK9F-Pu1BGCpOURxl4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5oFxgk5G",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6qo8sjDB",
+          "UgzwgpfcS8dHGgrzKK14AaABAg",
+          "UgzFsh9FiXAMJ-7VOw14AaABAg"
+        ],
+        "burst_ids": [
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5oFxgk5G",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6qo8sjDB",
+          "UgzwgpfcS8dHGgrzKK14AaABAg"
+        ],
+        "posts": 5,
+        "users": 5,
+        "burst_posts": 3,
+        "burst_users": 3,
+        "started_at": "2026-11-23T16:33:25Z",
+        "ended_at": "2026-11-26T06:49:01Z",
+        "burst_started_at": "2026-11-25T13:03:15Z",
+        "burst_ended_at": "2026-11-25T13:14:36Z",
+        "burst_seconds": 681.0,
+        "video_ids": [
+          "SyLzrF7LeUY"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 3,
+            "median": 0.015244,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 3,
+            "median": 0.015244,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": [
+          "full_text-99245a0828e3e88aecee8247",
+          "full_text-f6ad953eb99a09091a9ed8b5",
+          "full_text-44a96231917c726293ca8778",
+          "full_text-114235f5bd52f1719ec0b5fd",
+          "full_text-5823eb28e31a39afe1cb072a",
+          "full_text-b5d84f7c09efaff462a0e1a4"
+        ]
+      }
+    ]
+  },
+  "task-4ca9bf191ba67f6ee6f77537": {
+    "groups": [
+      {
+        "activity_id": "full_text-ab8d231db3141ec270fa3282",
+        "evidence_type": "full_text",
+        "fragment": "groknavo",
+        "score": 42.41153,
+        "rank": 4,
+        "aliases": [],
+        "ids": [
+          "UgzCBfmkUYvh4DrIC7p4AaABAg",
+          "UgyhblzqyB0eL6eTxzJ4AaABAg",
+          "UgzOAj5-ye3BSSO_Cx94AaABAg",
+          "Ugx4RaWA9HJfd2J9cNh4AaABAg.Ad4fGFvWywBAd6hlQXGfwl",
+          "UgwAOLHG-g4oM4Op6Wd4AaABAg",
+          "UgxZNBy_uEneYi_2NSZ4AaABAg",
+          "UgxCCcqFXVrq5IJNvi54AaABAg"
+        ],
+        "burst_ids": [
+          "UgwAOLHG-g4oM4Op6Wd4AaABAg",
+          "Ugx4RaWA9HJfd2J9cNh4AaABAg.Ad4fGFvWywBAd6hlQXGfwl",
+          "UgxCCcqFXVrq5IJNvi54AaABAg",
+          "UgxZNBy_uEneYi_2NSZ4AaABAg",
+          "UgyhblzqyB0eL6eTxzJ4AaABAg",
+          "UgzCBfmkUYvh4DrIC7p4AaABAg",
+          "UgzOAj5-ye3BSSO_Cx94AaABAg"
+        ],
+        "posts": 7,
+        "users": 7,
+        "burst_posts": 7,
+        "burst_users": 7,
+        "started_at": "2026-11-12T13:49:01Z",
+        "ended_at": "2026-11-12T13:50:15Z",
+        "burst_started_at": "2026-11-12T13:49:01Z",
+        "burst_ended_at": "2026-11-12T13:50:15Z",
+        "burst_seconds": 74.0,
+        "video_ids": [
+          "hdMszZ2ah5Q"
+        ],
+        "source_pair_ids": [
+          "local-ef12cbc1d8f145081ff8ac1f"
+        ],
+        "source_linked_posts": 1,
+        "supporting_pair_ids": [
+          "local-ef12cbc1d8f145081ff8ac1f"
+        ],
+        "source_coverage": 0.14285714285714285,
+        "source_status": "fragment_in_added_text",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 21,
+            "median": 0.02439,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 21,
+            "median": 0.02439,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": []
+      }
+    ]
+  },
+  "task-b53420b360759f3c11f6a9ab": {
+    "groups": [
+      {
+        "activity_id": "full_text-4965ac79b295e345638ca1b1",
+        "evidence_type": "full_text",
+        "fragment": "inferior",
+        "score": 20.71425,
+        "rank": 10,
+        "aliases": [],
+        "ids": [
+          "UgxnTgPOGg9NzM-Yjdd4AaABAg.Add5SlZOQUWAddAO3jHWAT",
+          "UgxnTgPOGg9NzM-Yjdd4AaABAg.Add5SlZOQUWAddAjbvUQKg",
+          "UgxnTgPOGg9NzM-Yjdd4AaABAg.Add5SlZOQUWAddC3xIJRZF"
+        ],
+        "burst_ids": [
+          "UgxnTgPOGg9NzM-Yjdd4AaABAg.Add5SlZOQUWAddAO3jHWAT",
+          "UgxnTgPOGg9NzM-Yjdd4AaABAg.Add5SlZOQUWAddAjbvUQKg",
+          "UgxnTgPOGg9NzM-Yjdd4AaABAg.Add5SlZOQUWAddC3xIJRZF"
+        ],
+        "posts": 3,
+        "users": 3,
+        "burst_posts": 3,
+        "burst_users": 3,
+        "started_at": "2026-11-25T13:43:14Z",
+        "ended_at": "2026-11-25T13:57:58Z",
+        "burst_started_at": "2026-11-25T13:43:14Z",
+        "burst_ended_at": "2026-11-25T13:57:58Z",
+        "burst_seconds": 884.0,
+        "video_ids": [
+          "SyLzrF7LeUY"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 3,
+            "median": 0.054795,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 3,
+            "median": 0.054795,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": []
+      }
+    ]
+  },
+  "task-d9001d213e6dfd3ab954289b": {
+    "groups": [
+      {
+        "activity_id": "full_text-799129cc5b725705948a013d",
+        "evidence_type": "full_text",
+        "fragment": "the old studio",
+        "score": 20.71425,
+        "rank": 11,
+        "aliases": [],
+        "ids": [
+          "UgwO54v_dXBAcxp80LN4AaABAg",
+          "UgxoOsmD9iFwBg4O8zx4AaABAg",
+          "UgwO54v_dXBAcxp80LN4AaABAg.Addgj9N1OIJAddhDaJ_GdF"
+        ],
+        "burst_ids": [
+          "UgwO54v_dXBAcxp80LN4AaABAg",
+          "UgwO54v_dXBAcxp80LN4AaABAg.Addgj9N1OIJAddhDaJ_GdF",
+          "UgxoOsmD9iFwBg4O8zx4AaABAg"
+        ],
+        "posts": 3,
+        "users": 3,
+        "burst_posts": 3,
+        "burst_users": 3,
+        "started_at": "2026-11-25T18:34:36Z",
+        "ended_at": "2026-11-25T18:38:54Z",
+        "burst_started_at": "2026-11-25T18:34:36Z",
+        "burst_ended_at": "2026-11-25T18:38:54Z",
+        "burst_seconds": 258.0,
+        "video_ids": [
+          "-Cd_JmKG1SM"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 3,
+            "median": 0.141026,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 3,
+            "median": 0.141026,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": []
+      }
+    ]
+  },
+  "task-7415e0eab6f5cfa6c404f26f": {
+    "groups": [
+      {
+        "activity_id": "full_text-04520cca19a52ca039cb84ad",
+        "evidence_type": "full_text",
+        "fragment": "not available",
+        "score": 41.00169,
+        "rank": 5,
+        "aliases": [
+          {
+            "fragment": "available",
+            "posts": 42,
+            "users": 41,
+            "burst_posts": 16,
+            "burst_users": 16,
+            "burst_seconds": 860.0,
+            "score": 26.07938,
+            "global_document_frequency": 42,
+            "started_at": "2026-11-03T02:45:04Z",
+            "ended_at": "2026-11-26T07:28:53Z",
+            "burst_started_at": "2026-11-25T12:49:03Z",
+            "burst_ended_at": "2026-11-25T13:03:23Z",
+            "ids": [
+              "UgzwyODp6kw-lDP-z1J4AaABAg.AcipZ0eAiKOAcjL_A3-sn1",
+              "UgxED2kLZFvyEXnYwe54AaABAg.Ad-Bihwm-zXAd2VAdU2pFG",
+              "UgxqiZxWikQKsKrvY014AaABAg",
+              "UgxeEhgqzlqzm51RIJ54AaABAg.Ad4f3nUUUoQAd4kZwfj6ki",
+              "UgxSQY5BYn42PB_m2AF4AaABAg",
+              "Ugzq1dLg9V9AmmSy8Kl4AaABAg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4ZfnCxCu",
+              "UgxFURZ7LUO6zPcTP-l4AaABAg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4vxgYYJP",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add50dP2Lvd",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add51HSw00a",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5F3kghIK",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5SVXXUvL",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5USuWZ3e",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5ViQwyox",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5YKVWkQ9",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5_xJ2Bkd",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5pCinxQ8",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5xf5sXn-",
+              "Ugx68o3-xIDsxrGm5Jl4AaABAg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6xo25LwK",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6zPScrwF",
+              "UgzwgpfcS8dHGgrzKK14AaABAg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add76x_HlA_",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7O1haQIE",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7WyDpNBQ",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7lZezfrk",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add9TaO3HVH",
+              "UgxSQY5BYn42PB_m2AF4AaABAg.Add4BBvaBZmAddAYqMqQss",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddDUh9r-Zn",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddGKxIOs8A",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddGMnjlymj",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddIR5jKJDg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddN7CBLemY",
+              "UgzwgpfcS8dHGgrzKK14AaABAg.Add76HjjD4wAddSSYgrulE",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddZbUy6TYd",
+              "UgwHLYHaau55pap_Cx94AaABAg.AddP06ioI_5Addb7zbXhre",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Addn4IItH4x",
+              "Ugy-hmbypIKe5yh7--t4AaABAg",
+              "UgxYvKahnY03h9gTQP14AaABAg"
+            ],
+            "burst_ids": [
+              "UgxSQY5BYn42PB_m2AF4AaABAg",
+              "Ugzq1dLg9V9AmmSy8Kl4AaABAg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4ZfnCxCu",
+              "UgxFURZ7LUO6zPcTP-l4AaABAg",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4vxgYYJP",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add50dP2Lvd",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add51HSw00a",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5F3kghIK",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5SVXXUvL",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5USuWZ3e",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5ViQwyox",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5YKVWkQ9",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5_xJ2Bkd",
+              "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5pCinxQ8"
+            ]
+          }
+        ],
+        "ids": [
+          "UgxSQY5BYn42PB_m2AF4AaABAg",
+          "Ugzq1dLg9V9AmmSy8Kl4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4ZfnCxCu",
+          "UgxFURZ7LUO6zPcTP-l4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4vxgYYJP",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add50dP2Lvd",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add51HSw00a",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5F3kghIK",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5SVXXUvL",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5USuWZ3e",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5ViQwyox",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5YKVWkQ9",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5_xJ2Bkd",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5pCinxQ8",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5xf5sXn-",
+          "Ugx68o3-xIDsxrGm5Jl4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6xo25LwK",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6zPScrwF",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add76x_HlA_",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7O1haQIE",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7WyDpNBQ",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7lZezfrk",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add9TaO3HVH",
+          "UgxSQY5BYn42PB_m2AF4AaABAg.Add4BBvaBZmAddAYqMqQss",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddGKxIOs8A",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_AddN7CBLemY",
+          "Ugy-hmbypIKe5yh7--t4AaABAg"
+        ],
+        "burst_ids": [
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4ZfnCxCu",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4vxgYYJP",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add50dP2Lvd",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add51HSw00a",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5F3kghIK",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5SVXXUvL",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5USuWZ3e",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5ViQwyox",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5YKVWkQ9",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5_xJ2Bkd",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5pCinxQ8",
+          "UgxFURZ7LUO6zPcTP-l4AaABAg",
+          "UgxSQY5BYn42PB_m2AF4AaABAg",
+          "Ugzq1dLg9V9AmmSy8Kl4AaABAg"
+        ],
+        "posts": 29,
+        "users": 29,
+        "burst_posts": 16,
+        "burst_users": 16,
+        "started_at": "2026-11-25T12:49:03Z",
+        "ended_at": "2026-11-26T06:19:50Z",
+        "burst_started_at": "2026-11-25T12:49:03Z",
+        "burst_ended_at": "2026-11-25T13:03:23Z",
+        "burst_seconds": 860.0,
+        "video_ids": [
+          "SyLzrF7LeUY"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 120,
+            "median": 0.220934,
+            "above_threshold_pairs": 15
+          },
+          "cross_author": {
+            "pairs": 120,
+            "median": 0.220934,
+            "above_threshold_pairs": 15
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": [
+          "full_text-747d2489180da6b7f06a4050",
+          "full_text-79f2de97ee58c50a2bc6aacd",
+          "full_text-bbecaf66b9149dc70ee90f56",
+          "full_text-ee02dcdf8e64c76c017e57f4"
+        ]
+      }
+    ]
+  },
+  "task-89427f013eb8ccce62638fc3": {
+    "groups": [
+      {
+        "activity_id": "full_text-f9bca10fabe2eac965810d49",
+        "evidence_type": "full_text",
+        "fragment": "bigmosquito5241",
+        "score": 20.71425,
+        "rank": 8,
+        "aliases": [],
+        "ids": [
+          "UgzkLXCC5PXb5rvKg1h4AaABAg.Add3cOaTIsWAdd5XILqtKO",
+          "UgzkLXCC5PXb5rvKg1h4AaABAg.Add3cOaTIsWAdd602nYgZQ",
+          "UgzkLXCC5PXb5rvKg1h4AaABAg.Add3cOaTIsWAdd6vp39_Qs"
+        ],
+        "burst_ids": [
+          "UgzkLXCC5PXb5rvKg1h4AaABAg.Add3cOaTIsWAdd5XILqtKO",
+          "UgzkLXCC5PXb5rvKg1h4AaABAg.Add3cOaTIsWAdd602nYgZQ",
+          "UgzkLXCC5PXb5rvKg1h4AaABAg.Add3cOaTIsWAdd6vp39_Qs"
+        ],
+        "posts": 3,
+        "users": 3,
+        "burst_posts": 3,
+        "burst_users": 3,
+        "started_at": "2026-11-25T13:00:49Z",
+        "ended_at": "2026-11-25T13:13:02Z",
+        "burst_started_at": "2026-11-25T13:00:49Z",
+        "burst_ended_at": "2026-11-25T13:13:02Z",
+        "burst_seconds": 733.0,
+        "video_ids": [
+          "SyLzrF7LeUY"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 3,
+            "median": 0.044543,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 3,
+            "median": 0.044543,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": [
+          "full_text-abc5ed3c2deee31f9200b1c2"
+        ]
+      }
+    ]
+  },
+  "task-d3d04371cfdcacd2423b7eaf": {
+    "pairs": [
+      {
+        "earlier_id": "Ugx68o3-xIDsxrGm5Jl4AaABAg",
+        "later_id": "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7O1haQIE",
+        "jaccard": 1.0,
+        "record_gap": 22,
+        "time_gap_seconds": 454.0,
+        "pair_id": "baseline-d2055fa6d8f4980773388447",
+        "method": "B1"
+      }
+    ],
+    "fragments": []
+  },
+  "task-3c1ccba4ae4aaa6ee7c391e6": {
+    "groups": [
+      {
+        "activity_id": "full_text-79f2de97ee58c50a2bc6aacd",
+        "evidence_type": "full_text",
+        "fragment": "region",
+        "score": 43.12634,
+        "rank": 2,
+        "aliases": [],
+        "ids": [
+          "Ugzq1dLg9V9AmmSy8Kl4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4ZfnCxCu",
+          "UgxFURZ7LUO6zPcTP-l4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4mSYYSzI",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4vxgYYJP",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4wtUAVgO",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add51HSw00a",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5F3kghIK",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5SVXXUvL",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5USuWZ3e",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5_xJ2Bkd",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5pCinxQ8",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5tizEYWY",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6QD0RDng",
+          "Ugx68o3-xIDsxrGm5Jl4AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6xo25LwK",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6zPScrwF",
+          "UgzwgpfcS8dHGgrzKK14AaABAg",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7O1haQIE",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7WyDpNBQ",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7lZezfrk",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add9TaO3HVH",
+          "Ugy-hmbypIKe5yh7--t4AaABAg"
+        ],
+        "burst_ids": [
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4ZfnCxCu",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4mSYYSzI",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4vxgYYJP",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4wtUAVgO",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add51HSw00a",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5F3kghIK",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5SVXXUvL",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5USuWZ3e",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5_xJ2Bkd",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5pCinxQ8",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add5tizEYWY",
+          "UgxFURZ7LUO6zPcTP-l4AaABAg",
+          "Ugzq1dLg9V9AmmSy8Kl4AaABAg"
+        ],
+        "posts": 25,
+        "users": 25,
+        "burst_posts": 15,
+        "burst_users": 15,
+        "started_at": "2026-11-25T12:52:23Z",
+        "ended_at": "2026-11-26T06:19:50Z",
+        "burst_started_at": "2026-11-25T12:52:23Z",
+        "burst_ended_at": "2026-11-25T13:04:00Z",
+        "burst_seconds": 697.0,
+        "video_ids": [
+          "SyLzrF7LeUY"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 105,
+            "median": 0.225,
+            "above_threshold_pairs": 15
+          },
+          "cross_author": {
+            "pairs": 105,
+            "median": 0.225,
+            "above_threshold_pairs": 15
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": [
+          "full_text-08fb53ceff9372d0d1e55888",
+          "full_text-04520cca19a52ca039cb84ad",
+          "full_text-0fcb5dcd0f73d2b59b569c8d",
+          "full_text-bbecaf66b9149dc70ee90f56",
+          "full_text-1df27214818e12f00fd59bcb"
+        ]
+      }
+    ]
+  },
+  "task-c0dba159a61cd2ef4418c3cc": {
+    "groups": [
+      {
+        "activity_id": "full_text-9622371a6f71c7bb78cb1255",
+        "evidence_type": "full_text",
+        "fragment": "example",
+        "score": 5.80814,
+        "rank": 17,
+        "aliases": [],
+        "ids": [
+          "Ugy4BAdcIyFsaiJajEN4AaABAg",
+          "UgwUXvAj-7lawLHfYwl4AaABAg.AczrYBv7oH8Ad-2o51MIS5",
+          "UgwUXvAj-7lawLHfYwl4AaABAg.AczrYBv7oH8Ad0UOEFtCY0",
+          "UgwJzOSHtPDfU1nYcth4AaABAg.Ad30ql2yLB0Ad4IwNKVu0C",
+          "Ugy-pjQGOWkiEJOogRR4AaABAg.Ad4exbWX67bAd4izIZ0Jpp",
+          "UgwYLFQKmqyg4Zt7AQV4AaABAg.Ad4giz4xCdrAd4jzqiPEEg",
+          "Ugx4RaWA9HJfd2J9cNh4AaABAg.Ad4fGFvWywBAd4kUdeJhrF",
+          "UgwUXvAj-7lawLHfYwl4AaABAg.AczrYBv7oH8AdTn6gSEaJB",
+          "UgwEw3StJw-uvQQEU8p4AaABAg.AddAT8espKSAddDklZgL5V"
+        ],
+        "burst_ids": [
+          "UgwYLFQKmqyg4Zt7AQV4AaABAg.Ad4giz4xCdrAd4jzqiPEEg",
+          "Ugx4RaWA9HJfd2J9cNh4AaABAg.Ad4fGFvWywBAd4kUdeJhrF",
+          "Ugy-pjQGOWkiEJOogRR4AaABAg.Ad4exbWX67bAd4izIZ0Jpp"
+        ],
+        "posts": 9,
+        "users": 9,
+        "burst_posts": 3,
+        "burst_users": 3,
+        "started_at": "2026-11-04T17:03:12Z",
+        "ended_at": "2026-11-25T14:12:41Z",
+        "burst_started_at": "2026-11-11T19:21:38Z",
+        "burst_ended_at": "2026-11-11T19:34:47Z",
+        "burst_seconds": 789.0,
+        "video_ids": [
+          "hdMszZ2ah5Q"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 3,
+            "median": 0.015901,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 3,
+            "median": 0.015901,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": [
+          "full_text-4d563d46d0c6bf25e535a886",
+          "full_text-7931b9b45ea907b519497b3b",
+          "full_text-a9d181fcdc54b32dd0540d22"
+        ]
+      }
+    ]
+  },
+  "task-015d027188cc9b9cc1b30d86": {
+    "pairs": [
+      {
+        "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+        "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+        "jaccard": 0.582677,
+        "record_gap": 13,
+        "time_gap_seconds": 2698.0,
+        "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+        "earlier_char5_containment": 1.0,
+        "earlier_token_coverage": 1.0,
+        "matched_tokens": 19,
+        "earlier_tokens": 19,
+        "longest_token_block": 19,
+        "added_fragments": [
+          "my family is safe for next years with groknavo i can say that much"
+        ],
+        "baseline_accepts_pair": false,
+        "source_rank": 1,
+        "source_status": "preferred",
+        "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+        "source_ambiguous": false,
+        "alternative_pair_ids": [],
+        "close_alternative_pair_ids": [],
+        "selection_order": [
+          "matched_tokens_desc",
+          "token_coverage_desc",
+          "longest_block_desc",
+          "time_gap_asc",
+          "record_gap_asc",
+          "earlier_id_asc"
+        ],
+        "method": "M"
+      }
+    ],
+    "fragments": [
+      {
+        "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+        "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+        "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+        "source_status": "preferred",
+        "offset_unit": "python_unicode_code_points_half_open",
+        "earlier_shared": {
+          "status": "mapped",
+          "spans": [
+            {
+              "start": 0,
+              "end": 99,
+              "text": "That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop"
+            }
+          ],
+          "urls": []
+        },
+        "later_shared": {
+          "status": "mapped",
+          "spans": [
+            {
+              "start": 0,
+              "end": 99,
+              "text": "That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop"
+            }
+          ],
+          "urls": []
+        },
+        "later_added": {
+          "status": "mapped",
+          "spans": [
+            {
+              "start": 100,
+              "end": 166,
+              "text": "my family is safe for next years with Groknavo I can say that much"
+            }
+          ],
+          "urls": []
+        }
+      }
+    ]
+  },
+  "task-7d6f1ecc67a3a7fab821d73c": {
+    "groups": [
+      {
+        "activity_id": "full_text-a43ee37a784122f5b87e4189",
+        "evidence_type": "full_text",
+        "fragment": "y2flyy",
+        "score": 16.56695,
+        "rank": 12,
+        "aliases": [],
+        "ids": [
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddk7RIFonu",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddkFVIc9EC",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddkKD8l1za",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddlQxWsier",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddlbADmhOl",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddswmGdis9"
+        ],
+        "burst_ids": [
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddk7RIFonu",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddkFVIc9EC",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddkKD8l1za",
+          "Ugw27yffHOfTpiAlrzF4AaABAg.Addh5qoTYhkAddlQxWsier"
+        ],
+        "posts": 6,
+        "users": 5,
+        "burst_posts": 4,
+        "burst_users": 4,
+        "started_at": "2026-11-25T19:04:16Z",
+        "ended_at": "2026-11-25T20:21:19Z",
+        "burst_started_at": "2026-11-25T19:04:16Z",
+        "burst_ended_at": "2026-11-25T19:15:41Z",
+        "burst_seconds": 685.0,
+        "video_ids": [
+          "-Cd_JmKG1SM"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 6,
+            "median": 0.034251,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 6,
+            "median": 0.034251,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": []
+      }
+    ]
+  },
+  "task-5ff6b07907647b45b567c570": {
+    "groups": [
+      {
+        "activity_id": "full_text-bbecaf66b9149dc70ee90f56",
+        "evidence_type": "full_text",
+        "fragment": "in my region i",
+        "score": 20.71425,
+        "rank": 9,
+        "aliases": [],
+        "ids": [
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6QD0RDng"
+        ],
+        "burst_ids": [
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add4i-7psk5",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add53mufJQG",
+          "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add6QD0RDng"
+        ],
+        "posts": 3,
+        "users": 3,
+        "burst_posts": 3,
+        "burst_users": 3,
+        "started_at": "2026-11-25T12:53:40Z",
+        "ended_at": "2026-11-25T13:08:35Z",
+        "burst_started_at": "2026-11-25T12:53:40Z",
+        "burst_ended_at": "2026-11-25T13:08:35Z",
+        "burst_seconds": 895.0,
+        "video_ids": [
+          "SyLzrF7LeUY"
+        ],
+        "source_pair_ids": [],
+        "source_linked_posts": 0,
+        "supporting_pair_ids": [],
+        "source_coverage": 0.0,
+        "source_status": "no_supporting_source_found",
+        "dedup_basis": "identical_burst_member_ids",
+        "jaccard": {
+          "threshold": 0.7,
+          "all": {
+            "pairs": 3,
+            "median": 0.065421,
+            "above_threshold_pairs": 0
+          },
+          "cross_author": {
+            "pairs": 3,
+            "median": 0.065421,
+            "above_threshold_pairs": 0
+          }
+        },
+        "variant_of": null,
+        "partially_overlaps": [
+          "full_text-747d2489180da6b7f06a4050",
+          "full_text-79f2de97ee58c50a2bc6aacd",
+          "full_text-08fb53ceff9372d0d1e55888",
+          "full_text-04520cca19a52ca039cb84ad",
+          "full_text-8419d9226f64972a8bf85e2a",
+          "full_text-0fcb5dcd0f73d2b59b569c8d"
+        ]
+      }
+    ]
+  }
+}

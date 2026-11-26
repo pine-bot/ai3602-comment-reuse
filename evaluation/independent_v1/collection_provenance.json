@@ -1,0 +1,324 @@
+{
+  "source_batch": "youtube_20261126_082833_077469",
+  "started_at": "2026-11-26T08:28:33.080198+00:00",
+  "completed_at": "2026-11-26T08:29:36.752511+00:00",
+  "status": "complete",
+  "requests": 54,
+  "plan": {
+    "handles": [
+      "@mkbhd",
+      "@Mrwhosetheboss",
+      "@GrahamStephan",
+      "@AndreiJikh"
+    ],
+    "reason": "Two technology and two finance creators provide public owner identity anchors and recommendation/help discussions. Channel inclusion does not imply misconduct.",
+    "video_selection": "Latest two eligible unseen videos among latest twenty uploads per fixed channel. Exclude every video in the three development snapshots before reading comments.",
+    "top_level_selection": "First 100 threads in relevance order and first 100 in time order for each video; retain duplicates by comment ID only once.",
+    "reply_selection": "For each video, fetch replies for the first four threads with at least two replies in each ordering, deduplicating parents; up to two pages of 100 replies per selected parent.",
+    "max_requests": 160,
+    "request_spacing_seconds": 0.25,
+    "no_comment_keyword_filter": true,
+    "limitations": [
+      "Non-probability pilot sample",
+      "Not all threads or replies are fetched",
+      "Deleted/hidden comments are unavailable",
+      "Inclusion does not provide a fraud label"
+    ],
+    "protocol_id": "independent_v1_20261126",
+    "excluded_video_ids": [
+      "2hKx392wnUk",
+      "44z51uWTuuU",
+      "AeR1ZGFPA6k",
+      "EpWxWB-W8gc",
+      "JcBTr-BhL_0",
+      "KTDJiVpSDTI",
+      "NYD3ogTNrNo",
+      "NrF4mkTmuTU",
+      "PkU93KYiEq0",
+      "QIoaWf84oSU",
+      "S1B9R_83-8c",
+      "SihWDOx-lg4",
+      "Slb7fu42dkc",
+      "_j3oS5VxZJQ",
+      "_u6j6A94K8Q",
+      "_w8Ymwnfm4I",
+      "awjlMCCdqXw",
+      "bzru_xBjZ3I",
+      "cc5C8hRblBY",
+      "e-u0qImYTBg",
+      "fofOXOr9uQ8",
+      "iItKKnj9rzc",
+      "janzxMmtdL4",
+      "kr6K-Tl4R8k",
+      "xhXUgil2VWI",
+      "y5QZRNKZm94",
+      "z_npAv991Ck"
+    ],
+    "development_snapshots": [
+      {
+        "file": "midterms.jsonl",
+        "sha256": "c6537942494bd1882b064b1b40a83bb8fb191c8178901c9031109a622f23d8c9"
+      },
+      {
+        "file": "focus_control.jsonl",
+        "sha256": "77741be80b9a3868ed48b08faae62065508d66f26895536a3c634498ad25aaf1"
+      },
+      {
+        "file": "creator_pilot.jsonl",
+        "sha256": "7f04a3da555343348af4b33076c2df5963ef5d108be4c0b73b6183c3e0eb76b4"
+      }
+    ],
+    "dataset_role": "Independent by video relative to the three declared development snapshots; same-channel non-probability sample.",
+    "frozen_analysis_git_head": "4a2f36eaaa234d4dfd7adbabc795bb7c2a1c0e65",
+    "frozen_analysis_source_sha256": "a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4"
+  },
+  "videos": [
+    {
+      "id": "-Cd_JmKG1SM",
+      "title": "I've Been Keeping This A Secret",
+      "channel_id": "UCBJycsmduvYEL83R_U4JriQ",
+      "published_at": "2026-11-25T18:32:40Z"
+    },
+    {
+      "id": "hdMszZ2ah5Q",
+      "title": "Macbook PROLED Review: It's Not About That",
+      "channel_id": "UCBJycsmduvYEL83R_U4JriQ",
+      "published_at": "2026-11-11T18:43:56Z"
+    },
+    {
+      "id": "SyLzrF7LeUY",
+      "title": "The iPhone Duo’s Bizarre Comeback",
+      "channel_id": "UCMiJRAwDNSNzuYeN2uWa0pA",
+      "published_at": "2026-11-25T12:42:25Z"
+    },
+    {
+      "id": "HVLUtJWlcJY",
+      "title": "I Tested 42 Years of Phones. Everyone Was Wrong.",
+      "channel_id": "UCMiJRAwDNSNzuYeN2uWa0pA",
+      "published_at": "2026-11-09T12:37:47Z"
+    },
+    {
+      "id": "8J_36MGSdVI",
+      "title": "It Started: The BIGGEST Wealth Transfer Of Our Lifetime Has Just Begun!",
+      "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+      "published_at": "2026-11-10T21:00:13Z"
+    },
+    {
+      "id": "Iam0GgMsAi4",
+      "title": "It Started: Homebuyer Demand Just Collapsed - Buyers Getting 20-40% Discounts!",
+      "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+      "published_at": "2026-11-02T21:02:06Z"
+    }
+  ],
+  "reply_threads": [
+    {
+      "parent_id": "UgyBBngRqpyN_2lb5B14AaABAg",
+      "video_id": "-Cd_JmKG1SM",
+      "totalReplyCount_at_thread_fetch": 11,
+      "reply_ids_fetched": 11,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgxiZOWkL7RFLgICkyd4AaABAg",
+      "video_id": "-Cd_JmKG1SM",
+      "totalReplyCount_at_thread_fetch": 25,
+      "reply_ids_fetched": 25,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugw27yffHOfTpiAlrzF4AaABAg",
+      "video_id": "-Cd_JmKG1SM",
+      "totalReplyCount_at_thread_fetch": 31,
+      "reply_ids_fetched": 31,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgxsfcUqIy9fgGtj_HB4AaABAg",
+      "video_id": "-Cd_JmKG1SM",
+      "totalReplyCount_at_thread_fetch": 90,
+      "reply_ids_fetched": 90,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugx4RaWA9HJfd2J9cNh4AaABAg",
+      "video_id": "hdMszZ2ah5Q",
+      "totalReplyCount_at_thread_fetch": 129,
+      "reply_ids_fetched": 129,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgwMQsGrKoXw3A9KRrx4AaABAg",
+      "video_id": "hdMszZ2ah5Q",
+      "totalReplyCount_at_thread_fetch": 127,
+      "reply_ids_fetched": 127,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugy-pjQGOWkiEJOogRR4AaABAg",
+      "video_id": "hdMszZ2ah5Q",
+      "totalReplyCount_at_thread_fetch": 60,
+      "reply_ids_fetched": 60,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgyhblzqyB0eL6eTxzJ4AaABAg",
+      "video_id": "hdMszZ2ah5Q",
+      "totalReplyCount_at_thread_fetch": 5,
+      "reply_ids_fetched": 5,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgwDbQSB1rmlF3g7Fg94AaABAg",
+      "video_id": "SyLzrF7LeUY",
+      "totalReplyCount_at_thread_fetch": 224,
+      "reply_ids_fetched": 200,
+      "reached_last_page": false,
+      "reply_count_matches_snapshot": false
+    },
+    {
+      "parent_id": "UgwAFj6_mneJEVs4UTh4AaABAg",
+      "video_id": "SyLzrF7LeUY",
+      "totalReplyCount_at_thread_fetch": 15,
+      "reply_ids_fetched": 15,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgwjIuCMoBoQ6lEojF54AaABAg",
+      "video_id": "SyLzrF7LeUY",
+      "totalReplyCount_at_thread_fetch": 7,
+      "reply_ids_fetched": 7,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgwBAexHURmEmPxTlZh4AaABAg",
+      "video_id": "SyLzrF7LeUY",
+      "totalReplyCount_at_thread_fetch": 13,
+      "reply_ids_fetched": 13,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgwSxg0RU8iRBmq39NJ4AaABAg",
+      "video_id": "HVLUtJWlcJY",
+      "totalReplyCount_at_thread_fetch": 22,
+      "reply_ids_fetched": 22,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugy2yPFvOXl_utoo6JJ4AaABAg",
+      "video_id": "HVLUtJWlcJY",
+      "totalReplyCount_at_thread_fetch": 270,
+      "reply_ids_fetched": 200,
+      "reached_last_page": false,
+      "reply_count_matches_snapshot": false
+    },
+    {
+      "parent_id": "UgwUXvAj-7lawLHfYwl4AaABAg",
+      "video_id": "HVLUtJWlcJY",
+      "totalReplyCount_at_thread_fetch": 64,
+      "reply_ids_fetched": 64,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugxfm7jWc0gLBuD4Ept4AaABAg",
+      "video_id": "HVLUtJWlcJY",
+      "totalReplyCount_at_thread_fetch": 8,
+      "reply_ids_fetched": 8,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgwbwUGl3gJiPBxD0bB4AaABAg",
+      "video_id": "8J_36MGSdVI",
+      "totalReplyCount_at_thread_fetch": 4,
+      "reply_ids_fetched": 4,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgzlO-gP84X25zZQoKx4AaABAg",
+      "video_id": "8J_36MGSdVI",
+      "totalReplyCount_at_thread_fetch": 19,
+      "reply_ids_fetched": 19,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugx1cC-GXc1Mp726o0l4AaABAg",
+      "video_id": "8J_36MGSdVI",
+      "totalReplyCount_at_thread_fetch": 29,
+      "reply_ids_fetched": 29,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugxz8lyg-g1h-7pI3dt4AaABAg",
+      "video_id": "8J_36MGSdVI",
+      "totalReplyCount_at_thread_fetch": 12,
+      "reply_ids_fetched": 12,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugx4uD_8mQDp9mLUTH54AaABAg",
+      "video_id": "Iam0GgMsAi4",
+      "totalReplyCount_at_thread_fetch": 2,
+      "reply_ids_fetched": 2,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgzwyODp6kw-lDP-z1J4AaABAg",
+      "video_id": "Iam0GgMsAi4",
+      "totalReplyCount_at_thread_fetch": 20,
+      "reply_ids_fetched": 20,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgyvPeko5VUenlP7dDl4AaABAg",
+      "video_id": "Iam0GgMsAi4",
+      "totalReplyCount_at_thread_fetch": 5,
+      "reply_ids_fetched": 5,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugy4ATRHWPMjeaVloW14AaABAg",
+      "video_id": "Iam0GgMsAi4",
+      "totalReplyCount_at_thread_fetch": 6,
+      "reply_ids_fetched": 6,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "Ugze9jnVDAanKRPA8wx4AaABAg",
+      "video_id": "Iam0GgMsAi4",
+      "totalReplyCount_at_thread_fetch": 2,
+      "reply_ids_fetched": 2,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    },
+    {
+      "parent_id": "UgyGXR1emKZxxJNCfh94AaABAg",
+      "video_id": "Iam0GgMsAi4",
+      "totalReplyCount_at_thread_fetch": 2,
+      "reply_ids_fetched": 2,
+      "reached_last_page": true,
+      "reply_count_matches_snapshot": true
+    }
+  ],
+  "input_sha256": "a29a7c7d2c45da20a7bad764cfcfc97a15a92b33a9f5fd6f937629b5d817b75e"
+}

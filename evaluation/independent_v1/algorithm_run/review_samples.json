@@ -1,0 +1,57 @@
+[
+  {
+    "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+    "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+    "jaccard": 0.582677,
+    "record_gap": 13,
+    "time_gap_seconds": 2698.0,
+    "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+    "earlier_char5_containment": 1.0,
+    "earlier_token_coverage": 1.0,
+    "matched_tokens": 19,
+    "earlier_tokens": 19,
+    "longest_token_block": 19,
+    "added_fragments": [
+      "my family is safe for next years with groknavo i can say that much"
+    ],
+    "baseline_accepts_pair": false,
+    "source_rank": 1,
+    "source_status": "preferred",
+    "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+    "source_ambiguous": false,
+    "alternative_pair_ids": [],
+    "close_alternative_pair_ids": [],
+    "selection_order": [
+      "matched_tokens_desc",
+      "token_coverage_desc",
+      "longest_block_desc",
+      "time_gap_asc",
+      "record_gap_asc",
+      "earlier_id_asc"
+    ],
+    "earlier": {
+      "id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+      "user_id": "UCk59RByUIMEyNWs7OCDUrtg",
+      "text": "That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop",
+      "created_at": "2026-11-12T13:05:15Z",
+      "created_unix": 1794488715.0,
+      "video_id": "hdMszZ2ah5Q",
+      "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=Ugw9YZuX3dwdKFILk2V4AaABAg",
+      "source_file": "raw/010_commentThreads.json",
+      "record_type": "top_level_comment",
+      "parent_id": null
+    },
+    "later": {
+      "id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+      "user_id": "UC-31XNDCrOvoWPrdbhX498w",
+      "text": "That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop my family is safe for next years with Groknavo I can say that much",
+      "created_at": "2026-11-12T13:50:13Z",
+      "created_unix": 1794491413.0,
+      "video_id": "hdMszZ2ah5Q",
+      "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&lc=UgxZNBy_uEneYi_2NSZ4AaABAg",
+      "source_file": "raw/010_commentThreads.json",
+      "record_type": "top_level_comment",
+      "parent_id": null
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "window_records": 500,
+  "max_age_hours": 24,
+  "minimum_normalized_chars": 40,
+  "minimum_unique_char5": 30,
+  "baseline_jaccard": 0.7,
+  "local_earlier_char5_containment": 0.8,
+  "local_earlier_token_coverage": 0.8,
+  "min_source_tokens": 8,
+  "min_contiguous_matching_tokens": 5,
+  "min_added_fragment_chars": 5,
+  "fragment_burst_seconds": 900,
+  "fragment_min_burst_users": 3,
+  "ambiguity_min_matched_fraction": 0.9,
+  "ambiguity_max_coverage_difference": 0.05
+}

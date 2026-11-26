@@ -1,0 +1,33 @@
+[
+  {
+    "earlier_id": "Ugw9YZuX3dwdKFILk2V4AaABAg",
+    "later_id": "UgxZNBy_uEneYi_2NSZ4AaABAg",
+    "jaccard": 0.582677,
+    "record_gap": 13,
+    "time_gap_seconds": 2698.0,
+    "pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+    "earlier_char5_containment": 1.0,
+    "earlier_token_coverage": 1.0,
+    "matched_tokens": 19,
+    "earlier_tokens": 19,
+    "longest_token_block": 19,
+    "added_fragments": [
+      "my family is safe for next years with groknavo i can say that much"
+    ],
+    "baseline_accepts_pair": false,
+    "source_rank": 1,
+    "source_status": "preferred",
+    "preferred_pair_id": "local-ef12cbc1d8f145081ff8ac1f",
+    "source_ambiguous": false,
+    "alternative_pair_ids": [],
+    "close_alternative_pair_ids": [],
+    "selection_order": [
+      "matched_tokens_desc",
+      "token_coverage_desc",
+      "longest_block_desc",
+      "time_gap_asc",
+      "record_gap_asc",
+      "earlier_id_asc"
+    ]
+  }
+]

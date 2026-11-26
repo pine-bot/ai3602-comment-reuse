@@ -15,6 +15,17 @@ AI3602 数据挖掘课程大作业。当前以**局部正文复用与拼接推�
 
 完整口径、对照与限制见 [试跑记录](docs/feasibility.md)。现阶段复核是 AI 辅助原文检查，仍需小组独立人工复核。
 
+## 成员二评价进度（2026-11-26）
+
+首轮开发评价已整理为 83 项，另采集了与三份开发快照按视频隔离的 2,988 条评论。固定参数检出了 1 个局部来源配对，全文基线未接受该配对。AI 初审发现后发评论保留了笔记本评价正文并追加 Groknavo 推荐语，相关全帖组有 7 条评论、7 个账号、74 秒，只有其中一条具有来源配对支持。新增片段成组结果仍为 0。
+
+- [评价规范与操作说明](docs/evaluation_protocol.md)
+- [成员二进度、独立实验与交接状态](docs/member2_progress.md)
+- 开发复核页面：下载仓库后，用浏览器打开 `evaluation/development_v1/review.html`（83 项）。
+- 独立批次复核页面：`evaluation/independent_v1/review.html`（13 项，优先完成）。
+
+页面支持填写、暂存、导出和导入 JSONL 标签。AI 初审另存，人工模板保持待确认。A5 的评价工具与采样已经可用，人工结果及 A7 的正式冻结仍需完成。
+
 ## 使用入口
 
 需要 Python 3.10 或更新版本。已在 Python 3.12.7 和 requests 2.32.4 环境验证。
@@ -50,13 +61,14 @@ python scripts/render_review.py --run results/midterms --output results/evidence
 
 ## 仓库与数据范围
 
-仓库保存分析与采集代码、项目文档、经过选择的结果说明及以下三份规范化数据快照，**不是全部自采数据的集合**：
+仓库保存分析与采集代码、项目文档、经过选择的结果说明及以下四份规范化数据快照，**不是全部自采数据的集合**：
 
 | 文件 | 评论数 | 用途 |
 |---|---:|---|
 | `data/snapshots/midterms.jsonl` | 11,694 | 历史方法开发样本 |
 | `data/snapshots/focus_control.jsonl` | 5,544 | 普通讨论对照 |
 | `data/snapshots/creator_pilot.jsonl` | 3,401 | 新采样本 |
+| `data/snapshots/independent_v1.jsonl` | 2,988 | 固定参数下的视频隔离批次 |
 
 `data/snapshots/manifest.json` 记录来源、文件哈希和采集范围。完整 API 响应与历次大规模历史数据继续保存在本机旧工作目录，不随 Git 上传。后续采集输出的 `data/raw/` 由 Git 忽略。
 

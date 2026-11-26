@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "reviewer_type": "human",
+  "interpretation": "Human-entered judgments",
+  "study_manifest_sha256": "570ff30d6c0364d3d0b87cd050fdbcc0a9a9e9ff22374d4f4e4a547ecda6e540",
+  "label_files": [
+    {
+      "file": "labels_template.jsonl",
+      "sha256": "60ddec32216e472b09d1a8f251d854b2fdace07108e16de8e0d5a01d5b9c8a2a"
+    }
+  ],
+  "selected_tasks": 83,
+  "reviewed_tasks": 0,
+  "pending_tasks": 83,
+  "excluded_other_reviewer_type": 0,
+  "batches": [
+    {
+      "batch": "midterms",
+      "dataset_role": "development",
+      "source_pairs": {
+        "B1": {
+          "source_relation": {
+            "selected": 24,
+            "reviewed": 0,
+            "pending": 24,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 24,
+            "reviewed": 0,
+            "pending": 24,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 24
+        },
+        "M": {
+          "source_relation": {
+            "selected": 44,
+            "reviewed": 0,
+            "pending": 44,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 44,
+            "reviewed": 0,
+            "pending": 44,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 43,
+          "preferred_source_relation": {
+            "selected": 43,
+            "reviewed": 0,
+            "pending": 43,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "preferred_promotional_reuse": {
+            "selected": 43,
+            "reviewed": 0,
+            "pending": 43,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          }
+        }
+      },
+      "candidate_precision_at_k": {
+        "B2": {
+          "selected": 10,
+          "reviewed": 0,
+          "pending": 10,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": false,
+          "conservative_rate": null,
+          "rate_status": "pending_review",
+          "available_groups": 1045,
+          "k": 10
+        },
+        "M": {
+          "selected": 4,
+          "reviewed": 0,
+          "pending": 4,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": false,
+          "conservative_rate": null,
+          "rate_status": "pending_review",
+          "available_groups": 4,
+          "k": 10
+        }
+      }
+    },
+    {
+      "batch": "focus_control",
+      "dataset_role": "development",
+      "source_pairs": {
+        "B1": {
+          "source_relation": {
+            "selected": 0,
+            "reviewed": 0,
+            "pending": 0,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": true,
+            "conservative_rate": null,
+            "rate_status": "no_candidates"
+          },
+          "promotional_reuse": {
+            "selected": 0,
+            "reviewed": 0,
+            "pending": 0,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": true,
+            "conservative_rate": null,
+            "rate_status": "no_candidates"
+          },
+          "independent_later_comments": 0
+        },
+        "M": {
+          "source_relation": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 1,
+          "preferred_source_relation": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "preferred_promotional_reuse": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          }
+        }
+      },
+      "candidate_precision_at_k": {
+        "B2": {
+          "selected": 10,
+          "reviewed": 0,
+          "pending": 10,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": false,
+          "conservative_rate": null,
+          "rate_status": "pending_review",
+          "available_groups": 182,
+          "k": 10
+        },
+        "M": {
+          "selected": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": true,
+          "conservative_rate": null,
+          "rate_status": "no_candidates",
+          "available_groups": 0,
+          "k": 10
+        }
+      }
+    },
+    {
+      "batch": "creator_pilot",
+      "dataset_role": "development",
+      "source_pairs": {
+        "B1": {
+          "source_relation": {
+            "selected": 3,
+            "reviewed": 0,
+            "pending": 3,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 3,
+            "reviewed": 0,
+            "pending": 3,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 2
+        },
+        "M": {
+          "source_relation": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 1,
+          "preferred_source_relation": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "preferred_promotional_reuse": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          }
+        }
+      },
+      "candidate_precision_at_k": {
+        "B2": {
+          "selected": 10,
+          "reviewed": 0,
+          "pending": 10,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": false,
+          "conservative_rate": null,
+          "rate_status": "pending_review",
+          "available_groups": 92,
+          "k": 10
+        },
+        "M": {
+          "selected": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": true,
+          "conservative_rate": null,
+          "rate_status": "no_candidates",
+          "available_groups": 0,
+          "k": 10
+        }
+      }
+    }
+  ],
+  "span_definition": "Raw-text Unicode word tokens intersecting half-open code-point spans; separate result per reviewer.",
+  "fragment_scores": [],
+  "duplicate_evidence_links": [],
+  "agreement": [],
+  "no_population_recall": true,
+  "caveats": [
+    "Method-masked review is not a new unseen test.",
+    "Uncertain/disputed labels remain in the denominator; pending labels prevent final rates.",
+    "Candidate groups are not independent activities; duplicate links are reported separately."
+  ]
+}

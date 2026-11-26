@@ -1,0 +1,68 @@
+{
+  "handles": [
+    "@mkbhd",
+    "@Mrwhosetheboss",
+    "@GrahamStephan",
+    "@AndreiJikh"
+  ],
+  "reason": "Two technology and two finance creators provide public owner identity anchors and recommendation/help discussions. Channel inclusion does not imply misconduct.",
+  "video_selection": "Latest two eligible unseen videos among latest twenty uploads per fixed channel. Exclude every video in the three development snapshots before reading comments.",
+  "top_level_selection": "First 100 threads in relevance order and first 100 in time order for each video; retain duplicates by comment ID only once.",
+  "reply_selection": "For each video, fetch replies for the first four threads with at least two replies in each ordering, deduplicating parents; up to two pages of 100 replies per selected parent.",
+  "max_requests": 160,
+  "request_spacing_seconds": 0.25,
+  "no_comment_keyword_filter": true,
+  "limitations": [
+    "Non-probability pilot sample",
+    "Not all threads or replies are fetched",
+    "Deleted/hidden comments are unavailable",
+    "Inclusion does not provide a fraud label"
+  ],
+  "protocol_id": "independent_v1_20261126",
+  "excluded_video_ids": [
+    "2hKx392wnUk",
+    "44z51uWTuuU",
+    "AeR1ZGFPA6k",
+    "EpWxWB-W8gc",
+    "JcBTr-BhL_0",
+    "KTDJiVpSDTI",
+    "NYD3ogTNrNo",
+    "NrF4mkTmuTU",
+    "PkU93KYiEq0",
+    "QIoaWf84oSU",
+    "S1B9R_83-8c",
+    "SihWDOx-lg4",
+    "Slb7fu42dkc",
+    "_j3oS5VxZJQ",
+    "_u6j6A94K8Q",
+    "_w8Ymwnfm4I",
+    "awjlMCCdqXw",
+    "bzru_xBjZ3I",
+    "cc5C8hRblBY",
+    "e-u0qImYTBg",
+    "fofOXOr9uQ8",
+    "iItKKnj9rzc",
+    "janzxMmtdL4",
+    "kr6K-Tl4R8k",
+    "xhXUgil2VWI",
+    "y5QZRNKZm94",
+    "z_npAv991Ck"
+  ],
+  "development_snapshots": [
+    {
+      "file": "midterms.jsonl",
+      "sha256": "c6537942494bd1882b064b1b40a83bb8fb191c8178901c9031109a622f23d8c9"
+    },
+    {
+      "file": "focus_control.jsonl",
+      "sha256": "77741be80b9a3868ed48b08faae62065508d66f26895536a3c634498ad25aaf1"
+    },
+    {
+      "file": "creator_pilot.jsonl",
+      "sha256": "7f04a3da555343348af4b33076c2df5963ef5d108be4c0b73b6183c3e0eb76b4"
+    }
+  ],
+  "dataset_role": "Independent by video relative to the three declared development snapshots; same-channel non-probability sample.",
+  "frozen_analysis_git_head": "4a2f36eaaa234d4dfd7adbabc795bb7c2a1c0e65",
+  "frozen_analysis_source_sha256": "a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4"
+}

@@ -3,6 +3,8 @@
 *.md text eol=lf
 *.json text eol=lf
 # Preserve snapshot bytes so recorded source hashes survive clone/checkout.
-*.jsonl -text
+*.jsonl -text whitespace=cr-at-eol
+# Generated evidence is byte-hashed; preserve JSON and HTML bytes on checkout too.
+evaluation/** -text whitespace=cr-at-eol
 *.yml text eol=lf
 *.ps1 text eol=crlf

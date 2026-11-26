@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "reviewer_type": "human",
+  "interpretation": "Human-entered judgments",
+  "study_manifest_sha256": "6b43223152befa9468b485079651290916cb4fc2c506c17231627223a5677a0a",
+  "label_files": [
+    {
+      "file": "labels_template.jsonl",
+      "sha256": "17caf6c5f9f32992adc439dc953a7724ebbf261fbfbdabb9b70ae8523262f592"
+    }
+  ],
+  "selected_tasks": 13,
+  "reviewed_tasks": 0,
+  "pending_tasks": 13,
+  "excluded_other_reviewer_type": 0,
+  "batches": [
+    {
+      "batch": "independent_v1",
+      "dataset_role": "independent",
+      "source_pairs": {
+        "B1": {
+          "source_relation": {
+            "selected": 2,
+            "reviewed": 0,
+            "pending": 2,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 2,
+            "reviewed": 0,
+            "pending": 2,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 2
+        },
+        "M": {
+          "source_relation": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "promotional_reuse": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "independent_later_comments": 1,
+          "preferred_source_relation": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          },
+          "preferred_promotional_reuse": {
+            "selected": 1,
+            "reviewed": 0,
+            "pending": 1,
+            "yes": 0,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": false,
+            "conservative_rate": null,
+            "rate_status": "pending_review"
+          }
+        }
+      },
+      "candidate_precision_at_k": {
+        "B2": {
+          "selected": 10,
+          "reviewed": 0,
+          "pending": 10,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": false,
+          "conservative_rate": null,
+          "rate_status": "pending_review",
+          "available_groups": 92,
+          "k": 10
+        },
+        "M": {
+          "selected": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": true,
+          "conservative_rate": null,
+          "rate_status": "no_candidates",
+          "available_groups": 0,
+          "k": 10
+        }
+      }
+    }
+  ],
+  "span_definition": "Raw-text Unicode word tokens intersecting half-open code-point spans; separate result per reviewer.",
+  "fragment_scores": [],
+  "duplicate_evidence_links": [],
+  "agreement": [],
+  "no_population_recall": true,
+  "caveats": [
+    "Method-masked review is not a new unseen test.",
+    "Uncertain/disputed labels remain in the denominator; pending labels prevent final rates.",
+    "Candidate groups are not independent activities; duplicate links are reported separately."
+  ]
+}

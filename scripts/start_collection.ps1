@@ -1,5 +1,6 @@
 param(
     [switch]$CheckOnly,
+    [switch]$Independent,
     [string]$Python = 'python',
     [string]$OutputRoot
 )
@@ -33,6 +34,9 @@ try {
         return
     }
     $collectorArguments = @((Join-Path $PSScriptRoot 'collect_youtube.py'), '--use-env-key')
+    if ($Independent) {
+        $collectorArguments += '--independent'
+    }
     if ($OutputRoot) {
         $collectorArguments += @('--output-root', $OutputRoot)
     }

@@ -13,6 +13,21 @@ from scripts import collect_youtube as app
 
 
 class CollectorTests(unittest.TestCase):
+    def test_independent_plan_excludes_development_videos_before_selection(self):
+        payload = b'{"video_id":"seen"}\n'
+        (self.path / 'old.jsonl').write_bytes(payload)
+        app.dump(self.path / 'manifest.json', {'snapshots': [
+            {'file': 'old.jsonl', 'sha256': app.hashlib.sha256(payload).hexdigest()},
+            {'file': 'independent-not-present.jsonl', 'dataset_role': 'independent', 'sha256': 'ignored'}]})
+        plan = app.independent_plan(self.path)
+        def video(identifier):
+            return {'id': identifier, 'contentDetails': {'duration': 'PT10M'}, 'snippet': {'liveBroadcastContent': 'none'}}
+        self.assertEqual([v['id'] for v in app.select_videos([video('seen'), video('unseen')], plan)], ['unseen'])
+        self.assertEqual(plan['max_requests'], 160)
+        (self.path / 'old.jsonl').write_bytes(b'{}')
+        with self.assertRaisesRegex(ValueError, 'hash mismatch'):
+            app.independent_plan(self.path)
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(prefix="collector_test_", dir=Path(__file__).parent)
         self.path = Path(self.temp.name).resolve()

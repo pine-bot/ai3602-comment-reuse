@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "study_date_local": "2026-11-26",
+  "timezone": "Australia/Perth",
+  "top_k": 10,
+  "shuffle_seed": 20261126,
+  "batches": [
+    {
+      "batch": "midterms",
+      "input_sha256": "c6537942494bd1882b064b1b40a83bb8fb191c8178901c9031109a622f23d8c9",
+      "dataset_role": "development",
+      "algorithm_git_head": "4a2f36eaaa234d4dfd7adbabc795bb7c2a1c0e65",
+      "algorithm_source_sha256": "a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4",
+      "run_manifest_sha256": "a1753a9c61b8bfdaf6931cb77850a3a424623b57091f8b039349e5f8820e9021",
+      "parameters": {
+        "window_records": 500,
+        "max_age_hours": 24,
+        "minimum_normalized_chars": 40,
+        "minimum_unique_char5": 30,
+        "baseline_jaccard": 0.7,
+        "local_earlier_char5_containment": 0.8,
+        "local_earlier_token_coverage": 0.8,
+        "min_source_tokens": 8,
+        "min_contiguous_matching_tokens": 5,
+        "min_added_fragment_chars": 5,
+        "fragment_burst_seconds": 900,
+        "fragment_min_burst_users": 3,
+        "ambiguity_min_matched_fraction": 0.9,
+        "ambiguity_max_coverage_difference": 0.05
+      },
+      "records": 11694,
+      "source_pair_tasks": 44,
+      "candidate_group_tasks": 14,
+      "groups": {
+        "full_text": {
+          "available": 1045,
+          "selected": 10
+        },
+        "added_fragment": {
+          "available": 4,
+          "selected": 4
+        }
+      }
+    },
+    {
+      "batch": "focus_control",
+      "input_sha256": "77741be80b9a3868ed48b08faae62065508d66f26895536a3c634498ad25aaf1",
+      "dataset_role": "development",
+      "algorithm_git_head": "4a2f36eaaa234d4dfd7adbabc795bb7c2a1c0e65",
+      "algorithm_source_sha256": "a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4",
+      "run_manifest_sha256": "d7bc1d066935ebba4e3b2f0808737d02c25a847f9ac04d3b9120ab29bcaa2801",
+      "parameters": {
+        "window_records": 500,
+        "max_age_hours": 24,
+        "minimum_normalized_chars": 40,
+        "minimum_unique_char5": 30,
+        "baseline_jaccard": 0.7,
+        "local_earlier_char5_containment": 0.8,
+        "local_earlier_token_coverage": 0.8,
+        "min_source_tokens": 8,
+        "min_contiguous_matching_tokens": 5,
+        "min_added_fragment_chars": 5,
+        "fragment_burst_seconds": 900,
+        "fragment_min_burst_users": 3,
+        "ambiguity_min_matched_fraction": 0.9,
+        "ambiguity_max_coverage_difference": 0.05
+      },
+      "records": 5544,
+      "source_pair_tasks": 1,
+      "candidate_group_tasks": 10,
+      "groups": {
+        "full_text": {
+          "available": 182,
+          "selected": 10
+        },
+        "added_fragment": {
+          "available": 0,
+          "selected": 0
+        }
+      }
+    },
+    {
+      "batch": "creator_pilot",
+      "input_sha256": "7f04a3da555343348af4b33076c2df5963ef5d108be4c0b73b6183c3e0eb76b4",
+      "dataset_role": "development",
+      "algorithm_git_head": "4a2f36eaaa234d4dfd7adbabc795bb7c2a1c0e65",
+      "algorithm_source_sha256": "a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4",
+      "run_manifest_sha256": "155a92c2797c6f394775a306620b6cbc0ade420ddb47060b10a90fb72afa333d",
+      "parameters": {
+        "window_records": 500,
+        "max_age_hours": 24,
+        "minimum_normalized_chars": 40,
+        "minimum_unique_char5": 30,
+        "baseline_jaccard": 0.7,
+        "local_earlier_char5_containment": 0.8,
+        "local_earlier_token_coverage": 0.8,
+        "min_source_tokens": 8,
+        "min_contiguous_matching_tokens": 5,
+        "min_added_fragment_chars": 5,
+        "fragment_burst_seconds": 900,
+        "fragment_min_burst_users": 3,
+        "ambiguity_min_matched_fraction": 0.9,
+        "ambiguity_max_coverage_difference": 0.05
+      },
+      "records": 3401,
+      "source_pair_tasks": 4,
+      "candidate_group_tasks": 10,
+      "groups": {
+        "full_text": {
+          "available": 92,
+          "selected": 10
+        },
+        "added_fragment": {
+          "available": 0,
+          "selected": 0
+        }
+      }
+    }
+  ],
+  "task_count": 83,
+  "sampling": "All unique source pairs; filter variants, then select first K per group method and batch.",
+  "source_script_sha256": "6ad9adc7cc94fbc69888e9707f2ca01c188244e147863391a2052b1150f53d0a",
+  "label_status": "Unannotated; no human or AI judgments supplied by preparation.",
+  "file_sha256": {
+    "tasks.jsonl": "429731f8826223030c2acd05d21ddb2f2dfd58330b9ff0a7aca14cd725c5507d",
+    "references.json": "4a2de1062013658741cf9efacf2835abd76fe160dec4865b4b813ff898cc32be",
+    "labels_template.jsonl": "60ddec32216e472b09d1a8f251d854b2fdace07108e16de8e0d5a01d5b9c8a2a",
+    "review.html": "ad0089dd3dd5daae928d473a8daa4f2cb09c93c3705596880d2edfa1f02b309c"
+  },
+  "page_template_sha256": "bd0446efc3f3ae9ac0a85d84b3592321a3c05765e76edf35159e5acab319c39e",
+  "page_updated_local": "2026-11-26"
+}

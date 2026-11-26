@@ -1,0 +1,18 @@
+[
+  {
+    "earlier_id": "Ugzvx3-lhORyIb0AuLZ4AaABAg",
+    "later_id": "UgxKS7DYx5y2MzEKe8h4AaABAg",
+    "jaccard": 0.75,
+    "record_gap": 14,
+    "time_gap_seconds": 1508.0,
+    "pair_id": "baseline-05204e9961ca24ecf57e0740"
+  },
+  {
+    "earlier_id": "Ugx68o3-xIDsxrGm5Jl4AaABAg",
+    "later_id": "UgwDbQSB1rmlF3g7Fg94AaABAg.Add4K1v3Ah_Add7O1haQIE",
+    "jaccard": 1.0,
+    "record_gap": 22,
+    "time_gap_seconds": 454.0,
+    "pair_id": "baseline-d2055fa6d8f4980773388447"
+  }
+]

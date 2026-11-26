@@ -1,0 +1,18 @@
+{
+  "records": 2988,
+  "authors": 2609,
+  "videos": 6,
+  "old_id_overlap": 0,
+  "old_video_overlap": 0,
+  "duplicate_ids": 0,
+  "record_types": {
+    "top_level_comment": 1158,
+    "reply": 1830
+  },
+  "missing_accounts": 0,
+  "status": "complete",
+  "sha256": "a29a7c7d2c45da20a7bad764cfcfc97a15a92b33a9f5fd6f937629b5d817b75e",
+  "threads": 26,
+  "threads_last_page": 24,
+  "old_author_overlap": 77
+}

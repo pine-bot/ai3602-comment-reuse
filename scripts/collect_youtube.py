@@ -109,8 +109,9 @@ def duration_seconds(value: str) -> int:
 
 
 class Collector:
-    def __init__(self, key: str, out: Path):
+    def __init__(self, key: str, out: Path, plan=None):
         self.key = key
+        self.plan = PLAN if plan is None else plan
         self.out = out
         self.raw = out / "raw"
         self.raw.mkdir(parents=True)
@@ -126,7 +127,7 @@ class Collector:
         self.session.headers["X-Goog-Api-Key"] = key
 
     def request(self, endpoint: str, **params):
-        if self.requests >= PLAN["max_requests"]:
+        if self.requests >= self.plan["max_requests"]:
             raise ApiStop("Local request budget reached")
         self.requests += 1
         name = f"{self.requests:03d}_{endpoint}.json"
@@ -134,7 +135,7 @@ class Collector:
         # Match the transport used successfully by the original pilot collector.
         # Credentials are in a request header, never the URL or stored parameters.
         url = "https://www.googleapis.com/youtube/v3/" + endpoint
-        time.sleep(PLAN["request_spacing_seconds"])
+        time.sleep(self.plan["request_spacing_seconds"])
         try:
             response = self.session.get(url, params=params, timeout=30, allow_redirects=False)
         except requests.RequestException:
@@ -189,7 +190,7 @@ class Collector:
         }
 
     def collect(self):
-        for handle in PLAN["handles"]:
+        for handle in self.plan["handles"]:
             data, _ = self.request("channels", part="snippet,contentDetails", forHandle=handle)
             if not data or not data.get("items"):
                 continue
@@ -203,7 +204,7 @@ class Collector:
             data, _ = self.request("videos", part="snippet,contentDetails", id=",".join(ids))
             if not data:
                 continue
-            videos = [v for v in data.get("items", []) if duration_seconds(v.get("contentDetails", {}).get("duration", "")) >= 300 and v["snippet"].get("liveBroadcastContent", "none") == "none"]
+            videos = select_videos(data.get("items", []), self.plan)
             videos.sort(key=lambda v: v["snippet"].get("publishedAt", ""), reverse=True)
             for video in videos[:2]:
                 self.videos.append(video)
@@ -243,28 +244,60 @@ class Collector:
                             break
                     self.threads.append({"parent_id": parent_id, "video_id": vid, "totalReplyCount_at_thread_fetch": expected, "reply_ids_fetched": len(seen), "reached_last_page": not cursor and not error, "reply_count_matches_snapshot": len(seen) == expected})
                 self.save("in_progress")
-                print(f"Collected video {vid}: {len(self.posts)} unique comments so far; {self.requests}/{PLAN['max_requests']} requests")
+                print(f"Collected video {vid}: {len(self.posts)} unique comments so far; {self.requests}/{self.plan['max_requests']} requests")
 
     def save(self, status, reason=None):
         ordered = sorted(self.posts.values(), key=lambda p: (p.get("created_at", ""), p["id"]))
         with (self.out / "posts.jsonl").open("w", encoding="utf-8") as f:
             for post in ordered:
                 f.write(json.dumps(post, ensure_ascii=False) + "\n")
-        dump(self.out / "manifest.json", {"collector_version": 4, "plan": PLAN, "status": status, "reason": reason, "started_at": self.started, "last_saved_at": datetime.now(timezone.utc).isoformat(), "channels": self.channels, "videos": self.videos, "requests": self.requests, "posts": len(ordered), "reply_threads": self.threads})
+        dump(self.out / "manifest.json", {"collector_version": 5, "plan": self.plan, "status": status, "reason": reason, "started_at": self.started, "last_saved_at": datetime.now(timezone.utc).isoformat(), "channels": self.channels, "videos": self.videos, "requests": self.requests, "posts": len(ordered), "reply_threads": self.threads})
         dump(self.out / "requests.json", self.log)
+
+
+def independent_plan(snapshot_dir=None):
+    """Exclude previously inspected videos, without inspecting new comments."""
+    directory = Path(snapshot_dir) if snapshot_dir is not None else REPO_ROOT / 'data' / 'snapshots'
+    manifest = json.loads((directory / 'manifest.json').read_text(encoding='utf-8'))
+    excluded = set()
+    versions = []
+    for entry in manifest['snapshots']:
+        if entry.get('dataset_role', 'development') != 'development':
+            continue
+        payload = (directory / entry['file']).read_bytes()
+        digest = hashlib.sha256(payload).hexdigest()
+        if digest != entry['sha256']:
+            raise ValueError('Development snapshot hash mismatch: ' + entry['file'])
+        excluded.update(json.loads(line)['video_id'] for line in payload.splitlines() if line.strip())
+        versions.append({'file': entry['file'], 'sha256': digest})
+    return {**PLAN, 'protocol_id': 'independent_v1_20261126',
+            'video_selection': 'Latest two eligible unseen videos among latest twenty uploads per fixed channel. Exclude every video in the three development snapshots before reading comments.',
+            'excluded_video_ids': sorted(excluded), 'development_snapshots': versions,
+            'dataset_role': 'Independent by video relative to the three declared development snapshots; same-channel non-probability sample.',
+            'frozen_analysis_git_head': '4a2f36eaaa234d4dfd7adbabc795bb7c2a1c0e65',
+            'frozen_analysis_source_sha256': 'a46e87cae3f1c9027f512a29e6d74965e3353f61ad86c59eadb8be1085992be4'}
+
+
+def select_videos(items, plan):
+    excluded = set(plan.get('excluded_video_ids', []))
+    return [v for v in items if v['id'] not in excluded
+            and duration_seconds(v.get('contentDetails', {}).get('duration', '')) >= 300
+            and v['snippet'].get('liveBroadcastContent', 'none') == 'none']
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--use-env-key", action="store_true", help="Explicitly use YOUTUBE_API_KEY instead of the local hidden-input prompt")
+    parser.add_argument('--independent', action='store_true', help='Exclude all videos in the declared development snapshots before sampling.')
     parser.add_argument("--output-root", type=Path, default=DEFAULT_OUTPUT_ROOT,
                         help="Parent for youtube_<UTC timestamp> run directories (default: repository data/raw)")
     args = parser.parse_args()
+    plan = independent_plan() if args.independent else PLAN
     if args.dry_run:
-        print(json.dumps(PLAN, ensure_ascii=False, indent=2))
+        print(json.dumps(plan, ensure_ascii=False, indent=2))
         return
-    print("Creator sample collector v4 | paste validation | safe error details")
+    print("Creator sample collector v5 | paste validation | safe error details")
     entered = os.environ.get("YOUTUBE_API_KEY", "") if args.use_env_key else getpass.getpass("YouTube API key (hidden input, not saved): ")
     try:
         key = validate_key(entered)
@@ -272,8 +305,8 @@ def main():
         raise SystemExit(str(exc)) from None
     out = args.output_root.expanduser().resolve() / ("youtube_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f"))
     out.mkdir(parents=True, exist_ok=False)
-    dump(out / "sampling_protocol.json", PLAN)
-    collector = Collector(key, out)
+    dump(out / "sampling_protocol.json", plan)
+    collector = Collector(key, out, plan)
     try:
         collector.collect()
     except (ApiStop, KeyboardInterrupt) as exc:

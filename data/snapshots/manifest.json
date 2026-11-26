@@ -42,6 +42,20 @@
       "purpose": "New creator sample; parameters frozen for local-reuse testing; later dialogue adaptation is exploratory.",
       "collected_at_utc": "2026-11-24T18:35:31.736702+00:00",
       "original_api_responses_in_repository": false
+    },
+    {
+      "file": "independent_v1.jsonl",
+      "source_batch": "youtube_20261126_082833_077469",
+      "records": 2988,
+      "authors": 2609,
+      "videos": 6,
+      "sha256": "a29a7c7d2c45da20a7bad764cfcfc97a15a92b33a9f5fd6f937629b5d817b75e",
+      "min_comment_time_utc": "2026-11-02T17:23:44Z",
+      "max_comment_time_utc": "2026-11-26T08:28:28Z",
+      "dataset_role": "independent",
+      "purpose": "First frozen-parameter evaluation on videos excluded from all three declared development snapshots; same-channel and potentially same-target, not a temporal or unseen-target holdout. Later reviews do not tune this frozen run.",
+      "collected_at_utc": "2026-11-26T08:29:36.752511+00:00",
+      "original_api_responses_in_repository": false
     }
   ]
 }
