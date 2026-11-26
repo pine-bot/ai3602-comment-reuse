@@ -26,7 +26,8 @@ def digest(path):
 
 
 def readl(path):
-    return [json.loads(line) for line in Path(path).read_text(encoding='utf-8-sig').splitlines() if line.strip()]
+    with Path(path).open(encoding='utf-8-sig') as stream:
+        return [json.loads(line) for line in stream if line.strip()]
 
 
 def writel(path, rows):
@@ -420,6 +421,76 @@ def score(study, label_paths, output=None, reviewer_type='human'):
     return result
 
 
+def score_second_review(packet, study, first_labels, second_labels, reviewer_id='member1', output=None):
+    """Score an actual second-review export and report agreement by sampling role."""
+    study = Path(study)
+    preserved = (packet, first_labels, second_labels, study / 'human_progress.json')
+    if output and Path(output).resolve() in {Path(path).resolve() for path in preserved}:
+        raise ValueError('Write second-review scores to a separate output file.')
+    packet_manifest = json.loads(Path(packet).read_text(encoding='utf-8'))
+    entries = [entry for entry in packet_manifest['studies'] if entry['study'] == study.name]
+    if len(entries) != 1:
+        raise ValueError(f'Expected one packet entry for {study.name}.')
+    entry = entries[0]
+    if (entry['parent_manifest_sha256'] != digest(study / 'study_manifest.json')
+            or entry['parent_tasks_sha256'] != digest(study / 'tasks.jsonl')):
+        raise ValueError('The second-review packet belongs to a different parent study version.')
+    random_ids = set(entry['random_task_ids'])
+    supplement_ids = set(entry['supplemental_task_ids'])
+    chosen = set(entry['task_ids'])
+    if (random_ids & supplement_ids or random_ids | supplement_ids != chosen
+            or len(chosen) != entry['selected'] or len(random_ids) != entry['random_count']
+            or len(supplement_ids) != entry['supplement_count']):
+        raise ValueError('Invalid random and supplemental partition in the packet.')
+    _, tasks, _ = load_study(study)
+    if chosen - tasks.keys():
+        raise ValueError('The review packet includes a task outside the parent study.')
+
+    first = {}
+    for label in readl(first_labels):
+        if label['status'] == 'complete' and label['reviewer_type'] == 'human':
+            first[label['task_id']] = label
+    first_reviewers = {label['reviewer_id'] for label in first.values()}
+    if len(first_reviewers) != 1 or reviewer_id in first_reviewers or not chosen <= first.keys():
+        raise ValueError('The first export must cover the packet under one different human reviewer ID.')
+    second = {}
+    for label in readl(second_labels):
+        identifier = label['task_id']
+        if identifier not in chosen or identifier in second:
+            raise ValueError(f'{identifier}: unexpected or repeated task in second-review export.')
+        validate_label(label, tasks)
+        if label['status'] != 'complete' or label['reviewer_type'] != 'human' or label['reviewer_id'] != reviewer_id:
+            raise ValueError(f'{identifier}: expected a completed human label by {reviewer_id}.')
+        second[identifier] = label
+    if chosen != second.keys():
+        raise ValueError(f'Second review is incomplete: {len(chosen - second.keys())} packet tasks missing.')
+
+    result = score(study, [first_labels, second_labels])
+    by_task = {row['task_id']: row for row in result['agreement']}
+
+    def summarize(identifiers):
+        rows = []
+        for identifier in sorted(identifiers):
+            a, b = first[identifier], second[identifier]
+            kind = tasks[identifier]['kind']
+            rows.append({**by_task[identifier], 'kind': kind,
+                         'context_sufficiency_agrees': a['context_sufficient'] == b['context_sufficient'],
+                         'promotional_verdict_agrees': verdict(a, kind, True) == verdict(b, kind, True)})
+        fields = ('primary_agrees', 'context_agrees', 'context_sufficiency_agrees', 'promotional_verdict_agrees')
+        return {'jointly_reviewed': len(rows),
+                'agreement': {field: {'matched': sum(row[field] for row in rows), 'reviewed': len(rows)}
+                              for field in fields},
+                'tasks': rows,
+                'tasks_with_disagreement': [row['task_id'] for row in rows if not all(row[f] for f in fields)]}
+
+    result['second_review'] = {'packet_sha256': digest(packet), 'reviewer_id': reviewer_id,
+                               'random': summarize(random_ids), 'supplemental': summarize(supplement_ids)}
+    if output:
+        Path(output).parent.mkdir(parents=True, exist_ok=True)
+        writej(output, result)
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
@@ -440,6 +511,13 @@ def main():
     scoring.add_argument('--labels', type=Path, action='append', required=True)
     scoring.add_argument('--output', type=Path, required=True)
     scoring.add_argument('--reviewer-type', choices=['human', 'ai_assisted'], default='human')
+    cross = sub.add_parser('score-second-review')
+    cross.add_argument('--packet', type=Path, required=True, help='Second-review packet_manifest.json.')
+    cross.add_argument('--study', type=Path, required=True, help='Original parent study directory.')
+    cross.add_argument('--first-labels', type=Path, required=True)
+    cross.add_argument('--second-labels', type=Path, required=True)
+    cross.add_argument('--reviewer-id', default='member1')
+    cross.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     try:
         if args.command == 'prepare':
@@ -448,6 +526,11 @@ def main():
         elif args.command == 'second-review':
             result = prepare_second_review(args.study, args.output, args.fraction, args.seed, args.include_task)
             print(json.dumps({k: result[k] for k in ('total_tasks', 'random_tasks', 'supplemental_tasks')}))
+        elif args.command == 'score-second-review':
+            result = score_second_review(args.packet, args.study, args.first_labels, args.second_labels,
+                                         args.reviewer_id, args.output)
+            print(json.dumps({key: result['second_review'][key]['jointly_reviewed']
+                              for key in ('random', 'supplemental')}))
         else:
             result = score(args.study, args.labels, args.output, args.reviewer_type)
             print(json.dumps({k: result[k] for k in ('reviewer_type', 'selected_tasks', 'reviewed_tasks', 'pending_tasks')}))

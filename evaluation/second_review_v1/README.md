@@ -13,3 +13,10 @@ python scripts/evaluate.py second-review --study evaluation/development_v1 --stu
 ```
 
 复核页的浏览器草稿与原首轮页面分开，导出文件名包含批次。补充项与随机项在清单中分别记录，一致性报告需要保留这个区别。成员二已经完成首轮审核，这份材料由成员一承担。
+
+两份空白表都完成并导出后，在仓库根目录运行下列命令。将 `--second-labels` 换成各自的实际导出路径。评分命令校验导出与抽查任务清单一致，并在结果的 `second_review.random` 和 `second_review.supplemental` 记录一致性分母与待讨论的任务 ID。
+
+```powershell
+python scripts/evaluate.py score-second-review --packet evaluation/second_review_v1/packet_manifest.json --study evaluation/development_v1 --first-labels evaluation/development_v1/human_review_member2.jsonl --second-labels labels-development_v1-second-review-member1.jsonl --output results/evaluation/development_two_reviewers.json
+python scripts/evaluate.py score-second-review --packet evaluation/second_review_v1/packet_manifest.json --study evaluation/independent_v1 --first-labels evaluation/independent_v1/human_review_member2.jsonl --second-labels labels-independent_v1-second-review-member1.jsonl --output results/evaluation/independent_two_reviewers.json
+```

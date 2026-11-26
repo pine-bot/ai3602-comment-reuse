@@ -149,6 +149,32 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual([x['random_task_ids'] for x in a['studies']],
                          [x['random_task_ids'] for x in b['studies']])
 
+    def test_score_second_review_separates_random_and_supplemental_agreement(self):
+        sampled = ev.prepare_second_review([self.study], self.root / 'sample', seed=7)
+        extra, = self.tasks.keys() - set(sampled['studies'][0]['task_ids'])
+        packet = self.root / 'packet'
+        ev.prepare_second_review([self.study], packet, seed=7, include_tasks=[extra])
+        manifest = packet / 'packet_manifest.json'
+        first, second = self.root / 'first.jsonl', self.root / 'second.jsonl'
+        ev.writel(first, [self.label(task) for task in self.tasks.values()])
+        labels = [{**self.label(task), 'reviewer_id': 'member1'} for task in self.tasks.values()]
+        supplementary = next(label for label in labels if label['task_id'] == extra)
+        supplementary['promotion_context'] = 'ordinary'
+        ev.writel(second, labels)
+        summary = ev.score_second_review(manifest, self.study, first, second)['second_review']
+        self.assertEqual(summary['random']['agreement']['promotional_verdict_agrees'], {'matched': 2, 'reviewed': 2})
+        self.assertEqual(summary['supplemental']['agreement']['promotional_verdict_agrees'], {'matched': 0, 'reviewed': 1})
+        self.assertEqual(summary['supplemental']['tasks_with_disagreement'], [extra])
+        with self.assertRaisesRegex(ValueError, 'under one different human reviewer ID'):
+            ev.score_second_review(manifest, self.study, first, second, reviewer_id='reviewer')
+        ev.writel(second, labels[:-1])
+        with self.assertRaisesRegex(ValueError, 'incomplete'):
+            ev.score_second_review(manifest, self.study, first, second)
+        labels[-1]['reviewer_type'] = 'ai_assisted'
+        ev.writel(second, labels)
+        with self.assertRaisesRegex(ValueError, 'completed human label'):
+            ev.score_second_review(manifest, self.study, first, second)
+
 
 if __name__=='__main__':
     unittest.main()
