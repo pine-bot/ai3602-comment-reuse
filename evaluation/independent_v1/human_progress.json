@@ -5,13 +5,13 @@
   "study_manifest_sha256": "6b43223152befa9468b485079651290916cb4fc2c506c17231627223a5677a0a",
   "label_files": [
     {
-      "file": "labels_template.jsonl",
-      "sha256": "17caf6c5f9f32992adc439dc953a7724ebbf261fbfbdabb9b70ae8523262f592"
+      "file": "human_review_member2.jsonl",
+      "sha256": "ff19dac4769d7353d4e25e46daad44d0afc1c92753a2b84e137635c6658948f7"
     }
   ],
   "selected_tasks": 13,
-  "reviewed_tasks": 0,
-  "pending_tasks": 13,
+  "reviewed_tasks": 13,
+  "pending_tasks": 0,
   "excluded_other_reviewer_type": 0,
   "batches": [
     {
@@ -21,94 +21,94 @@
         "B1": {
           "source_relation": {
             "selected": 2,
-            "reviewed": 0,
-            "pending": 2,
-            "yes": 0,
+            "reviewed": 2,
+            "pending": 0,
+            "yes": 2,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 2,
-            "reviewed": 0,
-            "pending": 2,
+            "reviewed": 2,
+            "pending": 0,
             "yes": 0,
-            "no": 0,
+            "no": 2,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 2
         },
         "M": {
           "source_relation": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "promotional_reuse": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "independent_later_comments": 1,
           "preferred_source_relation": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           },
           "preferred_promotional_reuse": {
             "selected": 1,
-            "reviewed": 0,
-            "pending": 1,
-            "yes": 0,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
             "no": 0,
             "uncertain": 0,
             "disputed": 0,
-            "complete": false,
-            "conservative_rate": null,
-            "rate_status": "pending_review"
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
           }
         }
       },
       "candidate_precision_at_k": {
         "B2": {
           "selected": 10,
-          "reviewed": 0,
-          "pending": 10,
-          "yes": 0,
-          "no": 0,
+          "reviewed": 10,
+          "pending": 0,
+          "yes": 1,
+          "no": 9,
           "uncertain": 0,
           "disputed": 0,
-          "complete": false,
-          "conservative_rate": null,
-          "rate_status": "pending_review",
+          "complete": true,
+          "conservative_rate": 0.1,
+          "rate_status": "complete",
           "available_groups": 92,
           "k": 10
         },
@@ -131,7 +131,23 @@
   ],
   "span_definition": "Raw-text Unicode word tokens intersecting half-open code-point spans; separate result per reviewer.",
   "fragment_scores": [],
-  "duplicate_evidence_links": [],
+  "duplicate_evidence_links": [
+    {
+      "task_id": "task-7415e0eab6f5cfa6c404f26f",
+      "same_activity_as": "task-ab54fa1c1dd1ff6cc3b62d89",
+      "reviewer_id": "member2"
+    },
+    {
+      "task_id": "task-3c1ccba4ae4aaa6ee7c391e6",
+      "same_activity_as": "task-7415e0eab6f5cfa6c404f26f",
+      "reviewer_id": "member2"
+    },
+    {
+      "task_id": "task-5ff6b07907647b45b567c570",
+      "same_activity_as": "task-3c1ccba4ae4aaa6ee7c391e6",
+      "reviewer_id": "member2"
+    }
+  ],
   "agreement": [],
   "no_population_recall": true,
   "caveats": [

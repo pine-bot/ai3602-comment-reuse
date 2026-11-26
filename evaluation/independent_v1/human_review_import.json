@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "import_date_local": "2026-11-26",
+  "timezone": "Australia/Perth",
+  "source": {
+    "local_path": "D:\\DATA\\project\\labels-member2.jsonl",
+    "sha256": "29ee03065522dc7ab7eb3bd89074ade5752d5ed20a602c0f349ee460cbf9dced",
+    "unchanged": true
+  },
+  "archived_labels": {
+    "file": "human_review_member2.jsonl",
+    "sha256": "ff19dac4769d7353d4e25e46daad44d0afc1c92753a2b84e137635c6658948f7"
+  },
+  "reviewer_id": "member2",
+  "reviewer_type": "human",
+  "records": 13,
+  "study_manifest_sha256": "6b43223152befa9468b485079651290916cb4fc2c506c17231627223a5677a0a",
+  "export_transforms": [
+    {
+      "task_id": "task-4ca9bf191ba67f6ee6f77537",
+      "field": "rationale",
+      "change": "Removed transient browser challenge query parameters from the Reddit URL; retained the canonical source URL and all other annotation text."
+    }
+  ],
+  "judgment_fields_changed": false,
+  "scoring_equal_to_original_export": true,
+  "review_context": {
+    "human_completed": true,
+    "second_human_review_complete": false,
+    "fully_blind_review": false,
+    "assistance": "During review, the human asked Codex about Groknavo, video context and the phrase But Graham. Codex supplied explanations, examples and a public Reddit background link. Judgments were entered and exported by member2; the separate AI annotation file was not scored as human.",
+    "external_background_not_ground_truth": true,
+    "gold_spans_supplied": false
+  },
+  "factual_notes": [
+    {
+      "task_id": "task-4ca9bf191ba67f6ee6f77537",
+      "field": "target_text / rationale",
+      "note": "The export spells the name Groknova. The collected comments and frozen target spell it Groknavo. Original label wording retained."
+    },
+    {
+      "task_id": "task-015d027188cc9b9cc1b30d86",
+      "field": "target_text / rationale",
+      "note": "The export spells the name groknova. The collected comments spell it Groknavo. Original label wording retained."
+    },
+    {
+      "task_id": "task-4ca9bf191ba67f6ee6f77537",
+      "field": "rationale",
+      "note": "The export calls the video a tablet review. Collected YouTube metadata identifies a MacBook laptop review by Marques Brownlee. Full transcript has not been verified."
+    },
+    {
+      "task_id": "task-4ca9bf191ba67f6ee6f77537",
+      "field": "rationale",
+      "note": "The export mentions eight comments. The frozen task contains seven comments by seven authors within 74 seconds. Metrics use the frozen task; no extra comment was added from this note."
+    }
+  ],
+  "metrics_file": "human_progress.json",
+  "metrics_sha256": "dabd9900ea89b6f5cf43143e81b0d22cec0b6e474532de7fb71ef8ce91ed8aa6",
+  "algorithm_and_task_files_unchanged": true
+}

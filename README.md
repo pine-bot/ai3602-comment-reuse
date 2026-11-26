@@ -13,18 +13,19 @@ AI3602 数据挖掘课程大作业。当前以**局部正文复用与拼接推�
 - **片段检索的补充结果：** 新批次中 `GROK99K` 涉及 92 条评论、90 个账号，集中在 303 秒内。它支持共同目标片段的检索思路，目前没有找到满足规则的较早正文来源，不能计为拼接推广检出。
 - **后续对话扩展：** 找到一条完整的 14 条评论、10 个账号、696 秒的收益陈述—询问—多人推荐—联系导流线程。另一活动涉及 3 个账号、3 个线程，但跨线程复用主要来自单个账号，多账号配合集中在一个线程。
 
-完整口径、对照与限制见 [试跑记录](docs/feasibility.md)。现阶段复核是 AI 辅助原文检查，仍需小组独立人工复核。
+完整口径、对照与限制见 [试跑记录](docs/feasibility.md)。上述开发批次目前保留 AI 辅助原文检查结果，仍待人工评价。后续视频隔离批次的单人首轮人工评价已完成，见下方进度。
 
 ## 成员二评价进度（2026-11-26）
 
-首轮开发评价已整理为 83 项，另采集了与三份开发快照按视频隔离的 2,988 条评论。固定参数检出了 1 个局部来源配对，全文基线未接受该配对。AI 初审发现后发评论保留了笔记本评价正文并追加 Groknavo 推荐语，相关全帖组有 7 条评论、7 个账号、74 秒，只有其中一条具有来源配对支持。新增片段成组结果仍为 0。
+首轮开发评价已整理为 83 项，另采集了与三份开发快照按视频隔离的 2,988 条评论。成员二完成了新批次全部 13 项人工复核，确认了 1 个局部正文复用与拼接推广配对，全文基线未接受该配对。相关全帖组有 7 条评论、7 个账号、74 秒，只有其中一条具有来源配对支持。全文基线的 2 个配对都属于普通讨论。全帖共同片段候选前 10 组中有 1 组推广、9 组普通讨论，Precision@10 为 10%。新增片段成组结果仍为 0。
 
 - [评价规范与操作说明](docs/evaluation_protocol.md)
 - [成员二进度、独立实验与交接状态](docs/member2_progress.md)
+- [独立批次人工结果、事实核对与复算入口](docs/independent_human_results.md)
 - 开发复核页面：下载仓库后，用浏览器打开 `evaluation/development_v1/review.html`（83 项）。
-- 独立批次复核页面：`evaluation/independent_v1/review.html`（13 项，优先完成）。
+- 独立批次复核页面：`evaluation/independent_v1/review.html`（13 项首轮已完成，可供第二位成员从空白开始抽查）。
 
-页面支持填写、暂存、导出和导入 JSONL 标签。AI 初审另存，人工模板保持待确认。A5 的评价工具与采样已经可用，人工结果及 A7 的正式冻结仍需完成。
+页面支持填写、暂存、导出和导入 JSONL 标签。人工标签与 AI 初审分别保存，空白模板保持原样。本轮人工复核曾参考 AI 的名称和语境解释，记录为有辅助的单人实际复核。A5 已有独立批次首轮人工结果，开发包复核、人工区间标注、第二位成员抽查及 A7 的最终冻结仍待完成。
 
 ## 使用入口
 
@@ -47,7 +48,7 @@ python -m unittest discover -s tests -v
 python scripts/analyze_reuse.py --input data/snapshots/midterms.jsonl --output results/midterms
 ```
 
-仓库附带三份关键的规范化输入，可直接运行以上示例。将输入改为 `data/snapshots/focus_control.jsonl` 或 `data/snapshots/creator_pilot.jsonl`，并指定不同输出目录，即可分析对照和新批次。自行采集的数据仍可使用 `--input data/raw/<batch>/posts.jsonl --output results/run`。输入至少应有评论 ID、正文、账号 ID、发布时间和来源信息。按评论 ID 去重，保留原文，分析结果写入指定目录。
+仓库附带四份关键的规范化输入，可直接运行以上示例。将输入改为 `data/snapshots/focus_control.jsonl`、`data/snapshots/creator_pilot.jsonl` 或 `data/snapshots/independent_v1.jsonl`，并指定不同输出目录，即可分析其余批次。自行采集的数据仍可使用 `--input data/raw/<batch>/posts.jsonl --output results/run`。输入至少应有评论 ID、正文、账号 ID、发布时间和来源信息。按评论 ID 去重，保留原文，分析结果写入指定目录。
 
 可用 `--config config.json` 覆盖默认参数，配置键和值见 `summary.json` 的 `parameters`。`--window` 优先于配置中的 `window_records`。时间字段须带时区并与 `created_unix` 一致，冲突的重复 ID 会报告行号并中止。对同一 ID 的兼容记录，优先保留来源字段更完整的一条。
 

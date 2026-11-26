@@ -65,7 +65,9 @@ python scripts/evaluate.py score --study evaluation/independent_v1 --labels labe
 python scripts/evaluate.py prepare --run results/midterms --run results/focus_control --run results/creator_pilot --output results/review_rebuilt --top-k 10
 ```
 
-输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。当前人工确认仍待完成，A7 不标为正式完成。
+输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。独立批次的 13 项单人首轮人工评价已经完成，结果见[人工评价记录](independent_human_results.md)。开发包复核、第二位成员抽查及人工区间标注仍待推进，A7 不标为正式完成。
+
+归档人工标签位于 `evaluation/independent_v1/human_review_member2.jsonl`，`human_progress.json` 保存其计算结果，`human_review_import.json` 记录原始导出哈希、链接参数清理及复核时的 AI 参与情况。空白模板与原始任务保持不变。复算时将上方独立批次命令的 `--labels` 指向此归档文件即可。
 
 ## 6. 独立采样约定
 

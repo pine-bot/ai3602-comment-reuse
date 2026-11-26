@@ -2,6 +2,8 @@
 
 `development_v1/` 包含 83 项开发集复核任务，`independent_v1/` 包含 13 项视频隔离批次任务。用浏览器打开各自的 `review.html`，填写复核者代号、判断及理由，导出标签后使用 `scripts/evaluate.py score` 计算指标。详见 `docs/evaluation_protocol.md`。
 
+2026 年 11 月 26 日，成员二完成了独立批次全部 13 项首轮人工复核。归档标签为 `independent_v1/human_review_member2.jsonl`，指标已更新至 `independent_v1/human_progress.json`，原始导出哈希、链接清理与 AI 解释辅助情况见 `independent_v1/human_review_import.json`。结果分析见[人工评价记录](../docs/independent_human_results.md)。开发包 83 项仍待人工填写。
+
 - `tasks.jsonl`：按固定随机种子排列的原文任务。
 - `labels_template.jsonl`：空白人工标签，不覆盖。
 - `references.json`：算法对象、方法、排名和区间，与原文复核页分开。
