@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "decision_date": "2026-11-27",
+  "study": "development_v1",
+  "study_manifest_sha256": "570ff30d6c0364d3d0b87cd050fdbcc0a9a9e9ff22374d4f4e4a547ecda6e540",
+  "first_review_labels_sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b",
+  "decisions": [
+    {
+      "task_id": "task-90d599d39538c0beae401848",
+      "activity_id": "full_text-21156ff8e515bfac5ef09f0c",
+      "batch": "creator_pilot",
+      "target": "GROK99K",
+      "method": "B2",
+      "rank": 1,
+      "sampling_role": "supplemental",
+      "confirmed_by_roles": ["group_lead", "member1"],
+      "provenance": "成员一于 2026-11-27 转述其与组长一致的人工鉴定结论。",
+      "first_review": {"promotion_context": "ordinary"},
+      "adjudicated": {
+        "common_target": "yes",
+        "promotion_context": "promotional",
+        "context_sufficient": "yes",
+        "group_assessment": "具有集中推广语境，组内判断为高度疑似协同推广。",
+        "account_identity_verification": "unverified"
+      },
+      "evidence": {
+        "comments": 92,
+        "accounts": 90,
+        "burst_seconds": 303,
+        "supporting_source_pairs": 0,
+        "textual_cues": ["买入或加仓建议", "持有或不卖的行动指向", "高收益与财务自由暗示"]
+      }
+    }
+  ],
+  "display_metric_change": {
+    "batch": "creator_pilot",
+    "method": "B2",
+    "metric": "precision_at_10",
+    "first_review": {"promotional_groups": 0, "reviewed_groups": 10, "value": 0.0},
+    "adjudicated": {"promotional_groups": 1, "reviewed_groups": 10, "value": 0.1}
+  }
+}
