@@ -6,7 +6,7 @@
   "label_files": [
     {
       "file": "human_review_member2.jsonl",
-      "sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b"
+      "sha256": "a452dcbea1fc9c50f6d3c1537eefc206255a6ed63676430c1bdb9062aaf22823"
     }
   ],
   "selected_tasks": 83,
@@ -330,12 +330,12 @@
           "selected": 10,
           "reviewed": 10,
           "pending": 0,
-          "yes": 0,
-          "no": 10,
+          "yes": 2,
+          "no": 8,
           "uncertain": 0,
           "disputed": 0,
           "complete": true,
-          "conservative_rate": 0.0,
+          "conservative_rate": 0.2,
           "rate_status": "complete",
           "available_groups": 92,
           "k": 10
