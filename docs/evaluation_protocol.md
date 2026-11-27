@@ -18,7 +18,7 @@
 
 页面每项显示评论 ID、账号、视频、时间与原始链接。离线原文只是采集时可见内容，回复上下文不一定完整。证据不足时选择“不确定”或“上下文不足”，写明需要补看的内容。
 
-第二位复核者使用独立浏览器配置或设备，从空白模板开始，避免读取首位复核者的浏览器草稿。建议复核首轮约 20% 的任务及争议项。两个导出文件分别传给评价脚本，可得到一致性记录。不要把同一位复核者的旧导出和新导出一起输入。
+11 月 27 日已确认由成员一补充第二位人工抽查，使用 `evaluation/second_review_v1/index.html` 中的 26 项任务。第二位复核者使用自己的浏览器草稿，从空白模板记录本人判断，不导入首位复核者标签。样本含 21 项分层随机抽查和 5 项针对性补充，按开发包 21 项、视频隔离批次 5 项分别导出。已有 AI 辅助意见不能代替人工导出，已讨论过的案例注明背景，不将本轮称为完全盲审。不要把同一位复核者的旧导出和新导出一起输入。
 
 AI 辅助意见存入单独的 `ai_assisted_review.jsonl`，类型必须为 `ai_assisted`。正式人工复核前不要导入该文件。页面隐藏方法只是减少提示，不会把已看过的开发样本变成未见测试集。
 
@@ -69,7 +69,7 @@ python scripts/evaluate.py prepare --run results/midterms --run results/focus_co
 
 两个包的当前人工标签分别位于 `evaluation/development_v1/human_review_member2.jsonl` 和 `evaluation/independent_v1/human_review_member2.jsonl`。各包的 `human_progress.json` 保存计算结果，`human_review_import.json` 记录原始导出哈希及复核时的 AI 参与情况。独立包副本清理了链接临时验证参数。开发包的首轮标签与原始导出字节一致，现保存于 `history/member2_first_pass_20261126/`。11 月 27 日的 GROK99K 改判及重复子候选同步记录在 `human_review_revision_20261127.json`，当前文件和指标已更新。空白模板与原始任务保持不变。复算时将上方命令的 `--labels` 指向对应当前文件即可，不同时输入同一复核者的历史标签。
 
-成员一抽查入口为 `evaluation/second_review_v1/index.html`，26 项中有 21 项分层随机抽查和 5 项针对性补充。补充项不会改变随机核心。导出标签保持父包任务 ID，评分使用父包，两个批次分别计算。详细操作及命令见[交接说明](member2_handoff.md)。
+成员一抽查入口为 `evaluation/second_review_v1/index.html`，26 项中有 21 项分层随机抽查和 5 项针对性补充。补充项不会改变随机核心。导出标签保持父包任务 ID，两个批次使用 `score-second-review` 分别计算，输出区分随机与补充的一致性分母。当前仍待正式人工导出，不预填一致率，也不将抽查项加成新的独立样本。完成抽查、记录分歧处理并更新汇总后，进入最终版本冻结。详细操作及命令见[交接说明](member2_handoff.md)。
 
 ## 6. 独立采样约定
 

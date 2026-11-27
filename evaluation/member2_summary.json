@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date_local": "2026-11-26",
-  "status": "Member2 first-pass review complete; member1 cross-check pending.",
+  "status": "Member2 first-pass review complete; second human cross-review confirmed and awaiting member1 formal exports.",
   "member2_additional_review_requested": false,
   "total_tasks": 96,
   "completed_tasks": 96,
@@ -298,5 +298,38 @@
     "distinct_promotion_activity_represented": 1,
     "source_pair_and_localization_metrics_changed": false,
     "bot_identity_inferred": false
+  },
+  "second_human_review_plan": {
+    "confirmed_on": "2026-11-27",
+    "confirmed_by": "user",
+    "assigned_reviewer_id": "member1",
+    "reviewer_type": "human",
+    "status": "confirmed_awaiting_formal_human_exports",
+    "packet": "evaluation/second_review_v1/packet_manifest.json",
+    "total_tasks": 26,
+    "random_tasks": 21,
+    "supplemental_tasks": 5,
+    "study_tasks": {
+      "development_v1": 21,
+      "independent_v1": 5
+    },
+    "expected_exports": [
+      "labels-development_v1-second-review-member1.jsonl",
+      "labels-independent_v1-second-review-member1.jsonl"
+    ],
+    "scoring_command": "score-second-review",
+    "prior_case_adjudication": "evaluation/group_adjudication_v1.json",
+    "prior_case_adjudication_completes_packet": false,
+    "ai_assisted_review_counts_as_second_human": false,
+    "fully_blind_review_claimed": false,
+    "member2_additional_item_review_required": false,
+    "independent_task_count_remains": 96,
+    "freeze_after": [
+      "Both formal human exports received",
+      "Agreement reported separately for random and supplemental items",
+      "Disagreements resolved or explicitly retained as uncertain",
+      "Final summary and presentation data updated"
+    ],
+    "member3_can_start": "Reproduction and poster draft; finalize metrics after cross-review."
   }
 }
