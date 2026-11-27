@@ -1,0 +1,2747 @@
+{
+  "schema_version": 2,
+  "release_version": "v1.0.0",
+  "release_status": "frozen",
+  "date_local": "2026-11-27",
+  "scope": {
+    "independent_tasks": 96,
+    "cross_reviewed_subset": 26,
+    "random_core": 21,
+    "targeted_supplements": 5,
+    "original_disagreements": 5,
+    "adjudicated_tasks": 5,
+    "all_96_double_reviewed": false,
+    "supplements_fully_blind": false,
+    "adjudication_reviewer": "member2",
+    "member1_readjudication_claimed": false
+  },
+  "first_review": {
+    "total_tasks": 96,
+    "completed_tasks": 96,
+    "source_pair_metrics": [
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "method": "B1",
+        "selected_pairs": 24,
+        "confirmed_shared_pairs": 24,
+        "promotional_pairs": 24,
+        "distinct_later_comments": 24,
+        "promotional_distinct_later_comments": 24
+      },
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "method": "M",
+        "selected_pairs": 44,
+        "confirmed_shared_pairs": 44,
+        "promotional_pairs": 44,
+        "distinct_later_comments": 43,
+        "promotional_distinct_later_comments": 43
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "method": "B1",
+        "selected_pairs": 0,
+        "confirmed_shared_pairs": 0,
+        "promotional_pairs": 0,
+        "distinct_later_comments": 0,
+        "promotional_distinct_later_comments": 0
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "method": "M",
+        "selected_pairs": 1,
+        "confirmed_shared_pairs": 1,
+        "promotional_pairs": 0,
+        "distinct_later_comments": 1,
+        "promotional_distinct_later_comments": 0
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "method": "B1",
+        "selected_pairs": 3,
+        "confirmed_shared_pairs": 3,
+        "promotional_pairs": 0,
+        "distinct_later_comments": 2,
+        "promotional_distinct_later_comments": 0
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "method": "M",
+        "selected_pairs": 1,
+        "confirmed_shared_pairs": 1,
+        "promotional_pairs": 0,
+        "distinct_later_comments": 1,
+        "promotional_distinct_later_comments": 0
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "method": "B1",
+        "selected_pairs": 2,
+        "confirmed_shared_pairs": 2,
+        "promotional_pairs": 0,
+        "distinct_later_comments": 2,
+        "promotional_distinct_later_comments": 0
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "method": "M",
+        "selected_pairs": 1,
+        "confirmed_shared_pairs": 1,
+        "promotional_pairs": 1,
+        "distinct_later_comments": 1,
+        "promotional_distinct_later_comments": 1
+      }
+    ],
+    "candidate_group_metrics": [
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "method": "B2",
+        "selected": 10,
+        "reviewed": 10,
+        "pending": 0,
+        "yes": 2,
+        "no": 8,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": 0.2,
+        "rate_status": "complete",
+        "available_groups": 1045,
+        "k": 10
+      },
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "method": "M",
+        "selected": 4,
+        "reviewed": 4,
+        "pending": 0,
+        "yes": 4,
+        "no": 0,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": 1.0,
+        "rate_status": "complete",
+        "available_groups": 4,
+        "k": 10
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "method": "B2",
+        "selected": 10,
+        "reviewed": 10,
+        "pending": 0,
+        "yes": 0,
+        "no": 10,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": 0.0,
+        "rate_status": "complete",
+        "available_groups": 182,
+        "k": 10
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "method": "M",
+        "selected": 0,
+        "reviewed": 0,
+        "pending": 0,
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": null,
+        "rate_status": "no_candidates",
+        "available_groups": 0,
+        "k": 10
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "method": "B2",
+        "selected": 10,
+        "reviewed": 10,
+        "pending": 0,
+        "yes": 2,
+        "no": 8,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": 0.2,
+        "rate_status": "complete",
+        "available_groups": 92,
+        "k": 10
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "method": "M",
+        "selected": 0,
+        "reviewed": 0,
+        "pending": 0,
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": null,
+        "rate_status": "no_candidates",
+        "available_groups": 0,
+        "k": 10
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "method": "B2",
+        "selected": 10,
+        "reviewed": 10,
+        "pending": 0,
+        "yes": 1,
+        "no": 9,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": 0.1,
+        "rate_status": "complete",
+        "available_groups": 92,
+        "k": 10
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "method": "M",
+        "selected": 0,
+        "reviewed": 0,
+        "pending": 0,
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0,
+        "disputed": 0,
+        "complete": true,
+        "conservative_rate": null,
+        "rate_status": "no_candidates",
+        "available_groups": 0,
+        "k": 10
+      }
+    ],
+    "fragment_localization": {
+      "human_span_records": 44,
+      "scored_preferred_pairs": 43,
+      "macro_token_f1": 0.9835045970795024,
+      "exact_token_sets": 41,
+      "scope": "43 preferred-source pairs in the historical development batch; one annotated alternative excluded by predeclared metric; unannotated pairs excluded.",
+      "nonexact_cases": [
+        {
+          "task_id": "task-dcb3eb72b940c591c5b6fda4",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 17,
+          "gold_tokens": 26,
+          "common_tokens": 17,
+          "token_f1": 0.7906976744186046,
+          "exact_token_set": false,
+          "study": "development_v1"
+        },
+        {
+          "task_id": "task-c560e38250ad5970bd0a8ed2",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 12,
+          "gold_tokens": 4,
+          "common_tokens": 4,
+          "token_f1": 0.5,
+          "exact_token_set": false,
+          "study": "development_v1"
+        }
+      ]
+    }
+  },
+  "evaluation_with_cross_review": {
+    "development_v1": {
+      "batches": [
+        {
+          "batch": "midterms",
+          "dataset_role": "development",
+          "source_pairs": {
+            "B1": {
+              "source_relation": {
+                "selected": 24,
+                "reviewed": 24,
+                "pending": 0,
+                "yes": 24,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 24,
+                "reviewed": 24,
+                "pending": 0,
+                "yes": 24,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 24
+            },
+            "M": {
+              "source_relation": {
+                "selected": 44,
+                "reviewed": 44,
+                "pending": 0,
+                "yes": 44,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 44,
+                "reviewed": 44,
+                "pending": 0,
+                "yes": 44,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 43,
+              "preferred_source_relation": {
+                "selected": 43,
+                "reviewed": 43,
+                "pending": 0,
+                "yes": 43,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "preferred_promotional_reuse": {
+                "selected": 43,
+                "reviewed": 43,
+                "pending": 0,
+                "yes": 43,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              }
+            }
+          },
+          "candidate_precision_at_k": {
+            "B2": {
+              "selected": 10,
+              "reviewed": 10,
+              "pending": 0,
+              "yes": 2,
+              "no": 8,
+              "uncertain": 0,
+              "disputed": 0,
+              "complete": true,
+              "conservative_rate": 0.2,
+              "rate_status": "complete",
+              "available_groups": 1045,
+              "k": 10
+            },
+            "M": {
+              "selected": 4,
+              "reviewed": 4,
+              "pending": 0,
+              "yes": 4,
+              "no": 0,
+              "uncertain": 0,
+              "disputed": 0,
+              "complete": true,
+              "conservative_rate": 1.0,
+              "rate_status": "complete",
+              "available_groups": 4,
+              "k": 10
+            }
+          }
+        },
+        {
+          "batch": "focus_control",
+          "dataset_role": "development",
+          "source_pairs": {
+            "B1": {
+              "source_relation": {
+                "selected": 0,
+                "reviewed": 0,
+                "pending": 0,
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": null,
+                "rate_status": "no_candidates"
+              },
+              "promotional_reuse": {
+                "selected": 0,
+                "reviewed": 0,
+                "pending": 0,
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": null,
+                "rate_status": "no_candidates"
+              },
+              "independent_later_comments": 0
+            },
+            "M": {
+              "source_relation": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 0,
+                "no": 1,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 0.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 1,
+              "preferred_source_relation": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "preferred_promotional_reuse": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 0,
+                "no": 1,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 0.0,
+                "rate_status": "complete"
+              }
+            }
+          },
+          "candidate_precision_at_k": {
+            "B2": {
+              "selected": 10,
+              "reviewed": 10,
+              "pending": 0,
+              "yes": 0,
+              "no": 8,
+              "uncertain": 2,
+              "disputed": 2,
+              "complete": true,
+              "conservative_rate": 0.0,
+              "rate_status": "complete",
+              "available_groups": 182,
+              "k": 10
+            },
+            "M": {
+              "selected": 0,
+              "reviewed": 0,
+              "pending": 0,
+              "yes": 0,
+              "no": 0,
+              "uncertain": 0,
+              "disputed": 0,
+              "complete": true,
+              "conservative_rate": null,
+              "rate_status": "no_candidates",
+              "available_groups": 0,
+              "k": 10
+            }
+          }
+        },
+        {
+          "batch": "creator_pilot",
+          "dataset_role": "development",
+          "source_pairs": {
+            "B1": {
+              "source_relation": {
+                "selected": 3,
+                "reviewed": 3,
+                "pending": 0,
+                "yes": 3,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 3,
+                "reviewed": 3,
+                "pending": 0,
+                "yes": 0,
+                "no": 3,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 0.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 2
+            },
+            "M": {
+              "source_relation": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 0,
+                "no": 1,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 0.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 1,
+              "preferred_source_relation": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "preferred_promotional_reuse": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 0,
+                "no": 1,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 0.0,
+                "rate_status": "complete"
+              }
+            }
+          },
+          "candidate_precision_at_k": {
+            "B2": {
+              "selected": 10,
+              "reviewed": 10,
+              "pending": 0,
+              "yes": 2,
+              "no": 7,
+              "uncertain": 1,
+              "disputed": 1,
+              "complete": true,
+              "conservative_rate": 0.2,
+              "rate_status": "complete",
+              "available_groups": 92,
+              "k": 10
+            },
+            "M": {
+              "selected": 0,
+              "reviewed": 0,
+              "pending": 0,
+              "yes": 0,
+              "no": 0,
+              "uncertain": 0,
+              "disputed": 0,
+              "complete": true,
+              "conservative_rate": null,
+              "rate_status": "no_candidates",
+              "available_groups": 0,
+              "k": 10
+            }
+          }
+        }
+      ],
+      "fragment_scores": [
+        {
+          "task_id": "task-dba1fe8effc46648e7193b77",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 6,
+          "gold_tokens": 6,
+          "common_tokens": 6,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-b92740852fb16ec5558de19c",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-170cdd123e71707a14bb8204",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 9,
+          "gold_tokens": 9,
+          "common_tokens": 9,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-403475151a23e893fe30774a",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 13,
+          "gold_tokens": 13,
+          "common_tokens": 13,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-1eac4e43334907771b0a52d6",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-e6d24f75316e45c94ef4679a",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 13,
+          "gold_tokens": 13,
+          "common_tokens": 13,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-3498c568f997d386823a2ec9",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 12,
+          "gold_tokens": 12,
+          "common_tokens": 12,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-efa1e1c8e7402842497d9898",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 14,
+          "gold_tokens": 14,
+          "common_tokens": 14,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-c48fd48d8a2600b7794e85ca",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-fc601095053d56954d130578",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-fc601095053d56954d130578",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-b379175d5dc7132a8fb55e2e",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 7,
+          "gold_tokens": 7,
+          "common_tokens": 7,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-b41e3e0c6fe3d12f2cdcc256",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 67,
+          "gold_tokens": 67,
+          "common_tokens": 67,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-dcb3eb72b940c591c5b6fda4",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 17,
+          "gold_tokens": 26,
+          "common_tokens": 17,
+          "token_f1": 0.7906976744186046,
+          "exact_token_set": false
+        },
+        {
+          "task_id": "task-dcb3eb72b940c591c5b6fda4",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 17,
+          "gold_tokens": 17,
+          "common_tokens": 17,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-3bfbb090e2840cd57816d21b",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-c560e38250ad5970bd0a8ed2",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 12,
+          "gold_tokens": 4,
+          "common_tokens": 4,
+          "token_f1": 0.5,
+          "exact_token_set": false
+        },
+        {
+          "task_id": "task-c560e38250ad5970bd0a8ed2",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 12,
+          "gold_tokens": 4,
+          "common_tokens": 4,
+          "token_f1": 0.5,
+          "exact_token_set": false
+        },
+        {
+          "task_id": "task-4a76e9402cc1229228ef1fa7",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-40d84e090ec506bb55377b3a",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-9cca5cfa084180b7ba153cee",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-9cca5cfa084180b7ba153cee",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-822e4a146ebea785901cb8a8",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 13,
+          "gold_tokens": 13,
+          "common_tokens": 13,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-de776e153ffc7954ebf1d554",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 22,
+          "gold_tokens": 22,
+          "common_tokens": 22,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-e42b95d24cb82c1ee5c8ad12",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-2042adbfd57ff23204fd8f88",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 6,
+          "gold_tokens": 6,
+          "common_tokens": 6,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-ed63748ccf3c972e741e77da",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 4,
+          "gold_tokens": 4,
+          "common_tokens": 4,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-ed63748ccf3c972e741e77da",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 4,
+          "gold_tokens": 4,
+          "common_tokens": 4,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-63b622596da19f18bd07e222",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 6,
+          "gold_tokens": 6,
+          "common_tokens": 6,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-2c89117557580d50bd4d9b8e",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 7,
+          "gold_tokens": 7,
+          "common_tokens": 7,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-6de84525cbc06d215b886624",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-6de84525cbc06d215b886624",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-d5550032104d65d5a3079804",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-7e0cefb049b9f998311d12db",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-7e0cefb049b9f998311d12db",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-cf6ee284b60c4898a3205591",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 9,
+          "gold_tokens": 9,
+          "common_tokens": 9,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-902ae01f4ba3be054d91afcd",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-902ae01f4ba3be054d91afcd",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-3e5f7e8afd666d7788639754",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-3e5f7e8afd666d7788639754",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-79fdb66eee83fd56c2e44bff",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-9c523a2adc228f6626ae140c",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 5,
+          "gold_tokens": 5,
+          "common_tokens": 5,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-5497a480db3ffdf7a8f355d3",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 10,
+          "gold_tokens": 10,
+          "common_tokens": 10,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-c97e8c58a87211b247ac074f",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 14,
+          "gold_tokens": 14,
+          "common_tokens": 14,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-9be1b3ec3c067c15560b9b44",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 9,
+          "gold_tokens": 9,
+          "common_tokens": 9,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-d79e20314b16a20e762966f0",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 3,
+          "gold_tokens": 3,
+          "common_tokens": 3,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-d79e20314b16a20e762966f0",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 3,
+          "gold_tokens": 3,
+          "common_tokens": 3,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-65a8423e7e4e54c659713432",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-8cd21198a9e3db728e9cd870",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 9,
+          "gold_tokens": 9,
+          "common_tokens": 9,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-9c040dec78bebde5976693d5",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 7,
+          "gold_tokens": 7,
+          "common_tokens": 7,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-ee66dc80741e801cc9d4b812",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-60d908fb76b9c9882fb04a4c",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 8,
+          "gold_tokens": 8,
+          "common_tokens": 8,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-84f9432113776d34cf32d569",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 9,
+          "gold_tokens": 9,
+          "common_tokens": 9,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        },
+        {
+          "task_id": "task-7b2746e9067f4a47c0aee941",
+          "reviewer_id": "member2",
+          "status": "scored",
+          "predicted_tokens": 7,
+          "gold_tokens": 7,
+          "common_tokens": 7,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        }
+      ]
+    },
+    "independent_v1": {
+      "batches": [
+        {
+          "batch": "independent_v1",
+          "dataset_role": "independent",
+          "source_pairs": {
+            "B1": {
+              "source_relation": {
+                "selected": 2,
+                "reviewed": 2,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 1,
+                "disputed": 1,
+                "complete": true,
+                "conservative_rate": 0.5,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 2,
+                "reviewed": 2,
+                "pending": 0,
+                "yes": 0,
+                "no": 1,
+                "uncertain": 1,
+                "disputed": 1,
+                "complete": true,
+                "conservative_rate": 0.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 2
+            },
+            "M": {
+              "source_relation": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "promotional_reuse": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "independent_later_comments": 1,
+              "preferred_source_relation": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              },
+              "preferred_promotional_reuse": {
+                "selected": 1,
+                "reviewed": 1,
+                "pending": 0,
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0,
+                "disputed": 0,
+                "complete": true,
+                "conservative_rate": 1.0,
+                "rate_status": "complete"
+              }
+            }
+          },
+          "candidate_precision_at_k": {
+            "B2": {
+              "selected": 10,
+              "reviewed": 10,
+              "pending": 0,
+              "yes": 1,
+              "no": 8,
+              "uncertain": 1,
+              "disputed": 1,
+              "complete": true,
+              "conservative_rate": 0.1,
+              "rate_status": "complete",
+              "available_groups": 92,
+              "k": 10
+            },
+            "M": {
+              "selected": 0,
+              "reviewed": 0,
+              "pending": 0,
+              "yes": 0,
+              "no": 0,
+              "uncertain": 0,
+              "disputed": 0,
+              "complete": true,
+              "conservative_rate": null,
+              "rate_status": "no_candidates",
+              "available_groups": 0,
+              "k": 10
+            }
+          }
+        }
+      ],
+      "fragment_scores": [
+        {
+          "task_id": "task-015d027188cc9b9cc1b30d86",
+          "reviewer_id": "member1",
+          "status": "scored",
+          "predicted_tokens": 14,
+          "gold_tokens": 14,
+          "common_tokens": 14,
+          "token_f1": 1.0,
+          "exact_token_set": true
+        }
+      ]
+    }
+  },
+  "cross_review_agreement": {
+    "random": {
+      "reviewed": 21,
+      "agreement": {
+        "primary_agrees": {
+          "matched": 21,
+          "reviewed": 21,
+          "rate": 1.0
+        },
+        "context_agrees": {
+          "matched": 19,
+          "reviewed": 21,
+          "rate": 0.9047619047619048
+        },
+        "context_sufficiency_agrees": {
+          "matched": 16,
+          "reviewed": 21,
+          "rate": 0.7619047619047619
+        },
+        "promotional_verdict_agrees": {
+          "matched": 16,
+          "reviewed": 21,
+          "rate": 0.7619047619047619
+        }
+      }
+    },
+    "supplemental": {
+      "reviewed": 5,
+      "agreement": {
+        "primary_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        },
+        "context_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        },
+        "context_sufficiency_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        },
+        "promotional_verdict_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "original_disagreements": [
+    {
+      "task_id": "task-28d5325b115d0d4fa980a050",
+      "study": "development_v1",
+      "batch": "focus_control",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-c8845793b2a0d52aa69d12d9",
+      "study": "development_v1",
+      "batch": "focus_control",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-f5aa292279ae51964d7bd74d",
+      "study": "development_v1",
+      "batch": "creator_pilot",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "promotion_context": {
+          "member2": "ordinary",
+          "member1": "uncertain"
+        },
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-2800f74bdb9290fc8bc32fc8",
+      "study": "independent_v1",
+      "batch": "independent_v1",
+      "kind": "source_pair",
+      "sampling_role": "random",
+      "fields": {
+        "promotion_context": {
+          "member2": "ordinary",
+          "member1": "promotional"
+        },
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-7d6f1ecc67a3a7fab821d73c",
+      "study": "independent_v1",
+      "batch": "independent_v1",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    }
+  ],
+  "final_adjudicated": {
+    "decisions_path": "evaluation/final_adjudication_v1/decisions.json",
+    "classification_scope": "Post-review display categories; suspected organized denigration is not verified organization or scale and is not a promotion-positive label.",
+    "agreement_recomputed_after_adjudication": false,
+    "by_method": [
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "method": "B1",
+        "selected": 24,
+        "counts": {
+          "promotional": 24,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 1.0,
+        "task_ids": [
+          "task-dba1fe8effc46648e7193b77",
+          "task-b92740852fb16ec5558de19c",
+          "task-1eac4e43334907771b0a52d6",
+          "task-3498c568f997d386823a2ec9",
+          "task-c48fd48d8a2600b7794e85ca",
+          "task-fc601095053d56954d130578",
+          "task-dcb3eb72b940c591c5b6fda4",
+          "task-3bfbb090e2840cd57816d21b",
+          "task-c560e38250ad5970bd0a8ed2",
+          "task-4a76e9402cc1229228ef1fa7",
+          "task-de776e153ffc7954ebf1d554",
+          "task-e42b95d24cb82c1ee5c8ad12",
+          "task-ed63748ccf3c972e741e77da",
+          "task-2c89117557580d50bd4d9b8e",
+          "task-6de84525cbc06d215b886624",
+          "task-7e0cefb049b9f998311d12db",
+          "task-cf6ee284b60c4898a3205591",
+          "task-902ae01f4ba3be054d91afcd",
+          "task-9c523a2adc228f6626ae140c",
+          "task-5497a480db3ffdf7a8f355d3",
+          "task-d79e20314b16a20e762966f0",
+          "task-ee66dc80741e801cc9d4b812",
+          "task-60d908fb76b9c9882fb04a4c",
+          "task-7b2746e9067f4a47c0aee941"
+        ],
+        "distinct_later_comments": 24
+      },
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "method": "M",
+        "selected": 44,
+        "counts": {
+          "promotional": 44,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 1.0,
+        "task_ids": [
+          "task-dba1fe8effc46648e7193b77",
+          "task-b92740852fb16ec5558de19c",
+          "task-170cdd123e71707a14bb8204",
+          "task-403475151a23e893fe30774a",
+          "task-1eac4e43334907771b0a52d6",
+          "task-e6d24f75316e45c94ef4679a",
+          "task-3498c568f997d386823a2ec9",
+          "task-efa1e1c8e7402842497d9898",
+          "task-c48fd48d8a2600b7794e85ca",
+          "task-fc601095053d56954d130578",
+          "task-b379175d5dc7132a8fb55e2e",
+          "task-dcb3eb72b940c591c5b6fda4",
+          "task-3bfbb090e2840cd57816d21b",
+          "task-c560e38250ad5970bd0a8ed2",
+          "task-4a76e9402cc1229228ef1fa7",
+          "task-40d84e090ec506bb55377b3a",
+          "task-9cca5cfa084180b7ba153cee",
+          "task-822e4a146ebea785901cb8a8",
+          "task-de776e153ffc7954ebf1d554",
+          "task-e42b95d24cb82c1ee5c8ad12",
+          "task-2042adbfd57ff23204fd8f88",
+          "task-ed63748ccf3c972e741e77da",
+          "task-63b622596da19f18bd07e222",
+          "task-2c89117557580d50bd4d9b8e",
+          "task-40cd933f55256999b96ccf70",
+          "task-6de84525cbc06d215b886624",
+          "task-d5550032104d65d5a3079804",
+          "task-7e0cefb049b9f998311d12db",
+          "task-cf6ee284b60c4898a3205591",
+          "task-902ae01f4ba3be054d91afcd",
+          "task-3e5f7e8afd666d7788639754",
+          "task-79fdb66eee83fd56c2e44bff",
+          "task-9c523a2adc228f6626ae140c",
+          "task-5497a480db3ffdf7a8f355d3",
+          "task-c97e8c58a87211b247ac074f",
+          "task-9be1b3ec3c067c15560b9b44",
+          "task-d79e20314b16a20e762966f0",
+          "task-65a8423e7e4e54c659713432",
+          "task-8cd21198a9e3db728e9cd870",
+          "task-9c040dec78bebde5976693d5",
+          "task-ee66dc80741e801cc9d4b812",
+          "task-60d908fb76b9c9882fb04a4c",
+          "task-84f9432113776d34cf32d569",
+          "task-7b2746e9067f4a47c0aee941"
+        ],
+        "distinct_later_comments": 43
+      },
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "method": "B2",
+        "selected": 10,
+        "counts": {
+          "promotional": 2,
+          "ordinary": 8,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.2,
+        "task_ids": [
+          "task-43122b3d089870f20ee65c63",
+          "task-06b05ca809297c3edad160f6",
+          "task-43c4eded159ef3f87b3ae684",
+          "task-07e1626ee61897cec9344977",
+          "task-c81823b1008882d166e4b740",
+          "task-ace6d686683e2f04e5cbb69e",
+          "task-359e4d94127223f5534dd65c",
+          "task-292920d7059977acedba2cbd",
+          "task-f491922ceb3b715c2bfdc717",
+          "task-ae8e1034338cd35f72c0fe84"
+        ]
+      },
+      {
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "method": "M",
+        "selected": 4,
+        "counts": {
+          "promotional": 4,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 1.0,
+        "task_ids": [
+          "task-6404cf1a89cdbc0c6e5bf04e",
+          "task-68475ef9d14d656a00b79701",
+          "task-60ab9bf5a8696e64834d5691",
+          "task-d849899f0e22637678af6948"
+        ]
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "source_pair",
+        "method": "B1",
+        "selected": 3,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 3,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.0,
+        "task_ids": [
+          "task-88ad7115efb27023d345ec96",
+          "task-08d347e98066f4e0ee74522a",
+          "task-0d844b385e188a50e62b293d"
+        ],
+        "distinct_later_comments": 2
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "source_pair",
+        "method": "M",
+        "selected": 1,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 1,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.0,
+        "task_ids": [
+          "task-740c59941f8cd3f0e34780a9"
+        ],
+        "distinct_later_comments": 1
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "method": "B2",
+        "selected": 10,
+        "counts": {
+          "promotional": 2,
+          "ordinary": 7,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 1,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.2,
+        "task_ids": [
+          "task-d17497118efedd7f42aa931b",
+          "task-0a6b7ace010ec8b21d32c032",
+          "task-9772916a775f9f48c7e1f582",
+          "task-f5aa292279ae51964d7bd74d",
+          "task-49ca4e4eb474ca71c13c12a8",
+          "task-4f96d1b86ec14621c35da7c5",
+          "task-99f495de726905b7365f459b",
+          "task-90d599d39538c0beae401848",
+          "task-f5625aaf7de4f84c76a33de9",
+          "task-9a0b5bc4db3c8142ae126998"
+        ]
+      },
+      {
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "method": "M",
+        "selected": 0,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": null,
+        "task_ids": []
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "source_pair",
+        "method": "B1",
+        "selected": 0,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": null,
+        "task_ids": [],
+        "distinct_later_comments": 0
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "source_pair",
+        "method": "M",
+        "selected": 1,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 1,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.0,
+        "task_ids": [
+          "task-b41e3e0c6fe3d12f2cdcc256"
+        ],
+        "distinct_later_comments": 1
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "method": "B2",
+        "selected": 10,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 10,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.0,
+        "task_ids": [
+          "task-c8845793b2a0d52aa69d12d9",
+          "task-28d5325b115d0d4fa980a050",
+          "task-7817e6ac9a62c970ec21f999",
+          "task-8c4822db8b2029a5121277a5",
+          "task-8069606f7935c8fe8144d66c",
+          "task-499b01f4f50031a43f881f0e",
+          "task-183e990d0578918e1f29f29f",
+          "task-95064ddb2240f90eb25d760f",
+          "task-3efcf8170c1066d61f7a6997",
+          "task-bad833ca3b9309fa2137ea1f"
+        ]
+      },
+      {
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "method": "M",
+        "selected": 0,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": null,
+        "task_ids": []
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "source_pair",
+        "method": "B1",
+        "selected": 2,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 1,
+          "nonpromotional_copy": 1,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.0,
+        "task_ids": [
+          "task-d3d04371cfdcacd2423b7eaf",
+          "task-2800f74bdb9290fc8bc32fc8"
+        ],
+        "distinct_later_comments": 2
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "source_pair",
+        "method": "M",
+        "selected": 1,
+        "counts": {
+          "promotional": 1,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 1.0,
+        "task_ids": [
+          "task-015d027188cc9b9cc1b30d86"
+        ],
+        "distinct_later_comments": 1
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "method": "B2",
+        "selected": 10,
+        "counts": {
+          "promotional": 1,
+          "ordinary": 9,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": 0.1,
+        "task_ids": [
+          "task-4ca9bf191ba67f6ee6f77537",
+          "task-c0dba159a61cd2ef4418c3cc",
+          "task-7d6f1ecc67a3a7fab821d73c",
+          "task-ab54fa1c1dd1ff6cc3b62d89",
+          "task-7415e0eab6f5cfa6c404f26f",
+          "task-3c1ccba4ae4aaa6ee7c391e6",
+          "task-5ff6b07907647b45b567c570",
+          "task-b53420b360759f3c11f6a9ab",
+          "task-d9001d213e6dfd3ab954289b",
+          "task-89427f013eb8ccce62638fc3"
+        ]
+      },
+      {
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "method": "M",
+        "selected": 0,
+        "counts": {
+          "promotional": 0,
+          "ordinary": 0,
+          "nonpromotional_copy": 0,
+          "suspected_organized_denigration": 0,
+          "uncertain": 0
+        },
+        "promotion_positive_rate": null,
+        "task_ids": []
+      }
+    ],
+    "tasks": [
+      {
+        "task_id": "task-dba1fe8effc46648e7193b77",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-43122b3d089870f20ee65c63",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-b92740852fb16ec5558de19c",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-6404cf1a89cdbc0c6e5bf04e",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-d17497118efedd7f42aa931b",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "cross_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-0a6b7ace010ec8b21d32c032",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-170cdd123e71707a14bb8204",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-c8845793b2a0d52aa69d12d9",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "user_adjudication",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-403475151a23e893fe30774a",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-1eac4e43334907771b0a52d6",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-28d5325b115d0d4fa980a050",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "user_adjudication",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-e6d24f75316e45c94ef4679a",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-3498c568f997d386823a2ec9",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-efa1e1c8e7402842497d9898",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-68475ef9d14d656a00b79701",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-9772916a775f9f48c7e1f582",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-c48fd48d8a2600b7794e85ca",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-88ad7115efb27023d345ec96",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "source_pair",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-fc601095053d56954d130578",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-b379175d5dc7132a8fb55e2e",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-06b05ca809297c3edad160f6",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-b41e3e0c6fe3d12f2cdcc256",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "source_pair",
+        "category": "ordinary",
+        "decision_basis": "cross_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-dcb3eb72b940c591c5b6fda4",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-60ab9bf5a8696e64834d5691",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-f5aa292279ae51964d7bd74d",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "suspected_organized_denigration",
+        "decision_basis": "user_adjudication",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-7817e6ac9a62c970ec21f999",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-3bfbb090e2840cd57816d21b",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-c560e38250ad5970bd0a8ed2",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-8c4822db8b2029a5121277a5",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-4a76e9402cc1229228ef1fa7",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-40d84e090ec506bb55377b3a",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-9cca5cfa084180b7ba153cee",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-740c59941f8cd3f0e34780a9",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "source_pair",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-822e4a146ebea785901cb8a8",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-8069606f7935c8fe8144d66c",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-de776e153ffc7954ebf1d554",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-e42b95d24cb82c1ee5c8ad12",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-2042adbfd57ff23204fd8f88",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-ed63748ccf3c972e741e77da",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-43c4eded159ef3f87b3ae684",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-63b622596da19f18bd07e222",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-2c89117557580d50bd4d9b8e",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-07e1626ee61897cec9344977",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-40cd933f55256999b96ccf70",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-c81823b1008882d166e4b740",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-08d347e98066f4e0ee74522a",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "source_pair",
+        "category": "ordinary",
+        "decision_basis": "cross_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-ace6d686683e2f04e5cbb69e",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-49ca4e4eb474ca71c13c12a8",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-6de84525cbc06d215b886624",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-d5550032104d65d5a3079804",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-4f96d1b86ec14621c35da7c5",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-7e0cefb049b9f998311d12db",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-499b01f4f50031a43f881f0e",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-183e990d0578918e1f29f29f",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-cf6ee284b60c4898a3205591",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-99f495de726905b7365f459b",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-902ae01f4ba3be054d91afcd",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-3e5f7e8afd666d7788639754",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-90d599d39538c0beae401848",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-79fdb66eee83fd56c2e44bff",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-f5625aaf7de4f84c76a33de9",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-9c523a2adc228f6626ae140c",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-d849899f0e22637678af6948",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-5497a480db3ffdf7a8f355d3",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-c97e8c58a87211b247ac074f",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-95064ddb2240f90eb25d760f",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-9a0b5bc4db3c8142ae126998",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-9be1b3ec3c067c15560b9b44",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-3efcf8170c1066d61f7a6997",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-d79e20314b16a20e762966f0",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-65a8423e7e4e54c659713432",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-8cd21198a9e3db728e9cd870",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-9c040dec78bebde5976693d5",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-359e4d94127223f5534dd65c",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "cross_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-ee66dc80741e801cc9d4b812",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-60d908fb76b9c9882fb04a4c",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-84f9432113776d34cf32d569",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-7b2746e9067f4a47c0aee941",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-292920d7059977acedba2cbd",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "first_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-f491922ceb3b715c2bfdc717",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-0d844b385e188a50e62b293d",
+        "study": "development_v1",
+        "batch": "creator_pilot",
+        "kind": "source_pair",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-ae8e1034338cd35f72c0fe84",
+        "study": "development_v1",
+        "batch": "midterms",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "cross_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-bad833ca3b9309fa2137ea1f",
+        "study": "development_v1",
+        "batch": "focus_control",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-4ca9bf191ba67f6ee6f77537",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-d3d04371cfdcacd2423b7eaf",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "source_pair",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-c0dba159a61cd2ef4418c3cc",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-7d6f1ecc67a3a7fab821d73c",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "user_adjudication",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-ab54fa1c1dd1ff6cc3b62d89",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-7415e0eab6f5cfa6c404f26f",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-3c1ccba4ae4aaa6ee7c391e6",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "cross_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-5ff6b07907647b45b567c570",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-2800f74bdb9290fc8bc32fc8",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "source_pair",
+        "category": "nonpromotional_copy",
+        "decision_basis": "user_adjudication",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-b53420b360759f3c11f6a9ab",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-015d027188cc9b9cc1b30d86",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "source_pair",
+        "category": "promotional",
+        "decision_basis": "cross_review",
+        "promotion_positive": true
+      },
+      {
+        "task_id": "task-d9001d213e6dfd3ab954289b",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      },
+      {
+        "task_id": "task-89427f013eb8ccce62638fc3",
+        "study": "independent_v1",
+        "batch": "independent_v1",
+        "kind": "candidate_group",
+        "category": "ordinary",
+        "decision_basis": "first_review",
+        "promotion_positive": false
+      }
+    ]
+  },
+  "algorithm_counts": {
+    "midterms": {
+      "records": 11694,
+      "users": 7323,
+      "videos": 10,
+      "whole_text_baseline_pairs": 24,
+      "whole_text_baseline_later_posts": 24,
+      "local_reuse_with_additions_pairs": 44,
+      "local_reuse_later_posts": 43,
+      "additional_later_posts_over_baseline": 19,
+      "added_fragment_top_level_groups": 4
+    },
+    "focus_control": {
+      "records": 5544,
+      "users": 3950,
+      "videos": 10,
+      "whole_text_baseline_pairs": 0,
+      "whole_text_baseline_later_posts": 0,
+      "local_reuse_with_additions_pairs": 1,
+      "local_reuse_later_posts": 1,
+      "additional_later_posts_over_baseline": 1,
+      "added_fragment_top_level_groups": 0
+    },
+    "creator_pilot": {
+      "records": 3401,
+      "users": 2915,
+      "videos": 7,
+      "whole_text_baseline_pairs": 3,
+      "whole_text_baseline_later_posts": 2,
+      "local_reuse_with_additions_pairs": 1,
+      "local_reuse_later_posts": 1,
+      "additional_later_posts_over_baseline": 1,
+      "added_fragment_top_level_groups": 0
+    },
+    "independent_v1": {
+      "records": 2988,
+      "users": 2609,
+      "videos": 6,
+      "whole_text_baseline_pairs": 2,
+      "whole_text_baseline_later_posts": 2,
+      "local_reuse_with_additions_pairs": 1,
+      "local_reuse_later_posts": 1,
+      "additional_later_posts_over_baseline": 1,
+      "added_fragment_top_level_groups": 0
+    }
+  },
+  "diagnostics_source": "evaluation/diagnostics_v1/source_scope_results.json",
+  "caveats": [
+    "Candidate groups may overlap and are not independent operations.",
+    "These are text-reuse and promotional-context judgments, not bot identity labels.",
+    "Development data were already used for method development.",
+    "Post-hoc expanded-window diagnosis does not replace the frozen 500-record-window evaluation."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "version": "v1.0.0",
+  "date_local": "2026-11-27",
+  "timezone": "Australia/Perth",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tests": {
+    "passed": 34,
+    "failed": 0,
+    "includes_release_invariants": true
+  },
+  "offline_reproduction": {
+    "version": "v1.0.0",
+    "runs": {
+      "midterms": {
+        "stable_summary_matches": true,
+        "matched_output_files": 11
+      },
+      "focus_control": {
+        "stable_summary_matches": true,
+        "matched_output_files": 11
+      },
+      "creator_pilot": {
+        "stable_summary_matches": true,
+        "matched_output_files": 11
+      },
+      "independent_v1": {
+        "stable_summary_matches": true,
+        "matched_output_files": 11
+      }
+    },
+    "human_scores": {
+      "development_v1": {
+        "first_review_matches": true,
+        "cross_review_matches": true
+      },
+      "independent_v1": {
+        "first_review_matches": true,
+        "cross_review_matches": true
+      }
+    },
+    "final_adjudicated_metrics_match": true,
+    "evidence_page_matches": true
+  },
+  "original_human_exports_preserved": true,
+  "analysis_and_sampling_parameters_unchanged": true,
+  "manual_checks": {
+    "final_decisions_match_user_instruction": true,
+    "member3_poster_only": true,
+    "suspected_denigration_kept_separate_from_promotion": true,
+    "no_postadjudication_increase_of_agreement": true
+  },
+  "commands": [
+    "python scripts/reproduce_release.py --output results/freeze-verified-v1.0.0",
+    "python scripts/reproduce_release.py --verify-only"
+  ],
+  "notes": "Offline reproduction checks all four snapshots, 44 derived output hashes (LF-normalized), both first-review and cross-review scores, final human-adjudicated presentation metrics and the evidence page. Archived input/evidence bytes are separately fixed by manifest hashes.",
+  "fresh_index_checkout_integrity": {
+    "passed": true,
+    "verified_files": 115,
+    "description": "Exported staged files into a new directory and ran the release integrity check there."
+  }
+}

@@ -65,7 +65,7 @@ python scripts/evaluate.py score --study evaluation/independent_v1 --labels labe
 python scripts/evaluate.py prepare --run results/midterms --run results/focus_control --run results/creator_pilot --output results/review_rebuilt --top-k 10
 ```
 
-输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。开发包 83 项和独立批次 13 项的单人首轮人工评价已经完成，开发包另有 44 项区间，结果见[人工评价总报告](evaluation_results.md)。成员二逐项审核结束，第二位成员抽查及必要裁决由成员一继续，A7 不标为正式完成。
+输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。开发包 83 项和独立批次 13 项的单人首轮人工评价已经完成，开发包另有 44 项区间，结果见[人工评价总报告](evaluation_results.md)。成员二逐项审核、成员一交叉抽查及分歧记录都已完成。11 月 27 日小组确认展示版本，成员二完成了五项分歧裁决，A7 以 `v1.0.0` 固定研究结果，复现入口见[版本说明](../releases/v1.0.0/README.md)。
 
 两个包的当前人工标签分别位于 `evaluation/development_v1/human_review_member2.jsonl` 和 `evaluation/independent_v1/human_review_member2.jsonl`。各包的 `human_progress.json` 保存计算结果，`human_review_import.json` 记录原始导出哈希及复核时的 AI 参与情况。独立包副本清理了链接临时验证参数。开发包的首轮标签与原始导出字节一致，现保存于 `history/member2_first_pass_20261126/`。11 月 27 日的 GROK99K 改判及重复子候选同步记录在 `human_review_revision_20261127.json`，当前文件和指标已更新。空白模板与原始任务保持不变。复算时将上方命令的 `--labels` 指向对应当前文件即可，不同时输入同一复核者的历史标签。
 
@@ -78,3 +78,9 @@ python scripts/evaluate.py prepare --run results/midterms --run results/focus_co
 每视频读取相关性、时间两种排序的首 100 条顶层线程。每种排序选择前四个至少两条回复的线程补采，父评论去重，每线程最多两页。总请求上限 160 次，不按评论内容选择视频、增加页数或更换频道。本次实际调用 54 次，采集状态为 complete。26 个补采线程中 24 个到达末页，其余覆盖状态单独保留。
 
 新数据首次分析完成后，不根据其结果修改本轮阈值。后续若修改规则，另存版本，原始独立结果继续保留。
+
+## 7. 交叉评价后的人工裁决
+
+成员二在对话中逐项确认了五项分歧，决定与原始发言保存在 `evaluation/final_adjudication_v1/decisions.json`。原始两位成员的标签和裁决前一致率不改写。本次属于已有任务的讨论后裁决，没有新增任务或独立盲审。
+
+第 1、2、5 项为普通讨论，第 4 项保留正文复用、推广为否；第 3 项按用户原话记录为“有规模组织抹黑嫌疑”，展示为疑似有组织抹黑。该类别为裁决后的描述性分类，保留嫌疑性质，不加入原推广指标的阳性分子。最终图表读取 `final_adjudicated`，原首轮与裁决前合并评分另作比较。

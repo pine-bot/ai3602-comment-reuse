@@ -9,3 +9,9 @@ scripts/*.html text eol=lf
 evaluation/** -text whitespace=cr-at-eol
 *.yml text eol=lf
 *.ps1 text eol=crlf
+
+# Frozen release evidence is verified byte for byte.
+releases/** -text whitespace=cr-at-eol
+
+# The evidence page preserves whitespace from original comments.
+releases/*/evidence.html -whitespace

@@ -1,0 +1,63 @@
+{
+  "input": "data\\snapshots\\creator_pilot.jsonl",
+  "input_sha256": "7f04a3da555343348af4b33076c2df5963ef5d108be4c0b73b6183c3e0eb76b4",
+  "records": 3401,
+  "users": 2915,
+  "videos": 7,
+  "parameters": {
+    "window_records": 500,
+    "max_age_hours": 24,
+    "minimum_normalized_chars": 40,
+    "minimum_unique_char5": 30,
+    "baseline_jaccard": 0.7,
+    "local_earlier_char5_containment": 0.8,
+    "local_earlier_token_coverage": 0.8,
+    "min_source_tokens": 8,
+    "min_contiguous_matching_tokens": 5,
+    "min_added_fragment_chars": 5,
+    "fragment_burst_seconds": 900,
+    "fragment_min_burst_users": 3,
+    "ambiguity_min_matched_fraction": 0.9,
+    "ambiguity_max_coverage_difference": 0.05
+  },
+  "duplicate_records": 0,
+  "eligible_posts": 1953,
+  "excluded_short_posts": 1448,
+  "candidate_comparisons": 11,
+  "postings_visited": 466398,
+  "first_comment_at": "2026-11-16T17:30:59Z",
+  "last_comment_at": "2026-11-24T18:35:02Z",
+  "comment_record_types": {
+    "top_level_comment": 1365,
+    "reply": 2036
+  },
+  "whole_text_baseline_pairs": 3,
+  "whole_text_baseline_later_posts": 2,
+  "local_reuse_with_additions_pairs": 1,
+  "local_reuse_later_posts": 1,
+  "local_only_pairs": 1,
+  "local_only_later_posts": 1,
+  "additional_later_posts_over_baseline": 1,
+  "additional_later_post_ids": [
+    "Ugya7U5FFG9sTS5k_HJ4AaABAg"
+  ],
+  "baseline_only_later_post_ids": [
+    "UgyoiEbjTptM5pMl8oJ4AaABAg.AdNS-9zsTDgAdNU-I8SDZ-",
+    "UgyoiEbjTptM5pMl8oJ4AaABAg.AdNS-9zsTDgAdO2X0LlOXf"
+  ],
+  "later_posts_with_alternatives": 0,
+  "ambiguous_later_posts": 0,
+  "source_mapping_fallbacks": 0,
+  "ranked_full_text_fragments": 115,
+  "ranked_residual_fragments": 0,
+  "ranked_all_source_residual_fragments": 0,
+  "full_text_groups": 106,
+  "added_fragment_groups": 0,
+  "full_text_top_level_groups": 92,
+  "added_fragment_top_level_groups": 0,
+  "runtime_seconds": 0.661,
+  "interpretation": "Offline exploratory text-reuse candidates, not bot labels or an accuracy estimate. An optional seed is used only for post-hoc auditing.",
+  "current_rss_mb": 117.7,
+  "peak_process_memory_mb": 117.7,
+  "memory_measurement": "RSS sample after analysis; peak working set where supported. Before export."
+}

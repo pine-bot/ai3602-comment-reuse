@@ -2,6 +2,8 @@
 
 此目录保存程序生成的指标、候选配对、片段排名和复核材料。输出可通过代码和输入快照重建，默认不进入 Git。
 
+正式冻结入口为 `releases/v1.0.0/README.md`。该版本归档摘要、来源配对、原文区间、离线证据和全部派生输出的哈希；完整输出通过 `python scripts/reproduce_release.py --output results/release-verification` 重建。
+
 例如：
 
 ```powershell

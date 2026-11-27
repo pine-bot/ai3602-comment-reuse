@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date_local": "2026-11-26",
-  "status": "Member2 review and member1 human cross-review complete; presentation version pending group confirmation.",
+  "status": "Frozen research baseline v1.0.0; five cases adjudicated by member2 through explicit user instruction on 2026-11-27.",
   "member2_additional_review_requested": false,
   "total_tasks": 96,
   "completed_tasks": 96,
@@ -332,6 +332,20 @@
       "Disagreements resolved or explicitly retained as uncertain",
       "Final summary and presentation data updated"
     ],
-    "member3_can_start": "Reproduction and presentation using the archived first-review and cross-review summaries."
+    "member3_can_start": "Poster composition using confirmed metrics and cases; no reproduction or additional review required."
+  },
+  "release": {
+    "version": "v1.0.0",
+    "status": "frozen",
+    "group_confirmation_date": "2026-11-27",
+    "confirmation_source": "User explicitly confirmed the group decision in this conversation.",
+    "manifest": "releases/v1.0.0/manifest.json",
+    "presentation_metrics": "releases/v1.0.0/presentation_metrics.json",
+    "member3_remaining_work": [
+      "poster composition and visual design"
+    ],
+    "technical_checks_owner": "member1 and member2",
+    "final_adjudication": "evaluation/final_adjudication_v1/decisions.json",
+    "original_agreement_preserved": true
   }
 }
