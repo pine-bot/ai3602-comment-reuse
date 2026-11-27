@@ -18,7 +18,7 @@
 <div class="field"><label for="target">共同对象或主题（可选）</label><input id="target" style="width:100%"></div>
 </div>
 <div id="duplicateWrap" class="field"><label for="duplicate">与另一任务属于同一活动（可选）</label><select id="duplicate"><option value="">未建立关联</option></select><p class="small">需要结合原文判断。共享一个常见词或账号不足以确认同一活动。</p></div>
-<details id="spansWrap"><summary>新增片段定位（可选，但建议为明确来源配对填写）</summary><p class="small">在上方“后发评论”原文中选中文字，再点击添加。这里圈定全部实质新增文字，包含普通补充，暂不参照算法高亮。位置按 Unicode 字符计算。</p><button id="addSpan" class="secondary">添加选中片段</button><button id="clearSpans" class="secondary">清空区间</button><p><label><input type="checkbox" id="spansDone"> 已检查新增片段（无新增时可保留空列表）</label></p><textarea id="spans" aria-label="新增片段区间">[]</textarea></details>
+<details id="spansWrap"><summary>新增片段定位（可选，但建议为明确来源配对填写）</summary><p class="small">在“后发评论”原文中选中实质新增文字，包含普通补充。可以在原文下方直接添加，也可以用这里的按钮。</p><button id="addSpan" class="secondary">添加选中片段</button><button id="clearSpans" class="secondary">清空区间</button><p id="spanFeedback" class="small" role="status"></p><p><label><input type="checkbox" id="spansDone"> 已检查新增片段（无新增时可保留空列表）</label></p><textarea id="spans" aria-label="新增片段区间">[]</textarea></details>
 <div class="field" style="margin-top:15px"><label for="reason">判断理由与上下文缺失情况</label><textarea id="reason" placeholder="指出共享正文、新增内容、推广对象或正常讨论依据。至少填写一句。"></textarea></div>
 <div class="bar" style="border:0;padding:12px 0 0;margin:0"><button id="save">确认本项已完成</button><button id="draft" class="secondary">保存为待检查</button><span id="status"></span></div>
 </section></main>
@@ -28,24 +28,83 @@
 const data=JSON.parse(document.getElementById('payload').textContent),tasks=data.tasks;
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let index=0,labels=Object.fromEntries(data.labels.map(x=>[x.task_id,x]));
+let selectedSpan=null;
 const storageKey='reuse-review:'+(data.storage_namespace?data.storage_namespace+':':'')+tasks.map(x=>x.task_id).join(',');
 try{const saved=JSON.parse(localStorage.getItem(storageKey));if(saved){for(const l of saved.labels||[])if(labels[l.task_id])labels[l.task_id]=l;$('reviewer').value=saved.reviewer||'';$('rtype').value=saved.reviewer_type||'human';}}catch(e){}
 function persist(){try{localStorage.setItem(storageKey,JSON.stringify({labels:Object.values(labels),reviewer:$('reviewer').value,reviewer_type:$('rtype').value}));}catch(e){$('message').textContent='浏览器无法暂存，请导出标签保存。';}}
 function link(url){try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch(e){return null;}}
-function post(p,title,id=''){const u=link(p.url);return '<article class="card"><h3>'+esc(title)+'</h3><div class="meta">评论 '+esc(p.id)+'<br>账号 '+esc(p.user_id)+' · 视频 '+esc(p.video_id)+'<br>'+esc(p.created_at)+' · '+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">查看原始来源</a>':'未提供来源链接')+'</div><p class="text" '+(id?'id="'+id+'"':'')+'>'+esc(p.text)+'</p></article>';}
-function render(){const t=tasks[index],l=labels[t.task_id];$('message').textContent='';$('jump').innerHTML=tasks.map((x,i)=>'<option value="'+i+'">'+(i+1)+' · '+(x.kind==='source_pair'?'来源配对':'候选组')+(labels[x.task_id].status==='complete'?' ✓':'')+'</option>').join('');$('jump').value=index;
+function post(p,title,id=''){const u=link(p.url);return '<article class="card"><h3>'+esc(title)+'</h3><div class="meta">评论 '+esc(p.id)+'<br>账号 '+esc(p.user_id)+' · 视频 '+esc(p.video_id)+'<br>'+esc(p.created_at)+' · '+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">查看原始来源</a>':'未提供来源链接')+'</div>'+(id?'<p class="text" id="laterText"></p><button id="addSpanNearText" class="secondary">添加选中片段</button> <span id="spanFeedbackNearText" class="small" role="status"></span>':'<p class="text">'+esc(p.text)+'</p>')+'</article>';}
+function render(){const t=tasks[index],l=labels[t.task_id];selectedSpan=null;$('message').textContent='';$('jump').innerHTML=tasks.map((x,i)=>'<option value="'+i+'">'+(i+1)+' · '+(x.kind==='source_pair'?'来源配对':'候选组')+(labels[x.task_id].status==='complete'?' ✓':'')+'</option>').join('');$('jump').value=index;
 $('progress').textContent=Object.values(labels).filter(x=>x.status==='complete').length+' / '+tasks.length+' 项已完成';
 $('content').innerHTML='<p class="meta">任务 '+esc(t.task_id)+' · 批次 '+esc(t.batch)+'</p>'+(t.kind==='source_pair'?post(t.earlier,'较早评论')+post(t.later,'后发评论','laterText'):t.members.map((p,i)=>post(p,'成员 '+(i+1))).join(''));
+if(t.kind==='source_pair'){
+    // Assign the original string directly. HTML parsing normalizes CR and CRLF.
+    $('laterText').textContent=t.later.text;
+    $('laterText').addEventListener('pointerdown',()=>{selectedSpan=null;});
+    $('addSpanNearText').addEventListener('pointerdown',keepSelection);
+    $('addSpanNearText').addEventListener('click',addSelectedSpan);
+}
 $('primaryLabel').textContent=t.kind==='source_pair'?'两条评论是否共享实质正文？':'成员是否共同指向同一具体对象／目标？';$('primary').value=l[t.kind==='source_pair'?'source_relation':'common_target']||'';$('context').value=l.promotion_context||'';$('sufficient').value=l.context_sufficient||'';$('target').value=l.target_text||'';$('reason').value=l.rationale||'';
 $('duplicateWrap').hidden=t.kind!=='candidate_group';$('duplicate').innerHTML='<option value="">未建立关联</option>'+tasks.filter(x=>x.kind==='candidate_group'&&x.task_id!==t.task_id).map(x=>'<option value="'+x.task_id+'">任务 '+(tasks.indexOf(x)+1)+' · '+esc(x.batch)+' · '+x.members.length+' 条</option>').join('');$('duplicate').value=l.same_activity_as||'';
-$('spansWrap').hidden=t.kind!=='source_pair';$('spansDone').checked=l.gold_added_spans!==null;$('spans').value=JSON.stringify(l.gold_added_spans||[],null,2);$('status').textContent=l.status==='complete'?'本项已完成':'本项待检查';}
+$('spansWrap').hidden=t.kind!=='source_pair';$('spansDone').checked=l.gold_added_spans!==null;$('spans').value=JSON.stringify(l.gold_added_spans||[],null,2);$('status').textContent=l.status==='complete'?'本项已完成':'本项待检查';spanFeedback(l.gold_added_spans?.length?'已添加 '+l.gold_added_spans.length+' 段。':'');}
 function collect(status){const t=tasks[index],l={...labels[t.task_id]};l.reviewer_id=$('reviewer').value.trim();l.reviewer_type=$('rtype').value;l.status=status;l[t.kind==='source_pair'?'source_relation':'common_target']=$('primary').value||null;l.promotion_context=$('context').value||null;l.context_sufficient=$('sufficient').value||null;l.target_text=$('target').value;l.rationale=$('reason').value;l.same_activity_as=t.kind==='candidate_group'?($('duplicate').value||null):null;l.gold_added_spans=t.kind==='source_pair'&&$('spansDone').checked?JSON.parse($('spans').value):null;
 if(status==='complete'&&(!l.reviewer_id||!l.rationale.trim()||!$('primary').value||!l.promotion_context||!l.context_sufficient))throw Error('请填写复核者、三个判断项和理由。');return l;}
 function save(status,redraw=true){try{const l=collect(status);labels[l.task_id]=l;persist();if(redraw)render();return true;}catch(e){$('message').textContent=e.message;return false;}}
 function navigate(i){if(!save(labels[tasks[index].task_id].status,false))return;index=Math.max(0,Math.min(tasks.length-1,i));render();}
 $('save').onclick=()=>save('complete');$('draft').onclick=()=>save('pending');$('prev').onclick=()=>navigate(index-1);$('next').onclick=()=>navigate(index+1);$('jump').onchange=()=>navigate(Number($('jump').value));$('pending').onclick=()=>{for(let d=1;d<=tasks.length;d++){let i=(index+d)%tasks.length;if(labels[tasks[i].task_id].status!=='complete'){navigate(i);return;}}};
-$('addSpan').onclick=()=>{try{const sel=getSelection(),p=$('laterText');if(!sel.rangeCount||!p||!p.contains(sel.anchorNode)||!p.contains(sel.focusNode)||sel.isCollapsed)throw Error('请先在后发评论原文中选中文字。');const r=sel.getRangeAt(0),pre=document.createRange();pre.selectNodeContents(p);pre.setEnd(r.startContainer,r.startOffset);const start=Array.from(pre.toString()).length,end=start+Array.from(r.toString()).length;let spans=JSON.parse($('spans').value);spans.push({start,end,text:r.toString()});spans.sort((a,b)=>a.start-b.start);$('spans').value=JSON.stringify(spans,null,2);$('spansDone').checked=true;}catch(e){$('message').textContent=e.message;}};
-$('clearSpans').onclick=()=>{$('spans').value='[]';};
+function readSelectedSpan(selection=getSelection()){
+    const original=$('laterText');
+    if(!original||!selection?.rangeCount||selection.isCollapsed)return null;
+    const range=selection.getRangeAt(0);
+    if(!original.contains(range.startContainer)||!original.contains(range.endContainer))return null;
+    const prefix=document.createRange();
+    prefix.selectNodeContents(original);
+    prefix.setEnd(range.startContainer,range.startOffset);
+    const text=range.toString();
+    if(!text.trim())return null;
+    const start=Array.from(prefix.toString()).length;
+    return {start,end:start+Array.from(text).length,text};
+}
+function spanFeedback(text){
+    for(const id of ['spanFeedback','spanFeedbackNearText']){
+        const node=$(id);
+        if(node)node.textContent=text;
+    }
+}
+document.addEventListener('selectionchange',()=>{
+    const selection=getSelection();
+    // Some browsers collapse the selection when the add button receives focus.
+    if(selection&&!selection.isCollapsed)selectedSpan=readSelectedSpan(selection);
+});
+function keepSelection(event){
+    const span=readSelectedSpan();
+    if(span){
+        selectedSpan=span;
+        if(event.pointerType==='mouse'&&event.button===0)event.preventDefault();
+    }
+}
+function addSelectedSpan(){
+    try{
+        const selection=getSelection();
+        const span=selection&&!selection.isCollapsed?readSelectedSpan(selection):selectedSpan;
+        if(!span)throw Error('请先在后发评论原文中选中文字。');
+        const spans=JSON.parse($('spans').value);
+        if(spans.some(s=>s.start===span.start&&s.end===span.end)){
+            spanFeedback('这段文字已经添加。');
+            return;
+        }
+        if(spans.some(s=>s.start<span.end&&span.start<s.end))throw Error('选区与已添加片段重叠，请重新选择。');
+        spans.push(span);
+        spans.sort((a,b)=>a.start-b.start);
+        $('spans').value=JSON.stringify(spans,null,2);
+        $('spansDone').checked=true;
+        $('spansWrap').open=true;
+        spanFeedback('已添加 '+spans.length+' 段。');
+    }catch(e){spanFeedback(e.message);}
+}
+$('addSpan').addEventListener('pointerdown',keepSelection);
+$('addSpan').addEventListener('click',addSelectedSpan);
+$('clearSpans').onclick=()=>{selectedSpan=null;$('spans').value='[]';spanFeedback('区间已清空。');};
 $('export').onclick=()=>{if(!save(labels[tasks[index].task_id].status,false))return;const blob=new Blob([Object.values(labels).map(x=>JSON.stringify(x)).join('\n')+'\n'],{type:'application/x-ndjson;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(data.export_prefix||'labels')+'-'+($('reviewer').value.trim()||'draft')+'.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
 $('importButton').onclick=()=>$('import').click();$('import').onchange=async()=>{try{const file=$('import').files[0];if(!file)return;const rows=(await file.text()).replace(/^\uFEFF/,'').split(/\r?\n/).filter(x=>x.trim()).map(JSON.parse);for(const l of rows){if(!labels[l.task_id])throw Error('文件含不属于当前批次的任务。');}for(const l of rows)labels[l.task_id]=l;const who=rows.find(x=>x.reviewer_id);if(who){$('reviewer').value=who.reviewer_id;$('rtype').value=who.reviewer_type;}persist();render();}catch(e){$('message').textContent='导入失败：'+e.message;}};
 if(tasks.length){render();}else{$('content').textContent='本批没有入选候选。';document.querySelectorAll('button,input,select,textarea').forEach(x=>x.disabled=true);}

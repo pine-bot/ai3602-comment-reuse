@@ -90,3 +90,9 @@ python scripts/render_review.py --run results/algorithm-v1/midterms --run result
 首轮标签、指标、导入记录和汇总保存于 `evaluation/development_v1/history/member2_first_pass_20261126/`。当前标签、指标及汇总使用原入口，修订依据见 `human_review_revision_20261127.json`。来源配对、定位区间、固定算法和任务清单保持不变。此次记录推广语境，不添加机器人身份真值。主组语境分歧已有实际复核者决定，第二位成员的人工作业完成情况仍单独记录。
 
 同日，成员一转述其与组长人工复核后一致确认主组的推广语境，并判断为高度疑似协同推广。仅替换主组标签的复算结果为 1/10，成员二当前口径含已关联的 strong 子候选，为 2/10，涉及同一推广活动。组内确认和两种计数见 [GROK99K 裁决记录](../evaluation/group_adjudication_v1.json)。
+
+## 2026-11-27 · 成员一人工抽查完成
+
+收齐成员一本人提交的开发包 21 项和视频隔离批次 5 项，两份文件都通过任务 ID、复核者、人工类型、完成状态与原文区间校验。原始导出按字节归档于本地 `results/evaluation/member1_human_exports/`，使用成员二当前人工标签分别运行 `score-second-review`。随机抽查的主要判断一致 21/21、内容语境一致 19/21、上下文充分性和最终推广判断均一致 16/21。补充案例的四项指标均一致 5/5。GROK99K 已有组内讨论和裁决背景。
+
+5 项分歧均涉及上下文充分性，其中 2 项还涉及内容语境。合并评价将这 5 项的最终推广判断保留为不确定，成员二首轮及修订归档单独保存。两包评分和分歧 ID 汇总见本地 `results/evaluation/two_reviewers_summary.json`。此次人工抽查流程已完成，展示版本的冻结状态由小组确认。
