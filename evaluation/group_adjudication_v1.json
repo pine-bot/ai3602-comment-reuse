@@ -4,6 +4,8 @@
   "study": "development_v1",
   "study_manifest_sha256": "570ff30d6c0364d3d0b87cd050fdbcc0a9a9e9ff22374d4f4e4a547ecda6e540",
   "first_review_labels_sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b",
+  "first_review_labels_path": "development_v1/history/member2_first_pass_20261126/human_review_member2.jsonl",
+  "current_review_revision_path": "development_v1/human_review_revision_20261127.json",
   "decisions": [
     {
       "task_id": "task-90d599d39538c0beae401848",
@@ -37,6 +39,8 @@
     "method": "B2",
     "metric": "precision_at_10",
     "first_review": {"promotional_groups": 0, "reviewed_groups": 10, "value": 0.0},
-    "adjudicated": {"promotional_groups": 1, "reviewed_groups": 10, "value": 0.1}
+    "main_group_change_only": {"promotional_groups": 1, "reviewed_groups": 10, "value": 0.1},
+    "current_review_with_linked_subset": {"promotional_groups": 2, "reviewed_groups": 10, "value": 0.2},
+    "distinct_promotion_activities_represented": 1
   }
 }

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "revision_id": "member2_20261127_grok99k",
+  "date_local": "2026-11-27",
+  "timezone": "Australia/Perth",
+  "reviewer_id": "member2",
+  "recorded_by": "Codex",
+  "user_statement": "我重新审核了一下，这个GROK99K的八十多条相关讨论全都是集中在五分钟之内发出来的，确实很反常，我决定修改人工审核结果，标记为推广",
+  "scope": "One explicit group reassessment plus consistency propagation to its three-comment duplicate subset, already linked by the human reviewer. No new independent review session is claimed for the subset.",
+  "facts": {
+    "comments": 92,
+    "authors": 90,
+    "burst_seconds": 303,
+    "subset_reviewed_comment_ids": [
+      "UgyuePpt7JvjI8civfJ4AaABAg",
+      "UgzKRxtGLNpCPgAZ8PJ4AaABAg",
+      "UgzVpPNXu4gaFNstFZ94AaABAg"
+    ],
+    "subset_membership_verified": true
+  },
+  "changes": [
+    {
+      "task_id": "task-90d599d39538c0beae401848",
+      "origin": "explicit_user_reassessment",
+      "before": {
+        "task_id": "task-90d599d39538c0beae401848",
+        "reviewer_id": "member2",
+        "reviewer_type": "human",
+        "status": "complete",
+        "source_relation": null,
+        "promotion_context": "ordinary",
+        "common_target": "yes",
+        "target_text": "GROK99K",
+        "context_sufficient": "yes",
+        "same_activity_as": "task-99f495de726905b7365f459b",
+        "gold_added_spans": null,
+        "rationale": "这个视频讲的是股市，GROK99K作为一种虚拟货币在下面被提到应该挺正常的吧，第一个是评论量很大，第二个是很多评论的结构看起来很正常，不像广告"
+      },
+      "after": {
+        "task_id": "task-90d599d39538c0beae401848",
+        "reviewer_id": "member2",
+        "reviewer_type": "human",
+        "status": "complete",
+        "source_relation": null,
+        "promotion_context": "promotional",
+        "common_target": "yes",
+        "target_text": "GROK99K",
+        "context_sufficient": "yes",
+        "same_activity_as": "task-99f495de726905b7365f459b",
+        "gold_added_spans": null,
+        "rationale": "2026-11-27，原复核者重新审核后，因 GROK99K 相关讨论集中在约五分钟内发布，明确决定将本组改判为推广。固定快照记录为 92 条评论、90 个账号、303 秒（5 分 3 秒）。此判断涉及推广语境，不判定账号是否自动化。"
+      }
+    },
+    {
+      "task_id": "task-99f495de726905b7365f459b",
+      "origin": "propagated_to_previously_linked_duplicate_subset",
+      "before": {
+        "task_id": "task-99f495de726905b7365f459b",
+        "reviewer_id": "member2",
+        "reviewer_type": "human",
+        "status": "complete",
+        "source_relation": null,
+        "promotion_context": "ordinary",
+        "common_target": "yes",
+        "target_text": "GROK99K",
+        "context_sufficient": "yes",
+        "same_activity_as": "task-90d599d39538c0beae401848",
+        "gold_added_spans": null,
+        "rationale": "虽然共同点是虚拟货币GROK99K，但是这个视频是和股市相关的，所以我觉得不太像广告"
+      },
+      "after": {
+        "task_id": "task-99f495de726905b7365f459b",
+        "reviewer_id": "member2",
+        "reviewer_type": "human",
+        "status": "complete",
+        "source_relation": null,
+        "promotion_context": "promotional",
+        "common_target": "yes",
+        "target_text": "GROK99K",
+        "context_sufficient": "yes",
+        "same_activity_as": "task-90d599d39538c0beae401848",
+        "gold_added_spans": null,
+        "rationale": "本任务展示的 3 条评论全部属于 GROK99K 主候选，首轮标签已将两项标为同一活动。按原复核者在 2026-11-27 对 GROK99K 组作出的推广改判，同步这一重复子候选的语境标签。该同步属于主组裁决的应用，不是新增的一次独立人工审核或另一推广活动。"
+      }
+    }
+  ],
+  "before_labels_sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b",
+  "after_labels_sha256": "a452dcbea1fc9c50f6d3c1537eefc206255a6ed63676430c1bdb9062aaf22823",
+  "before_metrics_sha256": "10afb6cf8f4050cb02ee2331d7ab870989492ad5b89b3b841170dfbb76758cbc",
+  "after_metrics_sha256": "6dc460bdff53983466ffcc9294969710b1862626a4dd1af8f3f869b72a1fa02d",
+  "history_directory": "history/member2_first_pass_20261126",
+  "effect": {
+    "batch": "creator_pilot",
+    "method": "B2",
+    "selected": 10,
+    "previous_promotional_candidates": 0,
+    "directly_reassessed_candidates": 1,
+    "linked_subset_candidates": 1,
+    "current_promotional_candidates": 2,
+    "current_precision_at_10": 0.2,
+    "direct_group_change_only_precision_at_10": 0.1,
+    "distinct_promotion_activity_represented": 1,
+    "source_pair_and_localization_metrics_changed": false,
+    "bot_identity_inferred": false
+  }
+}

@@ -67,7 +67,7 @@ python scripts/evaluate.py prepare --run results/midterms --run results/focus_co
 
 输出目录已存在时会中止，避免覆盖人工工作。分享复核包时保留任务清单与哈希。最终交给成员三的材料应包含经过确认的指标、案例、失败分析和人工复核记录。开发包 83 项和独立批次 13 项的单人首轮人工评价已经完成，开发包另有 44 项区间，结果见[人工评价总报告](evaluation_results.md)。成员二逐项审核结束，第二位成员抽查及必要裁决由成员一继续，A7 不标为正式完成。
 
-两个包的归档人工标签分别位于 `evaluation/development_v1/human_review_member2.jsonl` 和 `evaluation/independent_v1/human_review_member2.jsonl`。各包的 `human_progress.json` 保存计算结果，`human_review_import.json` 记录原始导出哈希及复核时的 AI 参与情况。独立包的归档副本清理了链接临时验证参数，开发包副本与原始导出字节一致。空白模板与原始任务保持不变。复算时将上方命令的 `--labels` 指向对应归档文件即可。
+两个包的当前人工标签分别位于 `evaluation/development_v1/human_review_member2.jsonl` 和 `evaluation/independent_v1/human_review_member2.jsonl`。各包的 `human_progress.json` 保存计算结果，`human_review_import.json` 记录原始导出哈希及复核时的 AI 参与情况。独立包副本清理了链接临时验证参数。开发包的首轮标签与原始导出字节一致，现保存于 `history/member2_first_pass_20261126/`。11 月 27 日的 GROK99K 改判及重复子候选同步记录在 `human_review_revision_20261127.json`，当前文件和指标已更新。空白模板与原始任务保持不变。复算时将上方命令的 `--labels` 指向对应当前文件即可，不同时输入同一复核者的历史标签。
 
 成员一抽查入口为 `evaluation/second_review_v1/index.html`，26 项中有 21 项分层随机抽查和 5 项针对性补充。补充项不会改变随机核心。导出标签保持父包任务 ID，评分使用父包，两个批次分别计算。详细操作及命令见[交接说明](member2_handoff.md)。
 

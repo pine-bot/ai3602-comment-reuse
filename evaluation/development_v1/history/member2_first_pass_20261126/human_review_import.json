@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "import_date_local": "2026-11-26",
+  "timezone": "Australia/Perth",
+  "source": {
+    "local_path": "D:\\DATA\\project\\labels-member2_83.jsonl",
+    "sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b",
+    "unchanged": true
+  },
+  "archived_labels": {
+    "file": "human_review_member2.jsonl",
+    "sha256": "103eb7ce724f5350202ba659497fa757c5d64684c9ea2bef5207e0ab5ee3197b"
+  },
+  "reviewer_id": "member2",
+  "reviewer_type": "human",
+  "records": 83,
+  "complete_records": 83,
+  "gold_span_records": 44,
+  "study_manifest_sha256": "570ff30d6c0364d3d0b87cd050fdbcc0a9a9e9ff22374d4f4e4a547ecda6e540",
+  "export_transforms": [],
+  "judgment_fields_changed": false,
+  "review_context": {
+    "human_completed": true,
+    "second_human_review_complete": false,
+    "fully_blind_review": false,
+    "assistance": "The human completed the prepared review page. The project and several example patterns were already discussed with Codex; the review is not presented as a fully blind test. No AI judgments were substituted for human entries.",
+    "development_data_previously_seen": true
+  },
+  "metrics_file": "human_progress.json",
+  "metrics_sha256": "10afb6cf8f4050cb02ee2331d7ab870989492ad5b89b3b841170dfbb76758cbc",
+  "member2_annotation_scope": "Final first-pass submission for member2; no additional item-by-item review requested. Remaining cross-checks are assigned to member1.",
+  "algorithm_and_task_files_unchanged": true
+}
