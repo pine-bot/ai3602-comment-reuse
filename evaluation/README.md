@@ -6,6 +6,8 @@
 
 11 月 27 日，原复核者将 GROK99K 主组改判为推广，先前标为同一活动的 strong 子候选随之同步。开发包当前标签、指标及汇总已更新，首轮文件保存在 `development_v1/history/member2_first_pass_20261126/`，裁决与关联同步分别记录于 `development_v1/human_review_revision_20261127.json`。请使用当前文件复算，不把历史导出与当前标签一起输入评分。
 
+同日由成员一本人完成 26 项第二位人工抽查，作为原 96 项中的共同复核子集。正式人工导出、分批评分和复算命令见 [抽查包说明](second_review_v1/README.md)，两种抽样口径的一致性和分歧记录见 [双人一致性汇总](second_review_v1/human_agreement_summary.json)。
+
 - `member2_summary.json`：四批数据的机器可读指标，供交接和绘图使用。
 - `second_review_v1/index.html`：成员一的 26 项空白抽查入口，随机核心与针对性补充分别记录。
 - `diagnostics_v1/`：在已查看快照上扩大来源检索范围的事后诊断，与正式固定窗口评价分开。

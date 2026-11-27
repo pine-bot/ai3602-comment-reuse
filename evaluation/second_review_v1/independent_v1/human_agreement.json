@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "reviewer_type": "human",
+  "interpretation": "Human-entered judgments",
+  "study_manifest_sha256": "6b43223152befa9468b485079651290916cb4fc2c506c17231627223a5677a0a",
+  "label_files": [
+    {
+      "file": "human_review_member2.jsonl",
+      "sha256": "ff19dac4769d7353d4e25e46daad44d0afc1c92753a2b84e137635c6658948f7"
+    },
+    {
+      "file": "labels-independent_v1-second-review-member1.jsonl",
+      "sha256": "252356d55812fc65644a682bc5151f2107fc92ccbcfd1d914403e97942f2ffc5"
+    }
+  ],
+  "selected_tasks": 13,
+  "reviewed_tasks": 13,
+  "pending_tasks": 0,
+  "excluded_other_reviewer_type": 0,
+  "batches": [
+    {
+      "batch": "independent_v1",
+      "dataset_role": "independent",
+      "source_pairs": {
+        "B1": {
+          "source_relation": {
+            "selected": 2,
+            "reviewed": 2,
+            "pending": 0,
+            "yes": 1,
+            "no": 0,
+            "uncertain": 1,
+            "disputed": 1,
+            "complete": true,
+            "conservative_rate": 0.5,
+            "rate_status": "complete"
+          },
+          "promotional_reuse": {
+            "selected": 2,
+            "reviewed": 2,
+            "pending": 0,
+            "yes": 0,
+            "no": 1,
+            "uncertain": 1,
+            "disputed": 1,
+            "complete": true,
+            "conservative_rate": 0.0,
+            "rate_status": "complete"
+          },
+          "independent_later_comments": 2
+        },
+        "M": {
+          "source_relation": {
+            "selected": 1,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
+          },
+          "promotional_reuse": {
+            "selected": 1,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
+          },
+          "independent_later_comments": 1,
+          "preferred_source_relation": {
+            "selected": 1,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
+          },
+          "preferred_promotional_reuse": {
+            "selected": 1,
+            "reviewed": 1,
+            "pending": 0,
+            "yes": 1,
+            "no": 0,
+            "uncertain": 0,
+            "disputed": 0,
+            "complete": true,
+            "conservative_rate": 1.0,
+            "rate_status": "complete"
+          }
+        }
+      },
+      "candidate_precision_at_k": {
+        "B2": {
+          "selected": 10,
+          "reviewed": 10,
+          "pending": 0,
+          "yes": 1,
+          "no": 8,
+          "uncertain": 1,
+          "disputed": 1,
+          "complete": true,
+          "conservative_rate": 0.1,
+          "rate_status": "complete",
+          "available_groups": 92,
+          "k": 10
+        },
+        "M": {
+          "selected": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "yes": 0,
+          "no": 0,
+          "uncertain": 0,
+          "disputed": 0,
+          "complete": true,
+          "conservative_rate": null,
+          "rate_status": "no_candidates",
+          "available_groups": 0,
+          "k": 10
+        }
+      }
+    }
+  ],
+  "span_definition": "Raw-text Unicode word tokens intersecting half-open code-point spans; separate result per reviewer.",
+  "fragment_scores": [
+    {
+      "task_id": "task-015d027188cc9b9cc1b30d86",
+      "reviewer_id": "member1",
+      "status": "scored",
+      "predicted_tokens": 14,
+      "gold_tokens": 14,
+      "common_tokens": 14,
+      "token_f1": 1.0,
+      "exact_token_set": true
+    }
+  ],
+  "duplicate_evidence_links": [
+    {
+      "task_id": "task-7415e0eab6f5cfa6c404f26f",
+      "same_activity_as": "task-ab54fa1c1dd1ff6cc3b62d89",
+      "reviewer_id": "member2"
+    },
+    {
+      "task_id": "task-3c1ccba4ae4aaa6ee7c391e6",
+      "same_activity_as": "task-7415e0eab6f5cfa6c404f26f",
+      "reviewer_id": "member2"
+    },
+    {
+      "task_id": "task-5ff6b07907647b45b567c570",
+      "same_activity_as": "task-3c1ccba4ae4aaa6ee7c391e6",
+      "reviewer_id": "member2"
+    }
+  ],
+  "agreement": [
+    {
+      "task_id": "task-4ca9bf191ba67f6ee6f77537",
+      "reviewers": 2,
+      "primary_agrees": true,
+      "context_agrees": true
+    },
+    {
+      "task_id": "task-7d6f1ecc67a3a7fab821d73c",
+      "reviewers": 2,
+      "primary_agrees": true,
+      "context_agrees": true
+    },
+    {
+      "task_id": "task-3c1ccba4ae4aaa6ee7c391e6",
+      "reviewers": 2,
+      "primary_agrees": true,
+      "context_agrees": true
+    },
+    {
+      "task_id": "task-2800f74bdb9290fc8bc32fc8",
+      "reviewers": 2,
+      "primary_agrees": true,
+      "context_agrees": false
+    },
+    {
+      "task_id": "task-015d027188cc9b9cc1b30d86",
+      "reviewers": 2,
+      "primary_agrees": true,
+      "context_agrees": true
+    }
+  ],
+  "no_population_recall": true,
+  "caveats": [
+    "Method-masked review is not a new unseen test.",
+    "Uncertain/disputed labels remain in the denominator; pending labels prevent final rates.",
+    "Candidate groups are not independent activities; duplicate links are reported separately."
+  ],
+  "second_review": {
+    "packet_sha256": "551dd4166d474dc936b9c25627f51a5af2209f7853e8de33a8d5a2d124c3aa6f",
+    "reviewer_id": "member1",
+    "random": {
+      "jointly_reviewed": 3,
+      "agreement": {
+        "primary_agrees": {
+          "matched": 3,
+          "reviewed": 3
+        },
+        "context_agrees": {
+          "matched": 2,
+          "reviewed": 3
+        },
+        "context_sufficiency_agrees": {
+          "matched": 1,
+          "reviewed": 3
+        },
+        "promotional_verdict_agrees": {
+          "matched": 1,
+          "reviewed": 3
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "task-2800f74bdb9290fc8bc32fc8",
+          "reviewers": 2,
+          "primary_agrees": true,
+          "context_agrees": false,
+          "kind": "source_pair",
+          "context_sufficiency_agrees": false,
+          "promotional_verdict_agrees": false
+        },
+        {
+          "task_id": "task-3c1ccba4ae4aaa6ee7c391e6",
+          "reviewers": 2,
+          "primary_agrees": true,
+          "context_agrees": true,
+          "kind": "candidate_group",
+          "context_sufficiency_agrees": true,
+          "promotional_verdict_agrees": true
+        },
+        {
+          "task_id": "task-7d6f1ecc67a3a7fab821d73c",
+          "reviewers": 2,
+          "primary_agrees": true,
+          "context_agrees": true,
+          "kind": "candidate_group",
+          "context_sufficiency_agrees": false,
+          "promotional_verdict_agrees": false
+        }
+      ],
+      "tasks_with_disagreement": [
+        "task-2800f74bdb9290fc8bc32fc8",
+        "task-7d6f1ecc67a3a7fab821d73c"
+      ]
+    },
+    "supplemental": {
+      "jointly_reviewed": 2,
+      "agreement": {
+        "primary_agrees": {
+          "matched": 2,
+          "reviewed": 2
+        },
+        "context_agrees": {
+          "matched": 2,
+          "reviewed": 2
+        },
+        "context_sufficiency_agrees": {
+          "matched": 2,
+          "reviewed": 2
+        },
+        "promotional_verdict_agrees": {
+          "matched": 2,
+          "reviewed": 2
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "task-015d027188cc9b9cc1b30d86",
+          "reviewers": 2,
+          "primary_agrees": true,
+          "context_agrees": true,
+          "kind": "source_pair",
+          "context_sufficiency_agrees": true,
+          "promotional_verdict_agrees": true
+        },
+        {
+          "task_id": "task-4ca9bf191ba67f6ee6f77537",
+          "reviewers": 2,
+          "primary_agrees": true,
+          "context_agrees": true,
+          "kind": "candidate_group",
+          "context_sufficiency_agrees": true,
+          "promotional_verdict_agrees": true
+        }
+      ],
+      "tasks_with_disagreement": []
+    }
+  }
+}

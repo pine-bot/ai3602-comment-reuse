@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "packet_sha256": "551dd4166d474dc936b9c25627f51a5af2209f7853e8de33a8d5a2d124c3aa6f",
+  "reviewers": {
+    "first": "member2",
+    "second": "member1",
+    "type": "human"
+  },
+  "context": "Some supplemental cases, including GROK99K, had previous group discussion. Agreement is reported separately by sampling role.",
+  "metrics_by_sampling_role": {
+    "random": {
+      "reviewed": 21,
+      "agreement": {
+        "primary_agrees": {
+          "matched": 21,
+          "reviewed": 21,
+          "rate": 1.0
+        },
+        "context_agrees": {
+          "matched": 19,
+          "reviewed": 21,
+          "rate": 0.9047619047619048
+        },
+        "context_sufficiency_agrees": {
+          "matched": 16,
+          "reviewed": 21,
+          "rate": 0.7619047619047619
+        },
+        "promotional_verdict_agrees": {
+          "matched": 16,
+          "reviewed": 21,
+          "rate": 0.7619047619047619
+        }
+      }
+    },
+    "supplemental": {
+      "reviewed": 5,
+      "agreement": {
+        "primary_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        },
+        "context_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        },
+        "context_sufficiency_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        },
+        "promotional_verdict_agrees": {
+          "matched": 5,
+          "reviewed": 5,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "studies": {
+    "development_v1": {
+      "label_files": [
+        {
+          "file": "human_review_member2.jsonl",
+          "sha256": "a452dcbea1fc9c50f6d3c1537eefc206255a6ed63676430c1bdb9062aaf22823"
+        },
+        {
+          "file": "labels-development_v1-second-review-member1.jsonl",
+          "sha256": "455d266d0b4cd005592a96c07c5a9d967c25a7deb50fe29fa0aa1d55ef898b0c"
+        }
+      ],
+      "detailed_scores": "development_v1/human_agreement.json",
+      "second_review_export": "development_v1/labels-development_v1-second-review-member1.jsonl"
+    },
+    "independent_v1": {
+      "label_files": [
+        {
+          "file": "human_review_member2.jsonl",
+          "sha256": "ff19dac4769d7353d4e25e46daad44d0afc1c92753a2b84e137635c6658948f7"
+        },
+        {
+          "file": "labels-independent_v1-second-review-member1.jsonl",
+          "sha256": "252356d55812fc65644a682bc5151f2107fc92ccbcfd1d914403e97942f2ffc5"
+        }
+      ],
+      "detailed_scores": "independent_v1/human_agreement.json",
+      "second_review_export": "independent_v1/labels-independent_v1-second-review-member1.jsonl"
+    }
+  },
+  "disagreements": [
+    {
+      "task_id": "task-28d5325b115d0d4fa980a050",
+      "study": "development_v1",
+      "batch": "focus_control",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-c8845793b2a0d52aa69d12d9",
+      "study": "development_v1",
+      "batch": "focus_control",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-f5aa292279ae51964d7bd74d",
+      "study": "development_v1",
+      "batch": "creator_pilot",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "promotion_context": {
+          "member2": "ordinary",
+          "member1": "uncertain"
+        },
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-2800f74bdb9290fc8bc32fc8",
+      "study": "independent_v1",
+      "batch": "independent_v1",
+      "kind": "source_pair",
+      "sampling_role": "random",
+      "fields": {
+        "promotion_context": {
+          "member2": "ordinary",
+          "member1": "promotional"
+        },
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    },
+    {
+      "task_id": "task-7d6f1ecc67a3a7fab821d73c",
+      "study": "independent_v1",
+      "batch": "independent_v1",
+      "kind": "candidate_group",
+      "sampling_role": "random",
+      "fields": {
+        "context_sufficient": {
+          "member2": "yes",
+          "member1": "uncertain"
+        }
+      },
+      "grouped_promotion_verdict": "uncertain"
+    }
+  ],
+  "joint_task_types": {
+    "source_pair": 15,
+    "candidate_group": 11
+  }
+}
