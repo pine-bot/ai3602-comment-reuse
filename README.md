@@ -13,6 +13,7 @@ AI3602 数据挖掘课程大作业。当前以**局部正文复用与拼接推�
 - [冻结说明与复现入口](releases/v1.0.0/README.md)
 - [正式绘图数据：首轮、交叉评价、最终裁决与一致性分别保存](releases/v1.0.0/presentation_metrics.json)
 - [离线证据页面](releases/v1.0.0/evidence.html)：下载仓库后用浏览器打开。
+- [AI 使用说明（草稿）](docs/ai_usage_report.md)：记录选题决策、人工评价和 AI 辅助过程，待小组补充确认。
 
 ```powershell
 python scripts/reproduce_release.py --verify-only
