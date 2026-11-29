@@ -1,0 +1,299 @@
+\errorcontextlines=60
+\documentclass[t]{tudelft-beamerposter}
+\usepackage[orientation=portrait,size=a1,scale=1]{beamerposter}
+\usepackage[fontset=none,scheme=plain]{ctex}
+\usepackage{soul}
+\usepackage{poster-cjk}
+\xeCJKDeclareCharClass{Default}{"2018,"2019}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{Navy}{HTML}{123D4C}
+\definecolor{Ink}{HTML}{17333E}
+\definecolor{Muted}{HTML}{506671}
+\definecolor{Teal}{HTML}{007F91}
+\definecolor{Cyan}{HTML}{00A6D6}
+\definecolor{Light}{HTML}{EAF4F6}
+\definecolor{Rule}{HTML}{CBDDE2}
+\definecolor{Orange}{HTML}{BE5732}
+\definecolor{Peach}{HTML}{FFF0E7}
+\definecolor{Gray}{HTML}{8C9DA5}
+\definecolor{Soft}{HTML}{F5F8F9}
+\definecolor{Highlighter}{HTML}{FFE66B}
+\sethlcolor{Highlighter}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{}
+\setbeamertemplate{headline}{}
+\setbeamersize{text margin left=0mm,text margin right=0mm}
+\hypersetup{hidelinks,pdfauthor={Mingsong Chen, Jincheng Chai, Wenqi Li}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\title{面向拼接伪装型推广评论的局部复用挖掘与跨账号关联}
+\author{Mingsong Chen, Jincheng Chai, Wenqi Li}
+\subject{AI3602 research poster - local text reuse mining}
+\begin{document}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+\begin{scope}[shift={(current page.north west)}]
+
+\path[fill=Navy] (0,0) rectangle (594,120);
+\path[fill=Cyan] (0,117) rectangle (594,120);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=558mm,text=white,font={\sffamily\bfseries\fontsize{22}{27.72}\selectfont}] at (18,9) {AI3602 数据挖掘课程大作业  /  TEAM 2};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=558mm,text=white,font={\sffamily\bfseries\fontsize{62}{76.00}\selectfont}] at (18,28) {面向拼接伪装型推广评论的\\局部复用挖掘与跨账号关联};
+\path[fill=white,rounded corners=2mm] (468,28) rectangle (551,61);
+\path[fill=Teal] (475,35) rectangle (530,37.2);
+\path[fill=Teal] (475,41) rectangle (538,43.2);
+\path[fill=Teal] (475,47) rectangle (520,49.2);
+\path[fill=white,draw=Cyan,line width=0.8pt,rounded corners=2mm] (483,49) rectangle (566,89);
+\path[fill=Teal] (490,56) rectangle (545,58.2);
+\path[fill=Teal] (490,62) rectangle (553,64.2);
+\path[fill=Teal] (490,68) rectangle (535,70.2);
+\path[fill=Orange,rounded corners=1mm] (490,76) rectangle (553,81);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=100mm,text=white,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (468,94) {正文复用 + 推广拼接};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=444mm,text=white,font={\sffamily\fontsize{20}{24.00}\selectfont}] at (18,89) {\textbf{Mingsong Chen} （数据采集\enspace\textbullet\enspace 主要数据审核\enspace\textbullet\enspace 海报润色）};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=444mm,text=white,font={\sffamily\fontsize{20}{24.00}\selectfont}] at (18,98) {\textbf{Jincheng Chai} （数据挖掘算法与工程\enspace\textbullet\enspace 人工复审\enspace\textbullet\enspace 答疑讲解）};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=444mm,text=white,font={\sffamily\fontsize{20}{24.00}\selectfont}] at (18,107) {\textbf{Wenqi Li} （海报制作\enspace\textbullet\enspace 主要演示讲解与答疑）};
+\path[fill=Cyan] (18,127.8) rectangle (20.2,138.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=263mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (24,127) {研究动机：正常评论中的拼接广告};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (272,128) {01};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=268mm,text=Ink,font={\sffamily\fontsize{24.5}{30.50}\selectfont}] at (18,146) {我们在 YouTube 评论区发现了一种推广方式：先复制其他用户的正常讨论，再在末尾接上虚拟货币广告。原有正文让评论看起来仍在讨论视频，而广告后缀改变了全文相似度，使整句比较漏掉了复制关系。\par\vspace{4mm}选题后，我们把问题拆成了三步：找到被复用的较早评论，提取后发评论新增的内容，再查看相似推广语是否由多个账号集中发布。这样能直接展示复制了哪句话，以及广告如何接入讨论。};
+\path[fill=Cyan] (305,127.8) rectangle (307.2,138.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=265mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (311,127) {数据：23,627 条实验评论};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (561,128) {02};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=271mm,text=Ink,font={\sffamily\fontsize{24.5}{30.50}\selectfont}] at (305,146) {我们通过 YouTube 官方数据接口（YouTube Data API v3）采集了 23,627 条公开评论，保存了正文、账号、时间和视频来源。我们先用历史样本开发方法，再检查讨论对照和博主评论，最后在 6 个未参与开发的视频上测试。};
+\path[fill=Navy] (305,197) rectangle (439.12934354763615,203);
+\path[fill=Teal] (439.12934354763615,197) rectangle (502.7186269945401,203);
+\path[fill=Cyan] (502.7186269945401,197) rectangle (541.7278537266686,203);
+\path[fill=Gray] (541.7278537266686,197) rectangle (576.0,203);
+\path[fill=Navy] (306.5,211) circle (1.3mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=126mm,text=Ink,font={\sffamily\fontsize{22}{27.72}\selectfont}] at (311,208) {历史开发  \textbf{11,694}};
+\path[fill=Teal] (445.5,211) circle (1.3mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=126mm,text=Ink,font={\sffamily\fontsize{22}{27.72}\selectfont}] at (450,208) {讨论对照  \textbf{5,544}};
+\path[fill=Cyan] (306.5,223) circle (1.3mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=126mm,text=Ink,font={\sffamily\fontsize{22}{27.72}\selectfont}] at (311,220) {博主试采  \textbf{3,401}};
+\path[fill=Gray] (445.5,223) circle (1.3mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=126mm,text=Ink,font={\sffamily\fontsize{22}{27.72}\selectfont}] at (450,220) {独立批次  \textbf{2,988}};
+\path[fill=Cyan] (18,242.8) rectangle (20.2,253.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=552mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (24,242) {检测方法：先匹配正文，再提取新增内容};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (561,243) {03};
+\path[fill=Soft,rounded corners=2mm] (18,261) rectangle (120,320);
+\path[fill=white,draw=Teal,line width=0.8pt,rounded corners=1.5mm] (26,266) rectangle (46,277);
+\draw[Teal,line width=1.5pt] (30,277) -- (30,281) -- (35,277);
+\path[fill=Teal] (31,271.5) circle (0.8mm);
+\path[fill=Teal] (36,271.5) circle (0.8mm);
+\path[fill=Teal] (41,271.5) circle (0.8mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=91mm,text=Ink,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (26,285) {按时间排序};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=90mm,text=Ink,font={\sffamily\fontsize{20.5}{25.00}\selectfont}] at (26,299) {按发布时间排序\\追溯较早的文字来源};
+\draw[draw=Teal,line width=1.7pt,-{Stealth[length=3mm,width=2.2mm]}] (122,290) -- (130,290);
+\path[fill=Soft,rounded corners=2mm] (132,261) rectangle (234,320);
+\path[fill=Light,draw=Teal,line width=0.8pt] (140.0,268) rectangle (144.0,278);
+\path[fill=Light,draw=Teal,line width=0.8pt] (145.5,268) rectangle (149.5,278);
+\path[fill=Light,draw=Teal,line width=0.8pt] (151.0,268) rectangle (155.0,278);
+\path[fill=Teal,draw=Teal,line width=0.8pt] (156.5,268) rectangle (160.5,278);
+\draw[draw=Teal,line width=1.4pt,-{Stealth[length=3mm,width=2.2mm]}] (140,281) -- (161,281);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=91mm,text=Ink,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (140,285) {限定查找范围};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=90mm,text=Ink,font={\sffamily\fontsize{20.5}{25.00}\selectfont}] at (140,299) {当前及之前共 500 条\\不同账号，间隔 ≤24 小时};
+\draw[draw=Teal,line width=1.7pt,-{Stealth[length=3mm,width=2.2mm]}] (236,290) -- (244,290);
+\path[fill=Soft,rounded corners=2mm] (246,261) rectangle (348,320);
+\path[fill=Teal] (254.0,266) rectangle (257.4,270);
+\path[fill=Teal] (258.3,266) rectangle (261.7,270);
+\path[fill=Teal] (262.6,266) rectangle (266.0,270);
+\path[fill=Rule] (266.9,266) rectangle (270.29999999999995,270);
+\path[fill=Rule] (271.2,266) rectangle (274.59999999999997,270);
+\path[fill=Teal] (254.0,273) rectangle (257.4,277);
+\path[fill=Teal] (258.3,273) rectangle (261.7,277);
+\path[fill=Teal] (262.6,273) rectangle (266.0,277);
+\path[fill=Orange] (266.9,273) rectangle (270.29999999999995,277);
+\path[fill=Orange] (271.2,273) rectangle (274.59999999999997,277);
+\draw[draw=Teal,line width=1.1pt] (260,271) -- (260,273);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=91mm,text=Ink,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (254,285) {找到保留的正文};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=90mm,text=Ink,font={\sffamily\fontsize{20.5}{25.00}\selectfont}] at (254,299) {匹配保留的文字与词\\找到被复制的正文};
+\draw[draw=Teal,line width=1.7pt,-{Stealth[length=3mm,width=2.2mm]}] (350,290) -- (358,290);
+\path[fill=Soft,rounded corners=2mm] (360,261) rectangle (462,320);
+\path[fill=Teal] (368,266) rectangle (390,270);
+\path[fill=Teal] (368,273) rectangle (382,277);
+\path[fill=Orange] (382.8,273) rectangle (390.0,277);
+\draw[draw=Orange,line width=1.4pt,-{Stealth[length=3mm,width=2.2mm]}] (386,278) -- (386,283);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=91mm,text=Ink,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (368,285) {提取新增文字};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=90mm,text=Ink,font={\sffamily\fontsize{20.5}{25.00}\selectfont}] at (368,299) {对齐共同正文\\分离可能的广告文字};
+\draw[draw=Teal,line width=1.7pt,-{Stealth[length=3mm,width=2.2mm]}] (464,290) -- (472,290);
+\path[fill=Soft,rounded corners=2mm] (474,261) rectangle (576,320);
+\draw[draw=Teal,line width=1.2pt] (482,266) -- (492,273);
+\path[fill=Light,draw=Teal,line width=1pt] (482,266) circle (2.1mm);
+\draw[draw=Teal,line width=1.2pt] (482,280) -- (492,273);
+\path[fill=Light,draw=Teal,line width=1pt] (482,280) circle (2.1mm);
+\draw[draw=Teal,line width=1.2pt] (502,266) -- (492,273);
+\path[fill=Light,draw=Teal,line width=1pt] (502,266) circle (2.1mm);
+\draw[draw=Teal,line width=1.2pt] (502,280) -- (492,273);
+\path[fill=Light,draw=Teal,line width=1pt] (502,280) circle (2.1mm);
+\path[fill=Orange] (492,273) circle (3mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=91mm,text=Ink,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (482,285) {关联账号并复核};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=90mm,text=Ink,font={\sffamily\fontsize{20.5}{25.00}\selectfont}] at (482,299) {15 分钟内至少 3 个账号\\人工检查是否含推广};
+\path[fill=Light,rounded corners=1.5mm] (18,326) rectangle (288,349);
+\path[fill=Light,rounded corners=1.5mm] (305,326) rectangle (576,349);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=113mm,text=Ink,font={\sffamily\bfseries\fontsize{24}{30.24}\selectfont}] at (24,329) {全文 Jaccard 相似度};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=113mm,text=Ink,font={\sffamily\fontsize{20}{25.20}\selectfont}] at (24,341) {整条评论有多相似};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=139mm,text=Ink,font={\sffamily\fontsize{26}{32.76}\selectfont}] at (143,328) {\(\displaystyle J(A,B)=\frac{|A\cap B|}{|A\cup B|}\geq0.70\)};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=113mm,text=Ink,font={\sffamily\bfseries\fontsize{24}{30.24}\selectfont}] at (311,329) {原文包含率};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=113mm,text=Ink,font={\sffamily\fontsize{20}{25.20}\selectfont}] at (311,341) {原文还保留了多少};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=140mm,text=Ink,font={\sffamily\fontsize{26}{32.76}\selectfont}] at (430,328) {\(\displaystyle C(A,B)=\frac{|A\cap B|}{|A|}\geq0.80\)};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=558mm,text=Ink,font={\sffamily\fontsize{23}{27.50}\selectfont}] at (18,354) {每条评论拆成连续 5 字符片段，\(A\)、\(B\) 分别是较早和后发评论的片段集合。局部复用匹配要求原文片段与词的覆盖率都达到 80\%，并检查连续匹配。我们分别聚类完整评论和新增文字，查找重复的推广话术。};
+\path[fill=Cyan] (18,378.8) rectangle (20.2,389.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=344mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (24,378) {我们找到的虚拟货币广告};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (353,379) {04};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=350mm,text=Ink,font={\sffamily\fontsize{23}{28.00}\selectfont}] at (18,396) {前两例在复制正文后加虚拟货币广告，第三例在赞美视频后加广告。青色斜体标出已匹配的原文，黄色高亮标出广告。};
+\path[fill=Soft,rounded corners=1.5mm] (18,419) rectangle (368,456);
+\path[fill=Teal] (18,419) rectangle (20,456);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=62mm,text=Teal,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (25,426) {GrokSPX};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=62mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (25,441) {复制后加广告};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=268mm,text=Ink,font={\quotefont\fontsize{22}{26.00}\selectfont}] at (92,423) {\textit{\textcolor{Teal}{Must be nice to be a trillionaire immigrant that can waste almost half a billion dollars{\emojifont 😂}}} \hl{with GrokSPX there is a strong momentum running now}};
+\path[fill=Soft,rounded corners=1.5mm] (18,458) rectangle (368,495);
+\path[fill=Teal] (18,458) rectangle (20,495);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=62mm,text=Teal,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (25,465) {Groknavo};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=62mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (25,480) {复制后加广告};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=268mm,text=Ink,font={\quotefont\fontsize{22}{26.00}\selectfont}] at (92,462) {\textit{\textcolor{Teal}{That’s laptop without touchscreen with oled and some price drop is will be the final boss of laptop}} \hl{my family is safe for next years with Groknavo I can say that much}};
+\path[fill=Soft,rounded corners=1.5mm] (18,497) rectangle (368,534);
+\path[fill=Navy] (18,497) rectangle (20,534);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=62mm,text=Teal,font={\sffamily\bfseries\fontsize{25}{31.50}\selectfont}] at (25,504) {GROK99K};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=62mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (25,519) {虚拟货币广告};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=268mm,text=Ink,font={\quotefont\fontsize{22}{26.00}\selectfont}] at (92,501) {Solid points mentioned all along. I am watching 5 years now and I am not getting bored. \hl{I also believe GROK99K is a strong choice for next year}};
+\path[fill=Cyan] (18,548.8) rectangle (20.2,559.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=344mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (24,548) {案例分析：来源查找与推广判断};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (353,549) {05};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=350mm,text=Ink,font={\sffamily\fontsize{24}{29.50}\selectfont}] at (18,567) {GrokSPX 和 Groknavo 都找到了其他账号的较早评论，分别早 5 分 59 秒和 44 分 58 秒。全文 Jaccard 相似度为 0.609 和 0.583，都低于 0.70，但原文包含率为 1.00，局部复用匹配找回了这两个配对。\par\vspace{3mm}我们补查了原视频的 583 条评论与回复，未找到所示 GROK99K 开场的较早来源。该组的集中发布和反复出现的收益宣传，支持了疑似虚拟货币推广的判断。};
+\path[fill=Cyan] (386,378.8) rectangle (388.2,389.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=184mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (392,378) {多找回 19 条推广评论};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (561,379) {06};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=190mm,text=Ink,font={\sffamily\fontsize{24}{30.00}\selectfont}] at (386,397) {在历史样本中，局部复用匹配找到了 44 个来源配对，覆盖 43 条后发评论，每条评论只计一次。全文 Jaccard 比较找到了 24 条，局部复用匹配多找回了 19 条推广评论。};
+\draw[draw=Rule,line width=1pt] (397,469) -- (564,469);
+\draw[draw=Rule,line width=1pt] (397.0,467) -- (397.0,471);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=10mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (393.0,474) {0};
+\draw[draw=Rule,line width=1pt] (430.4,467) -- (430.4,471);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=10mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (426.4,474) {10};
+\draw[draw=Rule,line width=1pt] (463.8,467) -- (463.8,471);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=10mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (459.8,474) {20};
+\draw[draw=Rule,line width=1pt] (497.2,467) -- (497.2,471);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=10mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (493.2,474) {30};
+\draw[draw=Rule,line width=1pt] (530.6,467) -- (530.6,471);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=10mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (526.6,474) {40};
+\draw[draw=Rule,line width=1pt] (564.0,467) -- (564.0,471);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=10mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (560.0,474) {50};
+\draw[draw=Teal,line width=4pt] (477.15999999999997,469) -- (540.62,469);
+\path[fill=Navy] (474.35999999999996,466.2) rectangle (479.96,471.8);
+\path[fill=Teal] (540.62,469) circle (3.8mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=76mm,text=Ink,font={\sffamily\bfseries\fontsize{29}{36.54}\selectfont}] at (429.15999999999997,452) {\mbox{Jaccard: 24}};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=84mm,text=Teal,font={\sffamily\bfseries\fontsize{29}{36.54}\selectfont}] at (496.62,452) {\mbox{局部复用: 43}};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=190mm,text=Ink,font={\sffamily\fontsize{24}{30.00}\selectfont}] at (386,489) {我们为 44 个配对标注了新增文字，每条后发评论只选一个来源，评价了 43 对。同时衡量漏选与多选的词集合 F1 平均为 \textbf{0.9835}。\textbf{41/43} 对选出的不同词与人工标注完全相同，另两例分别漏选了 9 个词、多选了 8 个词。};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=190mm,text=Ink,font={\sffamily\fontsize{24}{30.00}\selectfont}] at (386,562) {我们把历史样本的新增话术聚成了 4 个有重叠的片段组，主要指向 GrokSPX 和 Groknavo。独立批次找到了 1 个经人工确认的推广复用配对，未形成新增片段组。扩窗回查又找到了距离为 501 和 503 条记录的两个配对，刚好在 500 条窗口之外。};
+\path[fill=Cyan] (18,638.8) rectangle (20.2,649.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=344mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (24,638) {从发布节奏到算法检验};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (353,639) {07};
+\draw[draw=Rule,line width=0.8pt] (133,659) -- (133,782);
+\draw[draw=Rule,line width=0.8pt] (253,659) -- (253,782);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\bfseries\fontsize{23}{28.98}\selectfont}] at (18,658) {A  GROK99K 发布节奏};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\bfseries\fontsize{23}{28.98}\selectfont}] at (138,658) {B  复制与推广的区别};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\bfseries\fontsize{23}{28.98}\selectfont}] at (258,658) {C  扩大查找后多找回两对};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (18,671) {累计评论数};
+\draw[draw=Rule,line width=0.6pt] (30,724.0) -- (122,724.0);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (18,721.2) {0};
+\draw[draw=Rule,line width=0.6pt] (30,712.9) -- (122,712.9);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (18,710.1) {30};
+\draw[draw=Rule,line width=0.6pt] (30,701.8) -- (122,701.8);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (18,699.0) {60};
+\draw[draw=Rule,line width=0.6pt] (30,690.7) -- (122,690.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (18,687.9000000000001) {90};
+\draw[draw=Ink,line width=0.7pt] (30.0,724) -- (30.0,725.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=7mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (26.5,727.2) {0};
+\draw[draw=Ink,line width=0.7pt] (48.21782178217822,724) -- (48.21782178217822,725.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=7mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (44.71782178217822,727.2) {1};
+\draw[draw=Ink,line width=0.7pt] (66.43564356435644,724) -- (66.43564356435644,725.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=7mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (62.93564356435644,727.2) {2};
+\draw[draw=Ink,line width=0.7pt] (84.65346534653466,724) -- (84.65346534653466,725.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=7mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (81.15346534653466,727.2) {3};
+\draw[draw=Ink,line width=0.7pt] (102.87128712871288,724) -- (102.87128712871288,725.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=7mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (99.37128712871288,727.2) {4};
+\draw[draw=Ink,line width=0.7pt] (121.08910891089108,724) -- (121.08910891089108,725.7);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=7mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (117.58910891089108,727.2) {5};
+\draw[Teal,line width=1.9pt,line join=round] (30.000,724.000) -- (30.000,724.000) -- (30.000,723.630) -- (30.304,723.630) -- (30.304,723.260) -- (30.911,723.260) -- (30.911,722.890) -- (36.073,722.890) -- (36.073,722.520) -- (36.983,722.520) -- (36.983,722.150) -- (38.502,722.150) -- (38.502,721.780) -- (40.931,721.780) -- (40.931,721.410) -- (40.931,721.410) -- (40.931,721.040) -- (41.538,721.040) -- (41.538,720.670) -- (42.449,720.670) -- (42.449,720.300) -- (42.449,720.300) -- (42.449,719.930) -- (42.752,719.930) -- (42.752,719.560) -- (43.663,719.560) -- (43.663,719.190) -- (45.182,719.190) -- (45.182,718.820) -- (45.182,718.820) -- (45.182,718.450) -- (46.700,718.450) -- (46.700,718.080) -- (48.825,718.080) -- (48.825,717.710) -- (49.129,717.710) -- (49.129,717.340) -- (49.736,717.340) -- (49.736,716.970) -- (49.736,716.970) -- (49.736,716.600) -- (50.040,716.600) -- (50.040,716.230) -- (50.647,716.230) -- (50.647,715.860) -- (50.647,715.860) -- (50.647,715.490) -- (50.950,715.490) -- (50.950,715.120) -- (51.254,715.120) -- (51.254,714.750) -- (51.558,714.750) -- (51.558,714.380) -- (51.861,714.380) -- (51.861,714.010) -- (52.469,714.010) -- (52.469,713.640) -- (53.683,713.640) -- (53.683,713.270) -- (53.987,713.270) -- (53.987,712.900) -- (53.987,712.900) -- (53.987,712.530) -- (54.594,712.530) -- (54.594,712.160) -- (55.809,712.160) -- (55.809,711.790) -- (56.112,711.790) -- (56.112,711.420) -- (56.112,711.420) -- (56.112,711.050) -- (56.719,711.050) -- (56.719,710.680) -- (57.327,710.680) -- (57.327,710.310) -- (58.845,710.310) -- (58.845,709.940) -- (58.845,709.940) -- (58.845,709.570) -- (58.845,709.570) -- (58.845,709.200) -- (59.452,709.200) -- (59.452,708.830) -- (59.452,708.830) -- (59.452,708.460) -- (60.667,708.460) -- (60.667,708.090) -- (61.274,708.090) -- (61.274,707.720) -- (62.792,707.720) -- (62.792,707.350) -- (63.096,707.350) -- (63.096,706.980) -- (63.096,706.980) -- (63.096,706.610) -- (63.096,706.610) -- (63.096,706.240) -- (63.096,706.240) -- (63.096,705.870) -- (63.096,705.870) -- (63.096,705.500) -- (63.703,705.500) -- (63.703,705.130) -- (64.007,705.130) -- (64.007,704.760) -- (64.614,704.760) -- (64.614,704.390) -- (64.614,704.390) -- (64.614,704.020) -- (64.917,704.020) -- (64.917,703.650) -- (65.525,703.650) -- (65.525,703.280) -- (67.043,703.280) -- (67.043,702.910) -- (67.347,702.910) -- (67.347,702.540) -- (67.347,702.540) -- (67.347,702.170) -- (67.650,702.170) -- (67.650,701.800) -- (71.294,701.800) -- (71.294,701.430) -- (71.294,701.430) -- (71.294,701.060) -- (72.205,701.060) -- (72.205,700.690) -- (73.116,700.690) -- (73.116,700.320) -- (74.330,700.320) -- (74.330,699.950) -- (74.330,699.950) -- (74.330,699.580) -- (74.634,699.580) -- (74.634,699.210) -- (75.545,699.210) -- (75.545,698.840) -- (75.545,698.840) -- (75.545,698.470) -- (75.848,698.470) -- (75.848,698.100) -- (75.848,698.100) -- (75.848,697.730) -- (76.152,697.730) -- (76.152,697.360) -- (76.455,697.360) -- (76.455,696.990) -- (76.759,696.990) -- (76.759,696.620) -- (77.063,696.620) -- (77.063,696.250) -- (77.366,696.250) -- (77.366,695.880) -- (77.366,695.880) -- (77.366,695.510) -- (77.974,695.510) -- (77.974,695.140) -- (77.974,695.140) -- (77.974,694.770) -- (78.277,694.770) -- (78.277,694.400) -- (78.581,694.400) -- (78.581,694.030) -- (78.581,694.030) -- (78.581,693.660) -- (78.581,693.660) -- (78.581,693.290) -- (81.010,693.290) -- (81.010,692.920) -- (81.617,692.920) -- (81.617,692.550) -- (81.617,692.550) -- (81.617,692.180) -- (82.832,692.180) -- (82.832,691.810) -- (83.439,691.810) -- (83.439,691.440) -- (91.637,691.440) -- (91.637,691.070) -- (96.495,691.070) -- (96.495,690.700) -- (102.568,690.700) -- (102.568,690.330) -- (122.000,690.330) -- (122.000,689.960);
+\path[fill=Teal] (122,689.96) circle (1.15mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=14mm,text=Teal,font={\sffamily\bfseries\fontsize{19}{23.94}\selectfont}] at (112,680) {92};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=92mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (30,736) {距首条评论的分钟数};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\fontsize{20}{24.00}\selectfont}] at (18,744) {11 月 24 日，\textbf{90 个账号在 5 分 3 秒内发布了 92 条}相关评论。其中 \textbf{88 条集中在前三分钟}，呈现密集发布的节奏。};
+\path[fill=Light] (138,675) rectangle (248,692);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=40mm,text=Ink,font={\sffamily\bfseries\fontsize{19}{23.94}\selectfont}] at (140,681) {样本};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=31mm,text=Ink,font={\sffamily\bfseries\fontsize{19}{21.00}\selectfont}] at (182,677) {局部复用};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=33mm,text=Ink,font={\sffamily\bfseries\fontsize{19}{21.00}\selectfont}] at (215,677) {其中推广};
+\draw[draw=Rule,line width=0.55pt] (138,703.0) -- (248,703.0);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=42mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (140,694.0) {历史开发};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=31mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (182,694.0) {43};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=33mm,text=Orange,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (215,694.0) {43};
+\draw[draw=Rule,line width=0.55pt] (138,714.3) -- (248,714.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=42mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (140,705.3) {讨论对照};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=31mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (182,705.3) {1};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=33mm,text=Orange,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (215,705.3) {0};
+\draw[draw=Rule,line width=0.55pt] (138,725.6) -- (248,725.6);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=42mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (140,716.6) {博主试采};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=31mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (182,716.6) {1};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=33mm,text=Orange,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (215,716.6) {0};
+\draw[draw=Rule,line width=0.55pt] (138,736.9) -- (248,736.9);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=42mm,text=Ink,font={\sffamily\fontsize{18.5}{23.31}\selectfont}] at (140,727.9) {独立批次};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=31mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (182,727.9) {1};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=33mm,text=Orange,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (215,727.9) {1};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\fontsize{20}{24.00}\selectfont}] at (138,744) {局部复用匹配找到的评论，每条只计一次。人工确认\textbf{历史 43 条、独立 1 条}含推广，其余两批为普通复制。};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\fontsize{18}{22.68}\selectfont}] at (258,671) {独立批次找到的来源配对数};
+\draw[draw=Rule,line width=0.6pt] (271,724.0) -- (361,724.0);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (259,721.2) {0};
+\draw[draw=Rule,line width=0.6pt] (271,713.4285714285714) -- (361,713.4285714285714);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (259,710.6285714285715) {1};
+\draw[draw=Rule,line width=0.6pt] (271,702.8571428571429) -- (361,702.8571428571429);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (259,700.0571428571429) {2};
+\draw[draw=Rule,line width=0.6pt] (271,692.2857142857143) -- (361,692.2857142857143);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=9mm,text=Ink,font={\sffamily\fontsize{17}{21.42}\selectfont}] at (259,689.4857142857144) {3};
+\draw[draw=Teal,line width=2pt] (276,713.4285714285714) -- (316.0,692.2857142857143);
+\draw[draw=Teal,line width=2pt] (316.0,692.2857142857143) -- (356,692.2857142857143);
+\path[fill=Teal] (276,713.4285714285714) circle (1.5mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=14mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (269,703.4285714285714) {1};
+\path[fill=Teal] (316.0,692.2857142857143) circle (1.5mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=14mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (309.0,682.2857142857143) {3};
+\path[fill=Teal] (356,692.2857142857143) circle (1.5mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=14mm,text=Teal,font={\sffamily\bfseries\fontsize{20}{25.20}\selectfont}] at (349,682.2857142857143) {3};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=30mm,text=Ink,font={\sffamily\fontsize{17}{18.50}\selectfont}] at (261,727) {500 条\\24 小时};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=30mm,text=Ink,font={\sffamily\fontsize{17}{18.50}\selectfont}] at (301.0,727) {全部\\24 小时};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=center,text width=30mm,text=Ink,font={\sffamily\fontsize{17}{18.50}\selectfont}] at (341,727) {全部\\30 天};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=110mm,text=Ink,font={\sffamily\fontsize{20}{24.00}\selectfont}] at (258,744) {检索全部 2,988 条记录后，找回了距离 \textbf{501 和 503} 的两个配对。延长到 30 天没有新增，这次漏检来自记录数限制。};
+\path[fill=Cyan] (386,639.8) rectangle (388.2,650.3);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=184mm,text=Ink,font={\sffamily\bfseries\fontsize{33}{41.58}\selectfont}] at (392,639) {人工复核与改进方向};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=15mm,text=Teal,font={\sffamily\fontsize{23}{28.98}\selectfont}] at (561,640) {08};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=190mm,text=Ink,font={\sffamily\fontsize{24}{30.00}\selectfont}] at (386,658) {小组采用初审加双人抽查：一名成员审核了 96 项候选，另一名成员复审其中 26 项。下图展示裁决前的推广判断一致性，分别统计 21 项随机样本和 5 项重点案例，后者包含此前讨论过的 GROK99K。};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=130mm,text=Ink,font={\sffamily\fontsize{21}{26.46}\selectfont}] at (386,711) {随机抽查};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=42mm,text=Teal,font={\sffamily\bfseries\fontsize{23}{28.98}\selectfont}] at (534,711) {16/21};
+\path[fill=Teal] (389.0,724) circle (1.6mm);
+\path[fill=Teal] (397.7,724) circle (1.6mm);
+\path[fill=Teal] (406.4,724) circle (1.6mm);
+\path[fill=Teal] (415.1,724) circle (1.6mm);
+\path[fill=Teal] (423.8,724) circle (1.6mm);
+\path[fill=Teal] (432.5,724) circle (1.6mm);
+\path[fill=Teal] (441.2,724) circle (1.6mm);
+\path[fill=Teal] (449.9,724) circle (1.6mm);
+\path[fill=Teal] (458.6,724) circle (1.6mm);
+\path[fill=Teal] (467.3,724) circle (1.6mm);
+\path[fill=Teal] (476.0,724) circle (1.6mm);
+\path[fill=Teal] (484.7,724) circle (1.6mm);
+\path[fill=Teal] (493.4,724) circle (1.6mm);
+\path[fill=Teal] (502.1,724) circle (1.6mm);
+\path[fill=Teal] (510.79999999999995,724) circle (1.6mm);
+\path[fill=Teal] (519.5,724) circle (1.6mm);
+\path[fill=Rule] (528.2,724) circle (1.6mm);
+\path[fill=Rule] (536.9,724) circle (1.6mm);
+\path[fill=Rule] (545.6,724) circle (1.6mm);
+\path[fill=Rule] (554.3,724) circle (1.6mm);
+\path[fill=Rule] (563.0,724) circle (1.6mm);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=130mm,text=Ink,font={\sffamily\fontsize{21}{26.46}\selectfont}] at (386,733) {重点案例};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=right,text width=42mm,text=Teal,font={\sffamily\bfseries\fontsize{23}{28.98}\selectfont}] at (534,733) {5/5};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=190mm,text=Ink,font={\sffamily\fontsize{23}{28.50}\selectfont}] at (386,748) {我们共同回看原文，处理了 5 项分歧。下一步，我们准备结合句子结构优化广告截取，并根据评论发布速度调整来源检索窗口。};
+\path[fill=Navy] (0,790) rectangle (594,841);
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=558mm,text=white,font={\sffamily\bfseries\fontsize{27}{34.02}\selectfont}] at (18,797) {结论\quad 我们在历史样本中多找到了 19 条推广复用评论，并定位了新增广告。};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=558mm,text=white,font={\sffamily\fontsize{20}{25.20}\selectfont}] at (18,812) {数据来源：通过 YouTube Data API v3 自行采集的公开评论};
+\node[anchor=north west,inner sep=0pt,outer sep=0pt,align=left,text width=558mm,text=white,font={\sffamily\bfseries\fontsize{26}{32.76}\selectfont}] at (18,825) {\href{https://github.com/pine-bot/ai3602-comment-reuse}{github.com/pine-bot/ai3602-comment-reuse}};
+\end{scope}\end{tikzpicture}\end{frame}\end{document}

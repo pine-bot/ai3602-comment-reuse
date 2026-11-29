@@ -1,0 +1,11 @@
+% Project font override for the v7 bilingual posters.
+% Select installed fonts by name; no machine-specific installation paths.
+\ProvidesPackage{tudelft-fonts}[2026/11/29 Project bilingual font configuration]
+\RequirePackage{fontspec}
+\setmainfont{Arial}
+\setsansfont{Arial}
+\setmonofont{Latin Modern Mono}
+% This file is supplied by the TeX Live roboto package.
+\newfontfamily\robotoslab{RobotoSlab-Bold.otf}
+\newfontfamily\quotefont{Georgia}
+\renewcommand{\familydefault}{\sfdefault}

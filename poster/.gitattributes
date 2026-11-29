@@ -1,0 +1,9 @@
+*.pdf binary
+*.tex text eol=lf
+*.sty text eol=lf
+*.cls text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+latexmkrc text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -1,0 +1,3 @@
+# XeLaTeX is required for the Chinese and Latin fonts used in both posters.
+$pdf_mode = 5;
+$xelatex = 'xelatex -interaction=nonstopmode -halt-on-error -file-line-error -no-shell-escape %O %S';
